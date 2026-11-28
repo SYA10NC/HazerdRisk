@@ -184,3 +184,9 @@
 - B-17 の AEBS PGN 確定が不能だった。許可ホスト: isobus.net、csselectronics.com、fms-standard.com、mlit.go.jp、github.com。
 
 ### I-38 [品質] 39 の SPN 5676〜5680 の名称は検索要約の英語表現で、J1939DA の正式名称・PGN 対応が未確認 — 未対応
+
+### I-01 追記（2026-11-28）
+- arxiv.org・eur-lex.europa.eu のほか、mlit.go.jp・csselectronics.com・geotab.com・smartcar.com・developer.tesla.com・hackaday.com・carloop.github.io・community.autopi.io・par.nsf.gov・dbcutility.com・klavkarr.com・automotivetechinfo.com・monoist.itmedia.co.jp が WebFetch で名前解決失敗。github.com のみ成功。B-14/15/16/19/20/26 は引き続き見送り。B-14 は eur-lex 不可のため着手不能。
+
+### I-39 [品質] 40 の本文確認は GitHub の7件のみで、SGW 方針・OEM API・国交省資料は全て抜粋 — 未対応
+- 遮断範囲（書込みのみか読出しも含むか）は未確認。B-36・B-37 で、ホスト許可後に本文確認する。optskug/docs は 204,752 文字中 100,000 文字のみ読了。

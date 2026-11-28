@@ -3,10 +3,10 @@
 `python3 scripts/sources_index.py` で再生成する。手で編集しない。
 新しい調査では、ここにあるURLを「新規ソース」として数えない（再確認目的の再掲は可、その旨を注記）。
 
-- ユニークURL数: 1199
-- 複数ファイルで重複: 49
+- ユニークURL数: 1245
+- 複数ファイルで重複: 52
 
-## news/2026-11.md（68件）
+## news/2026-11.md（70件）
 
 - https://247wallst.com/investing/2026/11/18/bad-news-for-tesla-as-waymo-gets-pulled-off-the-road
 - https://abdynamics.com/?p=16328
@@ -59,6 +59,7 @@
 - https://mlit.go.jp/report/press/jidosha10_hh_000353.html
 - https://mlit.go.jp/report/press/jidosha10_hh_000359.html
 - https://nhtsa.gov/press-releases/tesla-model-y-first-vehicle-pass-nhtsa-new-advanced-driver-assistance-system-tests
+- https://odr.chalmers.se/bitstreams/11261616-225a-4e68-9d5b-89b47245a7e2/download
 - https://paultan.org/2025/11/28/euro-ncap-2026-protocol-targets-annoying-adas-warnings-interventions-physical-buttons-availability
 - https://pref.ibaraki.jp/kenkei/a02_traffic/archives/blockprint/documents/r7-36.pdf
 - https://pref.kumamoto.jp/uploaded/attachment/321285.pdf
@@ -76,6 +77,7 @@
 - https://trid.trb.org/View/2716664
 - https://trid.trb.org/View/2736805
 - https://trid.trb.org/View/2743033
+- https://tweedekamer.nl/downloads/document?id=2026D53459
 
 ## research/01_can_driving_behavior_detection.md（32件）
 
@@ -1374,3 +1376,54 @@
 - https://trafficnews.jp/post/107734
 - https://udtrucks.com/australia/trucks/quon/safety
 - https://volvobuses.com/content/dam/volvo-buses/markets/master/why-volvo/safety-first/Fact-sheet-Active-Safety-Systems-EN-Volvo-Buses-2023.pdf
+
+## research/40_obd_port_adas_signal_visibility.md（48件）
+
+- https://acc-dataset.github.io/datasets
+- https://aftermarket.astemo.com/japan/ja/automotive/assets/docs/HDM-350_2026-05-19.pdf
+- https://arxiv.org/abs/1911.06454
+- https://arxiv.org/abs/2004.06342
+- https://autel.com/jp/u/cms/wwwjp/202311/06065940lqnv.pdf
+- https://automotivetechinfo.com/wp-content/uploads/2019/01/XENTRY-and-OBD-II-Go-Deep.pdf
+- https://blog.comma.ai/our-hardware-future
+- https://boschdiagnostics.com/node/69
+- https://canlogger.csselectronics.com/canedge-getting-started/ce2/record-data/obd2-data
+- https://carloop.github.io/community/t/when-the-main-can-bus-is-not-on-the-obd-ii-port/116.html
+- https://community.autopi.io/t/what-to-do-if-can-recorder-doesnt-return-anything/761
+- https://community.home-assistant.io/t/project-decoding-my-toyotas-can-bus-from-scratch-to-rebuild-the-factory-app-read-only-in-ha/1020667
+- https://dbcutility.com/blog/obd2-port-pinout-buses-secure-gateway
+- https://developer.tesla.com/docs/fleet-api/fleet-telemetry/available-data
+- https://docs.high-mobility.com/api-references/code-references/node-js/auto-api/adas
+- https://faq2.nissan.co.jp/faq/show/81880
+- https://fenderbender.com/home/article/33035698/how-adas-calibration-can-be-hampered-by-secured-gateways
+- https://geotab.com/blog/self-driving-car-technology-impacts-safety
+- https://github.com/commaai/opendbc
+- https://github.com/commaai/openpilot/issues/32070
+- https://github.com/commaai/openpilot/wiki/Honda-Acura
+- https://github.com/commaai/openpilot/wiki/Honda-Bosch%E2%80%90C
+- https://github.com/commaai/openpilot/wiki/Toyota-Lexus/8339029d22874b1556325a04a677125b5983dbfb
+- https://github.com/commaai/openpilot/wiki/Troubleshooting
+- https://github.com/cydia2020/toyota-dsu-reroute-harness
+- https://github.com/kostaszaf/can-gateway-sniffer
+- https://github.com/optskug/docs
+- https://global.toyota/pages/global_toyota/mobility/technology/toyota-technical-review/TTR_Vol71_J.pdf
+- https://globalassets.hunter.com/download/assets/AH08640-00_SecureGateway-Handout_%28RevA_07-26%29.pdf/cfce70107aeb11f1b2450a4934c9f094
+- https://hackaday.com/2023/11/22/esp32-used-as-wireless-can-bus-reader
+- https://iso.org/standard/13400-2
+- https://klavkarr.com/blog/56-understanding-secure-gateway
+- https://mlit.go.jp/common/001234175.pdf
+- https://mlit.go.jp/jidosha/content/001707701.pdf
+- https://mlit.go.jp/jidosha/content/OBDkensa-regulations_A02.pdf
+- https://mlit.go.jp/jidosha/jidosha_OBD_user.html
+- https://monoist.itmedia.co.jp/mn/articles/1505/18/news025.html
+- https://moomoo.com/news/post/38507331/autel-approved-for-nissan-central-gateway-access
+- https://odr.chalmers.se/bitstreams/11261616-225a-4e68-9d5b-89b47245a7e2/download
+- https://par.nsf.gov/servlets/purl/10385361
+- https://service.tesla.com/docs/ServiceBulletins/External/CD/CD-20-17-001_Model_3Y_Third-Party_CAN_Bus_Interface_R4.pdf
+- https://smartcar.com/docs/api-reference/signals/schema
+- https://support.geotab.com/product-updates/ford-oem-collision-risk
+- https://techinfo.honda.com/Rjanisis/pubs/web/RJAAI001_TOOLS_INFO.htm
+- https://tweedekamer.nl/downloads/document?id=2026D53459
+- https://uithub.com/Xplatforms/mercedes-hacking-docs
+- https://uspto.report/patent/grant/10404709
+- https://zmp.co.jp/__/download/5e842c67a968180dd31fde36/Catalog-CarTomoUP-PRO-200327.pdf
