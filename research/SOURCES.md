@@ -3,7 +3,7 @@
 `python3 scripts/sources_index.py` で再生成する。手で編集しない。
 新しい調査では、ここにあるURLを「新規ソース」として数えない（再確認目的の再掲は可、その旨を注記）。
 
-- ユニークURL数: 1245
+- ユニークURL数: 1268
 - 複数ファイルで重複: 52
 
 ## news/2026-11.md（70件）
@@ -1427,3 +1427,29 @@
 - https://uithub.com/Xplatforms/mercedes-hacking-docs
 - https://uspto.report/patent/grant/10404709
 - https://zmp.co.jp/__/download/5e842c67a968180dd31fde36/Catalog-CarTomoUP-PRO-200327.pdf
+
+## research/41_turn_and_intersection_context_from_can.md（23件）
+
+- https://ar5iv.labs.arxiv.org/abs/2006.05918
+- https://arxiv.org/abs/1708.04636
+- https://arxiv.org/abs/1807.09995
+- https://bestcarweb.jp/?p=1279027
+- https://cit.nihon-u.ac.jp/laboratorydata/kenkyu/kouennkai/reference/No.54/pdf/2-39.pdf
+- https://github.com/Ford/AVData
+- https://github.com/commaai/opendbc/blob/master/opendbc/car/car.capnp
+- https://github.com/commaai/openpilot/tree/master/tools
+- https://github.com/nutonomy/nuscenes-devkit
+- https://github.com/nutonomy/nuscenes-devkit/blob/master/docs/schema_nuscenes.md
+- https://github.com/nutonomy/nuscenes-devkit/blob/master/python-sdk/nuscenes/map_expansion/map_api.py
+- https://github.com/waymo-research/waymo-open-dataset
+- https://global.honda/jp/safetyinfo/sj/11-02/pdf/SJ1102-p05.pdf
+- https://ieice.org/publications/conference-FIT-DVDs/FIT2017/data/pdf/M-025.pdf
+- https://jafmate.jp/car/surveyteam_20250505.html
+- https://matome.response.jp/articles/475
+- https://mrt.kit.edu/z/publ/download/2013/LiebnerRuhhammerKlannerStiller2013itsc.pdf
+- https://nhtsa.gov/sites/nhtsa.gov/files/811147.pdf
+- https://pubmed.ncbi.nlm.nih.gov/25463938
+- https://pubs.lib.uiowa.edu/driving/article/id/28351
+- https://research.chalmers.se/publication/538682/file/538682_Fulltext.pdf
+- https://trafficnews.jp/post/101727
+- https://trid.trb.org/View/1825534

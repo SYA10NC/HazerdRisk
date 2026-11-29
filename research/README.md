@@ -123,3 +123,5 @@
 39. [39_j1939_aebs_signals_and_japan_heavy_truck_adas_signal_access.md](39_j1939_aebs_signals_and_japan_heavy_truck_adas_signal_access.md) — J1939 の AEBS 信号と国内大型車・FMS の予防安全信号の公開状況（B-17。新規本文0／抜粋のみ30／既出2）。AEBS1/2 の PGN は未確定。SPN 5676〜5683 が AEBS 関連。国内4社・FMS とも ADAS 警報の外部公開を示す一次資料は未発見
 
 40. [40_obd_port_adas_signal_visibility.md](40_obd_port_adas_signal_visibility.md) — OBD ポートで ADAS 信号（先行車距離・AEB/FCW）が見えるかの実測・SGW 方針・後付け機器事例（B-18。新規本文7／抜粋36／既出3）。車種特定の直接実測は未発見。ADAS/レーダは OBD と別バスにある間接証拠が一貫、Honda Bosch レーダ車は物体データ自体が CAN に無い。後付け事例は全てハーネス割込み・後付けセンサ・OEM クラウド経由
+
+41. [41_turn_and_intersection_context_from_can.md](41_turn_and_intersection_context_from_can.md) — CANのみでの右左折・交差点コンテキスト検出とウインカー不使用率（B-21。新規本文7／抜粋15。CANのみの旋回検出の精度報告は未発見。米国で交差点右左折の25〜29%がウインカー無し）
