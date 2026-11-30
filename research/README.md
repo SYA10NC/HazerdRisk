@@ -125,3 +125,5 @@
 40. [40_obd_port_adas_signal_visibility.md](40_obd_port_adas_signal_visibility.md) — OBD ポートで ADAS 信号（先行車距離・AEB/FCW）が見えるかの実測・SGW 方針・後付け機器事例（B-18。新規本文7／抜粋36／既出3）。車種特定の直接実測は未発見。ADAS/レーダは OBD と別バスにある間接証拠が一貫、Honda Bosch レーダ車は物体データ自体が CAN に無い。後付け事例は全てハーネス割込み・後付けセンサ・OEM クラウド経由
 
 41. [41_turn_and_intersection_context_from_can.md](41_turn_and_intersection_context_from_can.md) — CANのみでの右左折・交差点コンテキスト検出とウインカー不使用率（B-21。新規本文7／抜粋15。CANのみの旋回検出の精度報告は未発見。米国で交差点右左折の25〜29%がウインカー無し）
+
+42. [42_japan_digital_tachograph_and_oem_cloud_safety_events.md](42_japan_digital_tachograph_and_oem_cloud_safety_events.md) — 国内デジタコの車両信号入力と OEM クラウドの安全イベント（B-35。新規本文0／抜粋のみ27／既出0）。デジタコは速度パルス＋個別入力が標準で ADAS 警報の入力公開は未発見。日野・ふそう(docomap)・日産に「安全装置／運転支援作動」の通知表示があるが種別不明。標準 API の安全項目は急ブレーキ(0.25G等)中心

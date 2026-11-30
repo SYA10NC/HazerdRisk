@@ -193,3 +193,6 @@
 
 ### I-01 追記（2026-11-29）
 - arxiv.org・pubmed・chalmers・trid・ieice・nhtsa.gov 等が WebFetch で名前解決失敗のまま。B-14/15/16/19/20/26 は見送り。B-21（41）は GitHub 以外すべて抜粋のみ。
+
+### I-01 追記（2026-11-30）
+- meti.go.jp・soumu.go.jp・mlit.go.jp・exseli.com・logi-today.com・bestcarweb.jp・tiger-inc.co.jp も WebFetch 不可。42 は全件抜粋のみ。許可ホストの追加が要オーナー対応。

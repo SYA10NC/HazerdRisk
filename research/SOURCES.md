@@ -3,7 +3,7 @@
 `python3 scripts/sources_index.py` で再生成する。手で編集しない。
 新しい調査では、ここにあるURLを「新規ソース」として数えない（再確認目的の再掲は可、その旨を注記）。
 
-- ユニークURL数: 1268
+- ユニークURL数: 1298
 - 複数ファイルで重複: 52
 
 ## news/2026-11.md（70件）
@@ -1453,3 +1453,36 @@
 - https://research.chalmers.se/publication/538682/file/538682_Fulltext.pdf
 - https://trafficnews.jp/post/101727
 - https://trid.trb.org/View/1825534
+
+## research/42_japan_digital_tachograph_and_oem_cloud_safety_events.md（30件）
+
+- https://bestcarweb.jp/?p=1276332
+- https://bestcarweb.jp/?p=624530
+- https://bestcarweb.jp/?p=670535
+- https://bestcarweb.jp/?p=968417
+- https://bestcarweb.jp/news/537569
+- https://car.watch.impress.co.jp/docs/news/441044.html
+- https://cloud.watch.impress.co.jp/docs/news/392892.html
+- https://exseli.com/pdf/uploaded/catalog_trn_401122866.pdf
+- https://exseli.com/pdf/uploaded/catalog_trn_426680760.pdf
+- https://global.honda/jp/news/2020/2200924.html
+- https://honda.co.jp/HDDS/topics/20240723
+- https://ipros.com/product/detail/2000486703
+- https://lnews.jp/2022/10/o1005502.html
+- https://logi-today.com/313089/amp
+- https://logi-today.com/894587
+- https://logi-today.com/934415
+- https://meti.go.jp/policy/mono_info_service/mono/automobile/apiguideline0.5.pdf
+- https://meti.go.jp/policy/mono_info_service/mono/automobile/pdf/apiguideline1.0.pdf
+- https://meti.go.jp/policy/mono_info_service/mono/automobile/pdf/apiguideline2.0.pdf
+- https://meti.go.jp/policy/mono_info_service/mono/automobile/pdf/bmaas2402_02toyotsu.pdf
+- https://mlit.go.jp/common/001085171.pdf
+- https://mlit.go.jp/common/001085172.pdf
+- https://mlit.go.jp/road/ITS/j-html/etc2/pdf/06.pdf
+- https://patents.google.com/patent/JP6018738B2/ja
+- https://solve-brain.com/service/traffic_solution/tachograph/dts-g1d
+- https://soumu.go.jp/main_content/001037448.pdf
+- https://tiger-inc.co.jp/products/takon/dts_drvr/specification
+- https://www3.nissan.co.jp/nissan_biz_connect/service/safe_driving_diagnosis.html
+- https://www3.nissan.co.jp/nissan_biz_connect/service/warning_light_notification.html
+- https://yupiteru.co.jp/harness/obd2.pdf?2602031351
