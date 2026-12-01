@@ -3,8 +3,8 @@
 `python3 scripts/sources_index.py` で再生成する。手で編集しない。
 新しい調査では、ここにあるURLを「新規ソース」として数えない（再確認目的の再掲は可、その旨を注記）。
 
-- ユニークURL数: 1298
-- 複数ファイルで重複: 52
+- ユニークURL数: 1334
+- 複数ファイルで重複: 54
 
 ## news/2026-11.md（70件）
 
@@ -1486,3 +1486,44 @@
 - https://www3.nissan.co.jp/nissan_biz_connect/service/safe_driving_diagnosis.html
 - https://www3.nissan.co.jp/nissan_biz_connect/service/warning_light_notification.html
 - https://yupiteru.co.jp/harness/obd2.pdf?2602031351
+
+## research/43_oem_api_adas_items_tesla_geotab_vss.md（38件）
+
+- https://autosar.org/fileadmin/standards/R24-11/AP/AUTOSAR_AP_EXP_AutomotiveAPI.pdf
+- https://autosar.org/fileadmin/standards/R25-11/AP/AUTOSAR_AP_TR_VSSRepresentation.pdf
+- https://developer.tesla.com/docs/fleet-api/announcements
+- https://developer.tesla.com/docs/fleet-api/fleet-telemetry/available-data
+- https://docs.high-mobility.com/api-references/code-references/node-js/auto-api/adas
+- https://docs.high-mobility.com/api-references/data/streaming-schema-v2/adas
+- https://docs.high-mobility.com/guides/platform/toyota-fleets
+- https://docs.otonomo.io/docs/attributes-events-data-set
+- https://docs.otonomo.io/docs/attributes-fleet-points-data-set
+- https://eclipse-leda.github.io/leda/docs/vss/vehicle/adas/obstacledetection
+- https://geotab.com/uk/press-release/geotab-mobilisights
+- https://github.com/COVESA/vehicle_signal_specification
+- https://github.com/MicheleMercuri/Tesla-Fleet-Telemetry-HA
+- https://github.com/jonikanerva/telemetry/pull/60
+- https://github.com/teslamate-org/teslamate/discussions/5070
+- https://github.com/teslamotors/fleet-telemetry
+- https://github.com/teslamotors/fleet-telemetry/blob/main/protos/vehicle_data.proto
+- https://global.toyota/jp/sustainability/privacy/data-utilizing-initiatives
+- https://gsa.gov/system/files/Copy_of_Data_Set_-_Geotab_Integrated_Solution_for_GM_%5BPUBLIC%5D.pdf
+- https://helpcenter.gomotive.com/hc/en-us/articles/19957747635741-Forward-Collision-Warning-FAQs
+- https://high-mobility.com/blog/introducing-auto-api-level-13
+- https://iso.org/standard/86587.html
+- https://purr.purdue.edu/publications/3655
+- https://raw.githubusercontent.com/teslamotors/fleet-telemetry/main/protos/vehicle_alert.proto
+- https://raw.githubusercontent.com/teslamotors/fleet-telemetry/main/protos/vehicle_data.proto
+- https://samsara.com/fleet/oem-telematics
+- https://samsara1675703105.zendesk.com/hc/en-us/articles/20336577082509-Forward-Collision-Warning-Beta
+- https://smartdrive.co.jp
+- https://source.android.com/docs/automotive/vhal/adas-properties?hl=ja
+- https://support.geotab.com/oem-integration/doc/ford-data-set
+- https://support.geotab.com/oem-integration/doc/gm-data-set
+- https://support.geotab.com/oem-integration/doc/stellanis-eu-data
+- https://support.geotab.com/oem-integration/doc/stellanis-na-data
+- https://support.geotab.com/product-updates/ford-harsh-abc-events
+- https://tesla.com/OWNERSMANUAL/modely/ja_us/GUID-8EA7EF10-7D27-42AC-A31A-96BCE5BC0A85.html
+- https://tesla.com/ja_jp/blog/more-advanced-safety-tesla-owners
+- https://toyota.jp/pages/contents/tconnectservice/contents/pdf/toyota_datapolicy.pdf
+- https://webstore.ansi.org/standards/iso/iso200782019

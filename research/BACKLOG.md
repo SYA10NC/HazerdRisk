@@ -91,13 +91,6 @@
 - テーマ固有の完了条件: 読出し／書込みの別を会社ごとに表にし、抜粋と本文を区別する
 - 効く層: L0
 
-### B-37 Tesla vehicle_data.proto と Geotab・OEM データ項目の ADAS 項目確定
-- ゴール: OEM 公式 API・テレマティクスが返す ADAS 項目（FCW・AEB 作動・先行車距離）の有無を proto・公式スキーマで確定する
-- サブ論点: (1) Tesla fleet-telemetry の proto（github.com で取得可）、(2) Geotab OEM データ項目、(3) High Mobility・Smartcar の ADAS 項目
-- 扱い済み（調べない）: 40 §3.3
-- テーマ固有の完了条件: 項目名・更新周期・イベント型か状態型かを表にする
-- 効く層: L0
-
 ### B-38 日本の交差点右左折でのウインカー不使用の実測値（J-STAGE/CiNii/ITARDA）
 - ゴール: 日本の交差点右左折でウインカーを出さない割合の実測を、ドラレコ・観察調査・ITARDA 統計から探す
 - サブ論点: (1) J-STAGE/CiNii の観察研究、(2) ITARDA・警察庁の合図不履行統計、(3) ドラレコ解析
@@ -112,6 +105,14 @@
 - 扱い済み（調べない）: 42 の全ソース
 - テーマ固有の完了条件: 項目名・型・周期を表にする
 - 効く層: L0、L6
+
+### B-40 Tesla alert_dictionary.csv と vehicle_alert の ADAS アラート名・粒度の確定
+- 前提: github.com で取得可（raw 可）
+- ゴール: fleet-telemetry の alert_dictionary.csv 等から、FCW・AEB・LDW 等のアラート名と開始／終了イベントの粒度を確定する
+- サブ論点: (1) alert_dictionary.csv、(2) サードパーティ実装（TeslaMate 等）でのアラート利用例
+- 扱い済み（調べない）: 43 §3.1 の全ソース
+- テーマ固有の完了条件: アラート名と audiences を表にする
+- 効く層: L0、ラベル設計
 
 ## 完了
 
@@ -149,3 +150,4 @@
 - 2026-11-06 B-06 完了 → research/19_intersection_precursors_can_only.md（CANのみで交差点を判定した研究は未発見。SHRP2 系は地図・アノテーション由来。全18件抜粋のみ）。元のB-06定義（ゴール: 交差点・出会い頭・右左折事故について自車CANだけで観測できる予兆を扱った研究を集める。サブ論点: 交差点進入速度プロファイル、右左折操作と事故、一時停止違反検知。扱い済み: 07 §6、08 §3.4）は 19 の構成と同じ
 - 2026-11-07 B-07 完了 → research/20_world_model_and_distillation_for_can_only.md（映像→CAN蒸留で運転リスクを扱う研究は未発見。全34件抜粋のみ。B-20 は I-01 のため見送り）
 - 2026-11-08 B-08 完了 → research/21_cross_vehicle_adaptation_for_can.md（事故予兆のCANのみ車種間転移は未発見。IDS中心。全31件抜粋のみ。B-20 は I-01 のため見送り）。元のB-08定義は 21 の構成と同じ
+- 2026-12-01 B-37 完了 → research/43_oem_api_adas_items_tesla_geotab_vss.md（Tesla proto・Geotab OEM・High Mobility・VSS。Geotab/High Mobility/Tesla 公式本文は I-01 のため抜粋のみ）

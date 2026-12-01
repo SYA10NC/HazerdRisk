@@ -196,3 +196,8 @@
 
 ### I-01 追記（2026-11-30）
 - meti.go.jp・soumu.go.jp・mlit.go.jp・exseli.com・logi-today.com・bestcarweb.jp・tiger-inc.co.jp も WebFetch 不可。42 は全件抜粋のみ。許可ホストの追加が要オーナー対応。
+
+### I-01 追記（2026-12-01）
+- support.geotab.com・docs.high-mobility.com・helpcenter.gomotive.com・docs.otonomo.io・source.android.com・developer.tesla.com・teslemetry.com も WebFetch 不可。許可ホスト追加がオーナー対応。B-14/15/16/19/20/26/36/39 は見送り。
+
+### I-40 [品質] 43 の Tesla proto 内容は WebFetch の小型モデル要約で、Field と enum の対応は推定を含む — 未対応
