@@ -3,8 +3,8 @@
 `python3 scripts/sources_index.py` で再生成する。手で編集しない。
 新しい調査では、ここにあるURLを「新規ソース」として数えない（再確認目的の再掲は可、その旨を注記）。
 
-- ユニークURL数: 1334
-- 複数ファイルで重複: 54
+- ユニークURL数: 1349
+- 複数ファイルで重複: 56
 
 ## news/2026-11.md（70件）
 
@@ -1527,3 +1527,23 @@
 - https://tesla.com/ja_jp/blog/more-advanced-safety-tesla-owners
 - https://toyota.jp/pages/contents/tconnectservice/contents/pdf/toyota_datapolicy.pdf
 - https://webstore.ansi.org/standards/iso/iso200782019
+
+## research/44_japan_turn_signal_nonuse_measurements.md（17件）
+
+- https://cir.nii.ac.jp/crid/1520572357515329280
+- https://global.honda/jp/safetyinfo/kyt/training/scene78.html
+- https://global.honda/jp/safetyinfo/sj/01-11/SJ01-11.pdf
+- https://global.honda/jp/safetyinfo/sj/11-02/pdf/SJ1102-p05.pdf
+- https://jafmate.jp/car/surveyteam_20230130.html
+- https://jstage.jst.go.jp/article/jsaeronbun/51/2/51_20204101/_article/-char/en
+- https://koreascience.kr/article/JAKO201834736521323.pub
+- https://kuruma-news.jp/post/1050188
+- https://police.pref.okinawa.jp/docs/2017122200049/file_contents/005.pdf
+- https://police.pref.okinawa.jp/docs/2018082800010/file_contents/03_H29.pdf
+- https://pref.nagano.lg.jp/police/anshin/koutsu/untenaizu.html
+- https://pubs.lib.uiowa.edu/driving/article/id/28351
+- https://researchgate.net/publication/330509017_Analysis_of_Cut-in_Behavior_Based_on_Naturalistic_Driving_Data
+- https://trafficnews.jp/post/580139/2
+- https://trid.trb.org/view/1378325
+- https://webview.isho.jp/journal/detail/abs/10.32118/cr035010070
+- https://www8.cao.go.jp/koutu/taisaku/r06kou_haku/zenbun/genkyo/h1/h1b1s2_5.html

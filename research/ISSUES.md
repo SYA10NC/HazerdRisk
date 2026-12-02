@@ -201,3 +201,6 @@
 - support.geotab.com・docs.high-mobility.com・helpcenter.gomotive.com・docs.otonomo.io・source.android.com・developer.tesla.com・teslemetry.com も WebFetch 不可。許可ホスト追加がオーナー対応。B-14/15/16/19/20/26/36/39 は見送り。
 
 ### I-40 [品質] 43 の Tesla proto 内容は WebFetch の小型モデル要約で、Field と enum の対応は推定を含む — 未対応
+
+### I-01 追記（2026-12-02）
+- arxiv.org・global.honda・jafmate.jp・police.pref.okinawa.jp・www8.cao.go.jp・cir.nii.ac.jp・jstage.jst.go.jp も WebFetch 不可（44 は全件抜粋のみ）。許可ホスト追加がオーナー対応のまま。B-14/15/16/19/20/26/36/39 は見送り

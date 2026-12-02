@@ -129,3 +129,5 @@
 42. [42_japan_digital_tachograph_and_oem_cloud_safety_events.md](42_japan_digital_tachograph_and_oem_cloud_safety_events.md) — 国内デジタコの車両信号入力と OEM クラウドの安全イベント（B-35。新規本文0／抜粋のみ27／既出0）。デジタコは速度パルス＋個別入力が標準で ADAS 警報の入力公開は未発見。日野・ふそう(docomap)・日産に「安全装置／運転支援作動」の通知表示があるが種別不明。標準 API の安全項目は急ブレーキ(0.25G等)中心
 
 43. [43_oem_api_adas_items_tesla_geotab_vss.md](43_oem_api_adas_items_tesla_geotab_vss.md) — OEM 公式 API・テレマティクス・VSS の ADAS 項目（B-37）。Tesla proto に先行車距離・AEB 作動イベントは無く、距離・TimeGap を定義する標準は VSS のみ。OEM 経路はラベル・参照用途に限られる（本文7／抜粋25）
+
+44. [44_japan_turn_signal_nonuse_measurements.md](44_japan_turn_signal_nonuse_measurements.md) — 日本の交差点右左折でのウインカー不使用・点灯遅れの実測（B-38）。無点灯率の母数つき実測は未発見。Honda 観察で30m以上手前の点灯13.3
