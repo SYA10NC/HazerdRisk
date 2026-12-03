@@ -204,3 +204,7 @@
 
 ### I-01 追記（2026-12-02）
 - arxiv.org・global.honda・jafmate.jp・police.pref.okinawa.jp・www8.cao.go.jp・cir.nii.ac.jp・jstage.jst.go.jp も WebFetch 不可（44 は全件抜粋のみ）。許可ホスト追加がオーナー対応のまま。B-14/15/16/19/20/26/36/39 は見送り
+
+### I-xx [環境] 2026-12-03 も WebFetch 不可（I-01 継続）
+- 事実: arxiv.org・tesla.com・stats.tessie.com・tesla-alerts-dictionary.corehacked.com が名前解決失敗。github.com のみ可。B-40 の前提「alert_dictionary.csv」は公式リポジトリに無く、BACKLOG の前提記述が誤りだった（45 で確認）
+- 状態: 要オーナー対応

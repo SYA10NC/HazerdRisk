@@ -37,3 +37,4 @@
 - 2026-11-30 | 42_japan_digital_tachograph_and_oem_cloud_safety_events.md | ソース27件（0/27/0＝新規本文/新規抜粋/既出） | news 0件 | B-35。デジタコの ADAS 入力公開は未発見。日野・ふそう(docomap)・日産にクラウド側の作動通知表示（種別不明）。標準APIは急ブレーキ中心。全て抜粋のみ(I-01)。B-14/15/16/19/20/26/36 は I-01 のため見送り
 - 2026-12-01 | 43_oem_api_adas_items_tesla_geotab_vss.md | ソース34件（7/25/2＝新規本文/新規抜粋/既出） | news 0件 | B-37。Tesla proto に先行車距離・AEB作動イベントなし、VSS のみ Distance/TimeGap を定義。Geotab Ford に FCW 系項目名（抜粋）。B-14/15/16/19/20/26/36/39 は I-01 のため見送り
 - 2026-12-02 | 44_japan_turn_signal_nonuse_measurements.md | ソース20件（0/15/5＝新規本文/新規抜粋/既出再掲） | news 0件 | B-38。日本の交差点右左折の無点灯率は未発見。Honda 観察で30m以上手前の点灯13.3%・0〜10m 35.2%、JAF Mate で車線変更3秒以上前1.5%。取締り件数は年数百件で代理にならない。全て抜粋のみ(I-01)。B-14/15/16/19/20/26/36/39 は I-01 のため見送り
+- 2026-12-03 | 45_tesla_alert_names_and_granularity.md | ソース17件（4/10/3＝新規本文/新規抜粋/既出再掲） | news 1件 | B-40。alert_dictionary.csv は公式リポジトリに無し。AEB/FCW/LDW のアラート名は非公式 Tessie の抜粋のみ。tessie.com・tesla.com は I-01 で不可。B-14/15/16/19/20/26/36/39 は見送り

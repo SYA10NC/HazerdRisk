@@ -99,15 +99,9 @@
 - テーマ固有の完了条件: 項目名・型・周期を表にする
 - 効く層: L0、L6
 
-### B-40 Tesla alert_dictionary.csv と vehicle_alert の ADAS アラート名・粒度の確定
-- 前提: github.com で取得可（raw 可）
-- ゴール: fleet-telemetry の alert_dictionary.csv 等から、FCW・AEB・LDW 等のアラート名と開始／終了イベントの粒度を確定する
-- サブ論点: (1) alert_dictionary.csv、(2) サードパーティ実装（TeslaMate 等）でのアラート利用例
-- 扱い済み（調べない）: 43 §3.1 の全ソース
-- テーマ固有の完了条件: アラート名と audiences を表にする
-- 効く層: L0、ラベル設計
-
 ## 完了
+
+- 2026-12-03 B-40 完了 → research/45_tesla_alert_names_and_granularity.md（alert_dictionary.csv は公式リポジトリに存在せず＝前提が誤り。ADAS アラート名は Tessie 等の非公式サイトの抜粋のみ。B-14/15/16/19/20/26/36/39 は I-01 のため見送り）
 
 - 2026-12-02 B-38 完了 → research/44_japan_turn_signal_nonuse_measurements.md（日本の交差点右左折の無点灯率は未発見。Honda 観察で30m以上手前の点灯13.3%・0〜10mが35.2%、JAF Mate 高速車線変更で3秒以上前1.5%、全て抜粋のみ。B-14/15/16/19/20/26/36/39 は I-01 のため見送り）
 - 2026-11-30 B-35 完了 → research/42_japan_digital_tachograph_and_oem_cloud_safety_events.md（デジタコの ADAS 入力公開は未発見。日野・ふそう(docomap)・日産にクラウド側の作動通知表示（種別不明）。標準APIは急ブレーキ中心。全27件抜粋のみ。B-14/15/16/19/20/26/36 は I-01 のため見送り）

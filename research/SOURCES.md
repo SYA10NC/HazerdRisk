@@ -3,8 +3,8 @@
 `python3 scripts/sources_index.py` で再生成する。手で編集しない。
 新しい調査では、ここにあるURLを「新規ソース」として数えない（再確認目的の再掲は可、その旨を注記）。
 
-- ユニークURL数: 1349
-- 複数ファイルで重複: 56
+- ユニークURL数: 1366
+- 複数ファイルで重複: 58
 
 ## news/2026-11.md（70件）
 
@@ -78,6 +78,10 @@
 - https://trid.trb.org/View/2736805
 - https://trid.trb.org/View/2743033
 - https://tweedekamer.nl/downloads/document?id=2026D53459
+
+## news/2026-12.md（1件）
+
+- https://public-inspection.federalregister.gov/2026-24140.pdf
 
 ## research/01_can_driving_behavior_detection.md（32件）
 
@@ -1547,3 +1551,25 @@
 - https://trid.trb.org/view/1378325
 - https://webview.isho.jp/journal/detail/abs/10.32118/cr035010070
 - https://www8.cao.go.jp/koutu/taisaku/r06kou_haku/zenbun/genkyo/h1/h1b1s2_5.html
+
+## research/45_tesla_alert_names_and_granularity.md（19件）
+
+- https://developer.tesla.com/docs/fleet-api/fleet-telemetry/available-data
+- https://developer.tessie.com/reference/access-tesla-fleet-telemetry
+- https://github.com/core-hacked/tesla-alerts-dictionary
+- https://github.com/teslamotors/fleet-telemetry
+- https://github.com/teslamotors/fleet-telemetry/blob/2cb04c30d25fcf643ed34dc96f4627dcee588c7a/README.md?plain=1
+- https://github.com/teslamotors/fleet-telemetry/tree/main/doc
+- https://github.com/teslamotors/fleet-telemetry/tree/main/tools
+- https://raw.githubusercontent.com/teslamotors/fleet-telemetry/main/protos/vehicle_alert.proto
+- https://stats.tessie.com/alerts/APP_w050_aeb_event
+- https://stats.tessie.com/alerts/APP_w073_issueEscalatedLDW
+- https://stats.tessie.com/alerts/APP_w260_collisionWarningEvent
+- https://stats.tessie.com/alerts/APP_w263_lssAbort
+- https://stats.tessie.com/alerts/APP_w270_blindspotRestricted
+- https://stats.tessie.com/alerts/APP_w273_lssEvent
+- https://stats.tessie.com/alerts/DAS_w073_issueEscalatedLDW
+- https://stats.tessie.com/alerts/DI_a130_aebFault
+- https://stats.tessie.com/alerts/EPBL_a180_dynamicActive
+- https://tesla.com/ownersmanual/model3/en_co/GUID-8EA7EF10-7D27-42AC-A31A-96BCE5BC0A85.html
+- https://tesla.com/ownersmanual/model3/en_hk/GUID-9A3F0F72-71F4-433D-B68B-0A472A9359DF.html
