@@ -208,3 +208,8 @@
 ### I-xx [環境] 2026-12-03 も WebFetch 不可（I-01 継続）
 - 事実: arxiv.org・tesla.com・stats.tessie.com・tesla-alerts-dictionary.corehacked.com が名前解決失敗。github.com のみ可。B-40 の前提「alert_dictionary.csv」は公式リポジトリに無く、BACKLOG の前提記述が誤りだった（45 で確認）
 - 状態: 要オーナー対応
+
+### I-xx [環境] 2026-12-04 も WebFetch 不可（I-01 継続）
+- 事実: arxiv.org・eur-lex.europa.eu が名前解決失敗。WebSearch のみ可。46 は全件抜粋のみ。B-15/16/19/20/26/36/39 は見送り
+- 追加: 検索ツールの要約は URL と主張の対応が曖昧な場合がある（news の MLIT 検討会 URL は推定）。サブエージェントの報告で「日本語ソース0件」が出たため、日本語クエリの精度に課題
+- 状態: 要オーナー対応（eur-lex.europa.eu・unece.org・arxiv.org の許可）

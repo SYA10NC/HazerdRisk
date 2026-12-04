@@ -133,3 +133,5 @@
 44. [44_japan_turn_signal_nonuse_measurements.md](44_japan_turn_signal_nonuse_measurements.md) — 日本の交差点右左折でのウインカー不使用・点灯遅れの実測（B-38）。無点灯率の母数つき実測は未発見。Honda 観察で30m以上手前の点灯13.3%・0〜10m 35.2%、JAF Mate 高速車線変更で3秒以上前1.5%。全て抜粋のみ。
 
 45. [45_tesla_alert_names_and_granularity.md](45_tesla_alert_names_and_granularity.md) — Tesla vehicle_alert の ADAS アラート名と粒度（B-40）。alert_dictionary.csv は公式リポジトリに存在せず。AEB(APP_w050)・FCW(APP_w260)・LDW エスカレーション(APP_w073) 等の名称は非公式統計サイトの抜粋のみ。
+
+46. [46_ddaw_addw_application_dates_and_test_procedures.md](46_ddaw_addw_application_dates_and_test_procedures.md) — DDAW/ADDW の適用時期と試験法（B-14）。適用日は二次で一致（DDAW 2022-07-06/2024-07-07、ADDW 2024-07-07/2026-07-07）、DDAW 試験は10名・KSS7以上で真陽性。UN R182/R183 採択と国内 DMS 義務化（新型車2031-09）は二次のみ。全件抜粋のみ。

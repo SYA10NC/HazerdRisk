@@ -3,8 +3,8 @@
 `python3 scripts/sources_index.py` で再生成する。手で編集しない。
 新しい調査では、ここにあるURLを「新規ソース」として数えない（再確認目的の再掲は可、その旨を注記）。
 
-- ユニークURL数: 1366
-- 複数ファイルで重複: 58
+- ユニークURL数: 1395
+- 複数ファイルで重複: 59
 
 ## news/2026-11.md（70件）
 
@@ -79,8 +79,9 @@
 - https://trid.trb.org/View/2743033
 - https://tweedekamer.nl/downloads/document?id=2026D53459
 
-## news/2026-12.md（1件）
+## news/2026-12.md（2件）
 
+- https://mlit.go.jp/report/press/jidosha10_hh_000360.html
 - https://public-inspection.federalregister.gov/2026-24140.pdf
 
 ## research/01_can_driving_behavior_detection.md（32件）
@@ -1573,3 +1574,35 @@
 - https://stats.tessie.com/alerts/EPBL_a180_dynamicActive
 - https://tesla.com/ownersmanual/model3/en_co/GUID-8EA7EF10-7D27-42AC-A31A-96BCE5BC0A85.html
 - https://tesla.com/ownersmanual/model3/en_hk/GUID-9A3F0F72-71F4-433D-B68B-0A472A9359DF.html
+
+## research/46_ddaw_addw_application_dates_and_test_procedures.md（29件）
+
+- https://alwaycare.com/blog/EU-GSR-Compliance-Guide-Driver-Monitoring-Systems-DMS-Fatigue-Detection-Mandates_b37042
+- https://autoscout24.nl/informeren/autonieuws/sinds-7-juli-zit-het-meest-irritante-systeem-verplicht-in-elke-nieuwe-auto
+- https://autotouring.acl.lu/?p=9145
+- https://bestcarweb.jp/fullload/1646031
+- https://boe.es/doue/2023/2590/L00001-00017.pdf
+- https://cdn.euroncap.com/cars/assets/Euro_NCAP_Protocol_Safe_Driving_Driver_Engagement_v1_2_ebce03a443.pdf
+- https://cdn.euroncap.com/cars/assets/SD_202_Driver_Monitoring_Test_Procedure_v1_2_d3420cb629.pdf
+- https://cdn.euroncap.com/cars/assets/sd_202_driver_monitoring_test_procedure_v11_58ce3b3a54.pdf
+- https://data.consilium.europa.eu/doc/document/ST-11895-2023-ADD-1/en/pdf
+- https://efta.int/eea-lex/32021R1341
+- https://efta.int/eea-lex/32023r2590
+- https://etsc.eu/wp-content/uploads/2023-01-18-ETSC-Letter-on-Concerns-ADDW-System-Requirements.pdf
+- https://eyeware.tech/blog/addw-eu-driver-distraction-warning-eye-tracking
+- https://globalautoregs.com/modifications/2675
+- https://legislation.gov.uk/eur/2019/2144/article/19/2020-12-31/data.pdf
+- https://lovguiden.dk/en/det-offentlige/eur-lex-eu-tidende/2026-11-13-un-regulation-182-new-global-rules-for-drowsiness-warnings-in-vehicles
+- https://lovguiden.dk/en/det-offentlige/eur-lex-eu-tidende/2026-11-13-un-regulation-183-global-rules-for-camera-based-driver-distraction-warnings
+- https://mlit.go.jp/report/press/content/002024951.pdf
+- https://monoist.itmedia.co.jp/mn/spv/2610/01/news038.html
+- https://onlinelibrary.wiley.com/doi/10.1111/jsr.14259
+- https://optalert.com/eu-gsr-ddaw-compliance
+- https://optalert.com/wp-content/uploads/2023/05/IDIADA_ADAS2302005_REPORT_Driver-Drowsiness-Metrics-for-DDAW-and-Euro-NCAP-1.pdf
+- https://service-public.gouv.fr/particuliers/actualites/A18954?lang=en
+- https://smarteye.se/blog/4-key-things-about-the-new-addw-regulation
+- https://smarteye.se/blog/what-to-know-about-ddaw-and-addw-systems
+- https://thenextweb.com/news/eu-vehicle-safety-rules-gsr-phase-two
+- https://trl.co.uk/uploads/trl/documents/PPR2068-Driver-Fatigue-and-Attention-Monitoring_1.pdf
+- https://unece.org/media/transport/Vehicle-Regulations/press/412103
+- https://unece.org/sites/default/files/2025-10/ECE-TRANS-WP.29-GRSG-2025-50e.pdf
