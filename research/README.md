@@ -135,3 +135,5 @@
 45. [45_tesla_alert_names_and_granularity.md](45_tesla_alert_names_and_granularity.md) — Tesla vehicle_alert の ADAS アラート名と粒度（B-40）。alert_dictionary.csv は公式リポジトリに存在せず。AEB(APP_w050)・FCW(APP_w260)・LDW エスカレーション(APP_w073) 等の名称は非公式統計サイトの抜粋のみ。
 
 46. [46_ddaw_addw_application_dates_and_test_procedures.md](46_ddaw_addw_application_dates_and_test_procedures.md) — DDAW/ADDW の適用時期と試験法（B-14）。適用日は二次で一致（DDAW 2022-07-06/2024-07-07、ADDW 2024-07-07/2026-07-07）、DDAW 試験は10名・KSS7以上で真陽性。UN R182/R183 採択と国内 DMS 義務化（新型車2031-09）は二次のみ。全件抜粋のみ。
+
+47. [47_false_activation_test_criteria_ncap_fmvss_un_jncap.md](47_false_activation_test_criteria_ncap_fmvss_un_jncap.md) — 誤警報・不要作動の評価基準（B-42）。Euro NCAP 2026 に誤警報の減点式は未発見（2000 km 実路で記録、スコア化は 2029 年とする報道、食い違いあり）。不要作動の試験は FMVSS 127 S5.3 と UN R152 Annex 3 App.2（停止車両2台の間の通過など）。IIHS FCW は衝突予測2.1秒前の警報。全件抜粋のみ。

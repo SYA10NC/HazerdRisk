@@ -99,7 +99,17 @@
 - テーマ固有の完了条件: 新しいファイルは作らず 46 への追記・【訂正】で完了
 - 効く層: L3、L6
 
+### B-43 Euro NCAP・FMVSS 127 S5.3・UN R152 の不要作動条項の本文確認
+- 前提: ISSUES I-01 解消後（cdn.euroncap.com・ecfr.gov・unece.org・mlit.go.jp の本文が要る）
+- ゴール: 47 で抜粋のみだった不要作動の試験シナリオ・判定量・閾値（S5.3、R152 Annex 3 Appendix 2、Euro NCAP penalty 式）を条項番号付きで確定する
+- サブ論点: (1) Euro NCAP Vehicle Assistance・Assisted Driving v1.2、(2) 571.127 S5.3/S6.x と 2024-09054 前文、(3) R152 Annex 3 App.2 と児島・波多野 2021
+- 扱い済み（調べない）: 47 の全ソースの範囲。新しい論点は足さない
+- テーマ固有の完了条件: 新しいファイルは作らず 47 への追記・【訂正】で完了
+- 効く層: L3、L5、L6
+
 ## 完了
+
+- 2026-12-05 B-42 完了 → research/47_false_activation_test_criteria_ncap_fmvss_un_jncap.md（誤警報・不要作動の評価基準。全件抜粋のみ。B-17 は 39 と重複のため見送り（参照: 39）、他は I-01 のため見送り）
 
 - 2026-12-04 B-14 完了 → research/46_ddaw_addw_application_dates_and_test_procedures.md（全27件抜粋のみ。適用日は二次で一致、原文は I-01 のため未確認。UN R182/R183 は二次のみ。B-15/16/19/20/26/36/39 は見送り）
 

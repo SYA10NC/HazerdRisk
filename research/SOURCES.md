@@ -3,8 +3,8 @@
 `python3 scripts/sources_index.py` で再生成する。手で編集しない。
 新しい調査では、ここにあるURLを「新規ソース」として数えない（再確認目的の再掲は可、その旨を注記）。
 
-- ユニークURL数: 1395
-- 複数ファイルで重複: 59
+- ユニークURL数: 1431
+- 複数ファイルで重複: 62
 
 ## news/2026-11.md（70件）
 
@@ -79,8 +79,10 @@
 - https://trid.trb.org/View/2743033
 - https://tweedekamer.nl/downloads/document?id=2026D53459
 
-## news/2026-12.md（2件）
+## news/2026-12.md（4件）
 
+- https://arxiv.org/abs/2605.23471
+- https://bsrweb.jp/article/000598
 - https://mlit.go.jp/report/press/jidosha10_hh_000360.html
 - https://public-inspection.federalregister.gov/2026-24140.pdf
 
@@ -1606,3 +1608,44 @@
 - https://trl.co.uk/uploads/trl/documents/PPR2068-Driver-Fatigue-and-Attention-Monitoring_1.pdf
 - https://unece.org/media/transport/Vehicle-Regulations/press/412103
 - https://unece.org/sites/default/files/2025-10/ECE-TRANS-WP.29-GRSG-2025-50e.pdf
+
+## research/47_false_activation_test_criteria_ncap_fmvss_un_jncap.md（38件）
+
+- https://atic-ts.com/false-reaction-test-is-required-for-un-r152-aebs-system
+- https://autoexpress.co.uk/features/370937/we-must-stop-car-driver-assist-tech-being-big-turn-drivers
+- https://autonext.co/news/euro-ncap-annoying-safety-warnings-2029
+- https://car-2-car.org/fileadmin/documents/Publications/euroncap-roadmap-2025-v4.pdf
+- https://cdn.euroncap.com/cars/assets/Euro_NCAP_Protocol_Assisted_Driving_v1_2_7150e4e41e.pdf
+- https://cdn.euroncap.com/cars/assets/Euro_NCAP_Protocol_Overall_Assessment_v10_1_7da9b490b2.pdf
+- https://cdn.euroncap.com/cars/assets/Euro_NCAP_Protocol_Safe_Driving_Driver_Engagement_v1_2_ebce03a443.pdf
+- https://cdn.euroncap.com/cars/assets/Euro_NCAP_Protocol_Safe_Driving_Vehicle_Assistance_v1_2_b6fb486fa6.pdf
+- https://cdn.euroncap.com/cars/assets/euro_ncap_aeb_c2c_test_protocol_v43_1e6ed06def.pdf
+- https://ddi2026.org/wp-content/uploads/2026/10/Keynote-1-Adriano-Palao.pdf
+- https://drive.com.au/news/euro-ncap-declares-war-on-the-annoying-safety-systems-it-demanded
+- https://ecfr.gov/current/title-49/subtitle-B/chapter-V/part-571/subpart-B/section-571.127
+- https://federalregister.gov/documents/2023/06/13/2023-11863/federal-motor-vehicle-safety-standards-automatic-emergency-braking-systems-for-light-vehicles
+- https://federalregister.gov/documents/2024/05/09/2024-09054/federal-motor-vehicle-safety-standards-automatic-emergency-braking-systems-for-light-vehicles
+- https://federalregister.gov/documents/2025/09/22/2025-18285/new-car-assessment-program-ncap-notice-delay-of-program-updates
+- https://govinfo.gov/content/pkg/FR-2024-12-03/html/2024-27447.htm
+- https://iihs.org/ratings/about-our-tests/front-crash-prevention-vehicle-to-vehicle
+- https://law.cornell.edu/cfr/text/49/571.127
+- https://mlit.go.jp/common/000194113.pdf
+- https://mlit.go.jp/jidosha/anzen/01asv/data/asv5report.pdf
+- https://mlit.go.jp/jidosha/anzen/01asv/data/asv5report_appendix.pdf
+- https://mlit.go.jp/jidosha/anzen/02assessment/data/r5_1_1_2_2.pdf
+- https://mlit.go.jp/jidosha/anzen/02assessment/data/r5_1_1_3.pdf
+- https://mlit.go.jp/jidosha/anzen/02assessment/data/r7_3_2.pdf
+- https://mlit.go.jp/jidosha/content/S145-2.pdf
+- https://mlit.go.jp/jidosha/un/UN_R130.pdf
+- https://nelsonmullins.com/insights/blogs/driving-forward-developments-in-transportation-law-and-innovation/all/the-road-ahead-for-fmvss-127-whither-the-automatic-emergency-braking-mandate
+- https://nhtsa.gov/node/133776
+- https://nhtsa.gov/sites/nhtsa.gov/files/2024-11/NCAP-Final-Decision-Notice-Advanced-Driver-Assistance-Systems-Roadmap-11182024-web.pdf
+- https://paultan.org/2025/11/28/euro-ncap-2026-protocol-targets-annoying-adas-warnings-interventions-physical-buttons-availability
+- https://public-inspection.federalregister.gov/2026-24140.pdf
+- https://recordinglaw.com/news/nhtsa-aeb-fmvss-127-compliance-delay-proposed
+- https://repairerdrivennews.com/2026/12/01/nhtsa-pushes-back-new-car-aeb-requirement-by-2-years
+- https://stapp.org/wp-content/uploads/69th-Stapp-Keynote-Presentation-Euro-NCAP.pdf
+- https://tech.jsae.or.jp/paperinfo/ja/content/jt202102.20
+- https://unece.org/sites/default/files/2024-04/R152r2E.pdf
+- https://vboxautomotive.co.uk/en/why-euro-ncap-is-shifting-the-rules-of-adas-testing-expert-insights-from-wesley-hulshof
+- https://webarchive.library.unt.edu/web/20161101030520/http://www.safercar.gov/staticfiles/safercar/NCAP/FCW_NCAP_Test_Procedure_2-7-2013.pdf
