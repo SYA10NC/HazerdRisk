@@ -3,7 +3,7 @@
 `python3 scripts/sources_index.py` で再生成する。手で編集しない。
 新しい調査では、ここにあるURLを「新規ソース」として数えない（再確認目的の再掲は可、その旨を注記）。
 
-- ユニークURL数: 1431
+- ユニークURL数: 1464
 - 複数ファイルで重複: 62
 
 ## news/2026-11.md（70件）
@@ -79,12 +79,14 @@
 - https://trid.trb.org/View/2743033
 - https://tweedekamer.nl/downloads/document?id=2026D53459
 
-## news/2026-12.md（4件）
+## news/2026-12.md（6件）
 
+- https://arxiv.org/abs/2509.02871
 - https://arxiv.org/abs/2605.23471
 - https://bsrweb.jp/article/000598
 - https://mlit.go.jp/report/press/jidosha10_hh_000360.html
 - https://public-inspection.federalregister.gov/2026-24140.pdf
+- https://waymo.com/blog/2026/10/toyota-bz4x-partnership
 
 ## research/01_can_driving_behavior_detection.md（32件）
 
@@ -1649,3 +1651,37 @@
 - https://unece.org/sites/default/files/2024-04/R152r2E.pdf
 - https://vboxautomotive.co.uk/en/why-euro-ncap-is-shifting-the-rules-of-adas-testing-expert-insights-from-wesley-hulshof
 - https://webarchive.library.unt.edu/web/20161101030520/http://www.safercar.gov/staticfiles/safercar/NCAP/FCW_NCAP_Test_Procedure_2-7-2013.pdf
+
+## research/48_road_friction_and_weather_estimation_from_can.md（31件）
+
+- https://acl.kaist.ac.kr/wp-content/uploads/2021/10/2019ITS_HYH.pdf
+- https://aip.org/inside-science/how-much-does-precipitation-increase-the-risk-of-car-crashes
+- https://arxiv.org/abs/1709.05379
+- https://arxiv.org/abs/1908.00452
+- https://arxiv.org/abs/2606.02762
+- https://cdn.euroncap.com/media/79864/euro-ncap-aeb-c2c-test-protocol-v43.pdf
+- https://data.epo.org/gpi/EP3842307A1
+- https://digitalcommons.usf.edu/cutr_facpub/114
+- https://giho.mitsubishielectric.co.jp/giho/pdf/2010/1009112.pdf
+- https://global.honda/jp/technical-review/papers/10003310
+- https://govinfo.gov/content/pkg/FR-2024-05-09/pdf/2024-09054.pdf
+- https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/11124193
+- https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/11639177
+- https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/12179768
+- https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/8180518
+- https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/9984564
+- https://iso.org/standard/56655.html
+- https://itskrs.its.dot.gov/2022-l01108
+- https://jstage.jst.go.jp/article/jrsj1983/26/6/26_6_568/_article/-char/ja
+- https://jstage.jst.go.jp/article/jsaeronbun/56/4/56_20254364/_article/-char/en
+- https://marklines.com/statics/unece/pdf_202006/R152e.pdf
+- https://odr.chalmers.se/bitstream/20.500.12380/300762/1/2020-05%20Florian%20Minges.pdf
+- https://ops.fhwa.dot.gov/publications/viirpt/sec5.htm
+- https://pmc.ncbi.nlm.nih.gov/articles/PMC11554202
+- https://police.pref.hokkaido.lg.jp/statis/jiko/jiko-surippu/jiko-surippu.pdf
+- https://pure.bit.edu.cn/zh/publications/road-slippery-state-aware-adaptive-collision-warning-method-for-i
+- https://research.chalmers.se/en/publication/516423
+- https://rosap.ntl.bts.gov/view/dot/32155/dot_32155_DS1.pdf
+- https://spectrum.ieee.org/a-driving-app-that-crowdsources-the-weather-
+- https://swov.nl/en/fact/weather-11-which-weather-conditions-are-most-common-crashes-and-how-dangerous-are-they
+- https://weathernews.jp/news/202611/240141

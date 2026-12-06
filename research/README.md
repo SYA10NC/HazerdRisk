@@ -137,3 +137,5 @@
 46. [46_ddaw_addw_application_dates_and_test_procedures.md](46_ddaw_addw_application_dates_and_test_procedures.md) — DDAW/ADDW の適用時期と試験法（B-14）。適用日は二次で一致（DDAW 2022-07-06/2024-07-07、ADDW 2024-07-07/2026-07-07）、DDAW 試験は10名・KSS7以上で真陽性。UN R182/R183 採択と国内 DMS 義務化（新型車2031-09）は二次のみ。全件抜粋のみ。
 
 47. [47_false_activation_test_criteria_ncap_fmvss_un_jncap.md](47_false_activation_test_criteria_ncap_fmvss_un_jncap.md) — 誤警報・不要作動の評価基準（B-42）。Euro NCAP 2026 に誤警報の減点式は未発見（2000 km 実路で記録、スコア化は 2029 年とする報道、食い違いあり）。不要作動の試験は FMVSS 127 S5.3 と UN R152 Annex 3 App.2（停止車両2台の間の通過など）。IIHS FCW は衝突予測2.1秒前の警報。全件抜粋のみ。
+
+48. [48_road_friction_and_weather_estimation_from_can.md](48_road_friction_and_weather_estimation_from_can.md) — 路面μ・気象のCAN推定と警報閾値補正（B-44）。CAN公開信号のみで路面状態を分類した実車研究は arXiv 2606.02762（雪氷対ドライ、精度未確認）が最も近い。補正研究はカメラ前提、UN R152 は乾燥路（PBC 0.9）固定。ワイパー・外気温・ABS は補強証拠として使う例が一貫。全件抜粋のみ。

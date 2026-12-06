@@ -218,3 +218,7 @@
 - 事実: arxiv.org・eur-lex.europa.eu が名前解決失敗。WebSearch のみ可。46 は全件抜粋のみ。B-15/16/19/20/26/36/39 は見送り
 - 追加: 検索ツールの要約は URL と主張の対応が曖昧な場合がある（news の MLIT 検討会 URL は推定）。サブエージェントの報告で「日本語ソース0件」が出たため、日本語クエリの精度に課題
 - 状態: 要オーナー対応（eur-lex.europa.eu・unece.org・arxiv.org の許可）
+
+### I-xx [環境] 2026-12-06 も WebFetch 不可（I-01 継続）
+- 事実: arxiv.org・cdn.euroncap.com・digitalcommons.usf.edu・pure.bit.edu.cn・acl.kaist.ac.kr・global.honda・swov.nl・weathernews.jp 等が名前解決失敗。BACKLOG の B-15/16/19/20/26/36/39/41/43 が全て I-01 待ちとなり、新テーマ B-44〜46 を補充した。48 は全件抜粋のみ
+- 状態: 要オーナー対応（arxiv.org・eur-lex.europa.eu・unece.org 等の許可）
