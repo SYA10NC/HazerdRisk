@@ -3,8 +3,8 @@
 `python3 scripts/sources_index.py` で再生成する。手で編集しない。
 新しい調査では、ここにあるURLを「新規ソース」として数えない（再確認目的の再掲は可、その旨を注記）。
 
-- ユニークURL数: 1464
-- 複数ファイルで重複: 62
+- ユニークURL数: 1526
+- 複数ファイルで重複: 63
 
 ## news/2026-11.md（70件）
 
@@ -1685,3 +1685,69 @@
 - https://spectrum.ieee.org/a-driving-app-that-crowdsources-the-weather-
 - https://swov.nl/en/fact/weather-11-which-weather-conditions-are-most-common-crashes-and-how-dangerous-are-they
 - https://weathernews.jp/news/202611/240141
+
+## research/49_vehicle_degradation_brake_tire_mass_from_can.md（63件）
+
+- https://amsdottorato.unibo.it/id/eprint/11739/1/Thesis_AMS_AI.pdf
+- https://austria-forum.org/web-books/en/tireroad00en2015isds/000038
+- https://cecas.clemson.edu/~avahidi/wp-content/uploads/2016/11/vsd2004vahidi.pdf
+- https://crashstats.nhtsa.dot.gov/Api/Public/Publication/811617
+- https://crashstats.nhtsa.dot.gov/Api/Public/ViewPublication/811681
+- https://digitallibrary.un.org/record/665531/files/%5BE_%5DECE_TRANS_WP.29_2009_129-EN.pdf
+- https://eur-lex.europa.eu/eli/reg/2021/1463/oj/eng
+- https://federalregister.gov/documents/2005/04/08/05-6741/federal-motor-vehicle-safety-standards-tire-pressure-monitoring-systems-controls-and-displays
+- https://fnc.itu.int/wp-content/uploads/2021/12/Seiniger-Patrick.pdf
+- https://hondainfocenter.com/Terms-and-Technologies/_content/Terms-and-Technologies/Indirect-Tire-Pressure-Monitoring-System-TPMS-Select-Vehicles
+- https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/10328921
+- https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/10350950
+- https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/11603083
+- https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/11654877
+- https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/11841058
+- https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/12275396
+- https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/12325396
+- https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/12565182
+- https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/6167357
+- https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/7203579
+- https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/7988243
+- https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/8267485
+- https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/8868290
+- https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/9757999
+- https://info.ornl.gov/sites/publications/files/Pub33488.pdf
+- https://law.cornell.edu/cfr/text/49/571.138
+- https://legislation.gov.au/F2022L00211/asmade/2022-03-01/text/original/pdf
+- https://mdpi.com/2075-1702/10/10/895
+- https://mlit.go.jp/common/001021365.pdf
+- https://msd.unimelb.edu.au/thus/publications/httpswww.sciencedirect.com/sciencearticlepiiS0001457526002447via3Dihub
+- https://ncbi.nlm.nih.gov/pmc/articles/PMC10781386
+- https://nilim.go.jp/lab/bcg/siryou/tnn/tnn0873pdf/ks087306.pdf
+- https://patents.google.com/patent/JP2010023673
+- https://patents.google.com/patent/JP2021092431A/ja
+- https://patents.google.com/patent/JP3055293B2/ja
+- https://patents.google.com/patent/JPH08127207A/ja
+- https://patents.google.com/patent/JPS62149503A/ja
+- https://patents.google.com/patent/US10166980
+- https://patents.google.com/patent/US10427664
+- https://patents.google.com/patent/US11685326
+- https://patents.google.com/patent/US5299452
+- https://patents.google.com/patent/US6803530
+- https://patents.google.com/patent/US8573045
+- https://patents.google.com/patent/US8788176
+- https://patents.google.com/patent/US9145034
+- https://patents.google.com/patent/US9421839
+- https://patents.google.com/patent/US9527352
+- https://patents.justia.com/patent/20230134660
+- https://public.websites.umich.edu/~annastef/papers_Long_ctrl/IMECE2003_42807.pdf
+- https://public.websites.umich.edu/~annastef/papers_Long_ctrl/JournalPaperMassGrade_Final.pdf
+- https://rosap.ntl.bts.gov/view/dot/34015/dot_34015_DS1.pdf
+- https://saemobilus.sae.org/articles/accuracy-requirements-road-friction-coefficient-estimation-of-a-friction-adaptive-automatic-emergency-braking-system-a-software-solution-integrated-chassis-control-systems-10-10-02-0016
+- https://saemobilus.sae.org/articles/development-adaptive-algorithm-automatic-emergency-braking-system-10-10-01-0008
+- https://saemobilus.sae.org/content/2011-01-0991
+- https://saemobilus.sae.org/content/2020-01-1646
+- https://saemobilus.sae.org/content/2022-01-1161
+- https://saemobilus.sae.org/content/2024-26-0032
+- https://saemobilus.sae.org/papers/comparative-analysis-mass-estimation-methods-heavy-duty-vehicles-varying-payload-conditions-2025-01-8209
+- https://saemobilus.sae.org/papers/vehicle-mass-estimation-heavy-duty-vehicle-2015-01-2742
+- https://tech.jsae.or.jp/paperinfo/en/content/p202201.245
+- https://techinfo.honda.com/rjanisis/pubs/om/ah/a30b2323iom/enu/details/131245047-31524.html
+- https://tirereview.com/honda-tpms-what-you-need-to-know
+- https://whatcar.com/news/incorrectly-inflated-tyres-could-cost-you-150-a-year/n27980

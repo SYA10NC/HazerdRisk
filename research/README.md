@@ -139,3 +139,5 @@
 47. [47_false_activation_test_criteria_ncap_fmvss_un_jncap.md](47_false_activation_test_criteria_ncap_fmvss_un_jncap.md) — 誤警報・不要作動の評価基準（B-42）。Euro NCAP 2026 に誤警報の減点式は未発見（2000 km 実路で記録、スコア化は 2029 年とする報道、食い違いあり）。不要作動の試験は FMVSS 127 S5.3 と UN R152 Annex 3 App.2（停止車両2台の間の通過など）。IIHS FCW は衝突予測2.1秒前の警報。全件抜粋のみ。
 
 48. [48_road_friction_and_weather_estimation_from_can.md](48_road_friction_and_weather_estimation_from_can.md) — 路面μ・気象のCAN推定と警報閾値補正（B-44）。CAN公開信号のみで路面状態を分類した実車研究は arXiv 2606.02762（雪氷対ドライ、精度未確認）が最も近い。補正研究はカメラ前提、UN R152 は乾燥路（PBC 0.9）固定。ワイパー・外気温・ABS は補強証拠として使う例が一貫。全件抜粋のみ。
+
+49. [49_vehicle_degradation_brake_tire_mass_from_can.md](49_vehicle_degradation_brake_tire_mass_from_can.md) — ブレーキ劣化・タイヤ状態・積載質量のCAN推定と警報閾値補正（約49件、全て抜粋のみ）。推定手法は特許・SAE にあるが、推定値を閾値へ反映した例は Ford 特許等のみで実車評価は未発見
