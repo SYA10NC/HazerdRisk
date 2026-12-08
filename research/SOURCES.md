@@ -3,7 +3,7 @@
 `python3 scripts/sources_index.py` で再生成する。手で編集しない。
 新しい調査では、ここにあるURLを「新規ソース」として数えない（再確認目的の再掲は可、その旨を注記）。
 
-- ユニークURL数: 1526
+- ユニークURL数: 1564
 - 複数ファイルで重複: 63
 
 ## news/2026-11.md（70件）
@@ -79,12 +79,13 @@
 - https://trid.trb.org/View/2743033
 - https://tweedekamer.nl/downloads/document?id=2026D53459
 
-## news/2026-12.md（6件）
+## news/2026-12.md（7件）
 
 - https://arxiv.org/abs/2509.02871
 - https://arxiv.org/abs/2605.23471
 - https://bsrweb.jp/article/000598
 - https://mlit.go.jp/report/press/jidosha10_hh_000360.html
+- https://mlit.go.jp/report/press/jidosha10_hh_000362.html
 - https://public-inspection.federalregister.gov/2026-24140.pdf
 - https://waymo.com/blog/2026/10/toyota-bz4x-partnership
 
@@ -1751,3 +1752,43 @@
 - https://techinfo.honda.com/rjanisis/pubs/om/ah/a30b2323iom/enu/details/131245047-31524.html
 - https://tirereview.com/honda-tpms-what-you-need-to-know
 - https://whatcar.com/news/incorrectly-inflated-tyres-could-cost-you-150-a-year/n27980
+
+## research/50_road_geometry_grade_curve_wrongway_from_can.md（37件）
+
+- https://arxiv.org/abs/2302.06265
+- https://bestcarweb.jp/?p=426995
+- https://c-nexco.co.jp/nl/safety/gyakusouboushi/status.html
+- https://car.watch.impress.co.jp/docs/news/448561.html
+- https://cts-d10resmod-prd.oit.umn.edu/pdf/mndot-2018-34.pdf
+- https://e-nexco.co.jp/pt/activity/reverse/status.html
+- https://hal.archives-ouvertes.fr/hal-00515560/file/ACC2010_Hamid_Version_Final_Final_Final.pdf
+- https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/11400929
+- https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/11548521
+- https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/11565699
+- https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/6249735
+- https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/8421648
+- https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/9638615
+- https://jstage.jst.go.jp/article/jsaeijae/10/4/10_20194118/_article/-char/ja
+- https://jstage.jst.go.jp/article/jsaeronbun/41/5/41_5_981/_article/-char/en
+- https://jstage.jst.go.jp/article/jste/8/2/8_A_291/_article/-char/en
+- https://jstage.jst.go.jp/article/kikaic1979/63/615/63_615_3892/_article/-char/en
+- https://link.springer.com/chapter/10.1007/978-3-031-70392-8_102
+- https://lsvr.psu.edu/files/2020/08/Kidambi_methods_vehicle_mass_road_grade_estimation.pdf
+- https://mdpi.com/2075-1702/10/10/835/htm
+- https://media.ford.com/content/fordmedia/feu/en/news/2018/08/06/new-tech-for-all-new-ford-focus-could-help-prevent-the-nightmare.html
+- https://mlit.go.jp/road/ir/ir-council/keizai_senryaku/pdf/r4_88.pdf
+- https://mlit.go.jp/road/ir/ir-council/reverse_run/pdf09/03.pdf
+- https://monoist.itmedia.co.jp/mn/spv/1810/11/news035.html
+- https://ncbi.nlm.nih.gov/pmc/articles/PMC8378712
+- https://npa.go.jp/hakusyo/r02/honbun/html/wf113000.html
+- https://odr.chalmers.se/items/6a50fd08-8578-41a7-8b9d-e3fe44f0af3a/full
+- https://odr.chalmers.se/server/api/core/bitstreams/4dcc267f-14c4-4320-8536-63f4d02cfbd5/content
+- https://ore.exeter.ac.uk/repository/handle/10871/134485
+- https://repository.tudelft.nl/record/uuid:964f797c-b8b4-41b8-a160-67426306444b
+- https://rosap.ntl.bts.gov/view/dot/30251/dot_30251_DS1.pdf
+- https://rosap.ntl.bts.gov/view/dot/40071/dot_40071_DS1.pdf
+- https://saemobilus.sae.org/content/2006-01-3556
+- https://saemobilus.sae.org/content/2018-01-0529
+- https://spectrum.ieee.org/bosch-saves-us-from-wrongway-driving
+- https://websites.umich.edu/~annastef/papers/massandtimevaryinggradeestimation.pdf
+- https://www8.cao.go.jp/koutu/taisaku/h28kou_haku/gaiyo/topics/topic01.html

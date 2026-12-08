@@ -227,3 +227,7 @@
 - 事実: arxiv.org・patents.google.com・ncbi.nlm.nih.gov が名前解決失敗。49 は全件抜粋のみ。B-15/16/19/20/26/36/39/41/43 は見送り
 - 追加: 特許ソースが多く、出願人・年が抜粋で取れない。特許の存在は量産実装の証拠にならない（49 に明記）
 - 状態: 要オーナー対応（arxiv.org・patents.google.com・unece.org・eur-lex.europa.eu の許可）
+
+### I-xx [環境] 2026-12-08 も WebFetch 不可（I-01 継続）
+- 事実: arxiv.org・link.springer.com・odr.chalmers.se・mlit.go.jp・e-nexco.co.jp・image-ppubs.uspto.gov・jstage 等が名前解決失敗。50 は全37件抜粋のみ。B-15/16/19/20/26/36/39/41/43 は見送り
+- 状態: 要オーナー対応（上記ホストの許可）

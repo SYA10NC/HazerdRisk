@@ -141,3 +141,5 @@
 48. [48_road_friction_and_weather_estimation_from_can.md](48_road_friction_and_weather_estimation_from_can.md) — 路面μ・気象のCAN推定と警報閾値補正（B-44）。CAN公開信号のみで路面状態を分類した実車研究は arXiv 2606.02762（雪氷対ドライ、精度未確認）が最も近い。補正研究はカメラ前提、UN R152 は乾燥路（PBC 0.9）固定。ワイパー・外気温・ABS は補強証拠として使う例が一貫。全件抜粋のみ。
 
 49. [49_vehicle_degradation_brake_tire_mass_from_can.md](49_vehicle_degradation_brake_tire_mass_from_can.md) — ブレーキ劣化・タイヤ状態・積載質量のCAN推定と警報閾値補正（約49件、全て抜粋のみ）。推定手法は特許・SAE にあるが、推定値を閾値へ反映した例は Ford 特許等のみで実車評価は未発見
+
+50. [50_road_geometry_grade_curve_wrongway_from_can.md](50_road_geometry_grade_curve_wrongway_from_can.md) — 勾配・カーブ進入・逆走のCAN代理信号（B-46、37件、全て抜粋のみ）。CAN のみで可能なのはブレーキ非介入時の勾配代理（±20%、1997年和文）、制動エネルギー積算によるブレーキ過熱代理、進行中の横加速度余裕。カーブ手前警告・逆走判定は地図/GNSS/カメラ必須で、CAN のみの逆走検出は未発見
