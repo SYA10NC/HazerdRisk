@@ -143,3 +143,5 @@
 49. [49_vehicle_degradation_brake_tire_mass_from_can.md](49_vehicle_degradation_brake_tire_mass_from_can.md) — ブレーキ劣化・タイヤ状態・積載質量のCAN推定と警報閾値補正（約49件、全て抜粋のみ）。推定手法は特許・SAE にあるが、推定値を閾値へ反映した例は Ford 特許等のみで実車評価は未発見
 
 50. [50_road_geometry_grade_curve_wrongway_from_can.md](50_road_geometry_grade_curve_wrongway_from_can.md) — 勾配・カーブ進入・逆走のCAN代理信号（B-46、37件、全て抜粋のみ）。CAN のみで可能なのはブレーキ非介入時の勾配代理（±20%、1997年和文）、制動エネルギー積算によるブレーキ過熱代理、進行中の横加速度余裕。カーブ手前警告・逆走判定は地図/GNSS/カメラ必須で、CAN のみの逆走検出は未発見
+
+51. [51_brake_pressure_decel_request_tpms_in_public_dbc.md](51_brake_pressure_decel_request_tpms_in_public_dbc.md) — ブレーキ圧・要求減速度・TPMS の公開 DBC 実態（B-47、opendbc を直接読んだ本文確認23件＋抜粋13件）。要求と実現の両方が見えるのは Rivian のみ、TPMS 圧力値は Hyundai CAN・Ford のみ、周期属性は Ford のみ。

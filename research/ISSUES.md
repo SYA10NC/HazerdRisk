@@ -231,3 +231,12 @@
 ### I-xx [環境] 2026-12-08 も WebFetch 不可（I-01 継続）
 - 事実: arxiv.org・link.springer.com・odr.chalmers.se・mlit.go.jp・e-nexco.co.jp・image-ppubs.uspto.gov・jstage 等が名前解決失敗。50 は全37件抜粋のみ。B-15/16/19/20/26/36/39/41/43 は見送り
 - 状態: 要オーナー対応（上記ホストの許可）
+
+### I-xx [環境] 2026-12-09 も WebFetch 不可（I-01 継続）
+- 事実: arxiv.org・pangea.stanford.edu・aisin.com・global.honda・ncbi が名前解決失敗。一方 Bash の git clone と raw.githubusercontent.com は到達でき、opendbc を本文確認できた（51）。GitHub 上のコード・DBC を扱うテーマは I-01 下でも本文確認が可能
+- 状態: 要オーナー対応（arxiv.org 等の許可）
+
+### I-xx [手順] セッションのブランチ指定と main 直接 push の指示が食い違う
+- 事実: 2026-12-09 の実行ではセッションが `claude/...` ブランチ上で起動した。スケジュール指示（main 直接 push）に従い main に切り替えた
+- 状態: 要オーナー確認（ルーチンの push 先ブランチ設定）
+

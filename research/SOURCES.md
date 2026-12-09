@@ -3,7 +3,7 @@
 `python3 scripts/sources_index.py` で再生成する。手で編集しない。
 新しい調査では、ここにあるURLを「新規ソース」として数えない（再確認目的の再掲は可、その旨を注記）。
 
-- ユニークURL数: 1564
+- ユニークURL数: 1582
 - 複数ファイルで重複: 63
 
 ## news/2026-11.md（70件）
@@ -1792,3 +1792,25 @@
 - https://spectrum.ieee.org/bosch-saves-us-from-wrongway-driving
 - https://websites.umich.edu/~annastef/papers/massandtimevaryinggradeestimation.pdf
 - https://www8.cao.go.jp/koutu/taisaku/h28kou_haku/gaiyo/topics/topic01.html
+
+## research/51_brake_pressure_decel_request_tpms_in_public_dbc.md（19件）
+
+- https://aisin.com/jp/technology/technicalreview/28/pdf/14.pdf
+- https://automotivetechinfo.com/wp-content/uploads/2022/04/Understanding-the-Toyota-Hybrid-Braking-System.pdf
+- https://cdn.shopify.com/s/files/1/0798/0249/files/TPMS-CR-A_-_Spec_v01.pdf
+- https://github.com/commaai/opendbc
+- https://github.com/commaai/opendbc/blob/7ee5b97b6e8b6d456c2c257bf55ec481d99de42c/opendbc/car/toyota/carcontroller.py
+- https://github.com/commaai/opendbc/blob/7ee5b97b6e8b6d456c2c257bf55ec481d99de42c/opendbc/dbc
+- https://github.com/commaai/opendbc/blob/7ee5b97b6e8b6d456c2c257bf55ec481d99de42c/opendbc/dbc/ford_lincoln_base_pt.dbc
+- https://global.honda/jp/technical-review/PDF/018-2/18-2_60.pdf
+- https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/7311163
+- https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/7647997
+- https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/8651586
+- https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/9016804
+- https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/9150109
+- https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/9260093
+- https://manualslib.com/manual/1384517/Bosch-Abs-M4.html?page=40
+- https://monoist.itmedia.co.jp/mn/spv/2103/02/news018_3.html
+- https://oguchi-rd.com/Accomplishment/Automobile/07%20Toyota%20Prius/Parameter%20IDs/Toyota%20Gen%202%20Prius%20PIDs.pdf
+- https://pmc.ncbi.nlm.nih.gov/articles/PMC11314882/table/sensors-24-04889-t001
+- https://techtips.ie/Blue-Print/toyota-prius-hybrid-regenerative-braking-1.pdf
