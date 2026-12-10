@@ -240,3 +240,7 @@
 - 事実: 2026-12-09 の実行ではセッションが `claude/...` ブランチ上で起動した。スケジュール指示（main 直接 push）に従い main に切り替えた
 - 状態: 要オーナー確認（ルーチンの push 先ブランチ設定）
 
+
+## 2026-12-10 実行分
+- I-01 継続: arxiv.org が WebFetch で名前解決失敗。Leaf 関連の mynissanleaf.com・priuschat.com・nissanleaf.carhackingwiki.com も同様に不可（抜粋のみ）。
+- 品質メモ: opendbc の clone を事前に行いサブエージェントへパスを渡す方式は、GitHub 系テーマで有効だった（本文確認が増える）。

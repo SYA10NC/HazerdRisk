@@ -3,7 +3,7 @@
 `python3 scripts/sources_index.py` で再生成する。手で編集しない。
 新しい調査では、ここにあるURLを「新規ソース」として数えない（再確認目的の再掲は可、その旨を注記）。
 
-- ユニークURL数: 1582
+- ユニークURL数: 1597
 - 複数ファイルで重複: 63
 
 ## news/2026-11.md（70件）
@@ -79,7 +79,7 @@
 - https://trid.trb.org/View/2743033
 - https://tweedekamer.nl/downloads/document?id=2026D53459
 
-## news/2026-12.md（7件）
+## news/2026-12.md（9件）
 
 - https://arxiv.org/abs/2509.02871
 - https://arxiv.org/abs/2605.23471
@@ -87,7 +87,9 @@
 - https://mlit.go.jp/report/press/jidosha10_hh_000360.html
 - https://mlit.go.jp/report/press/jidosha10_hh_000362.html
 - https://public-inspection.federalregister.gov/2026-24140.pdf
+- https://tflcar.com/2026/12/nhtsa-automatic-emergency-braking-rule-delay
 - https://waymo.com/blog/2026/10/toyota-bz4x-partnership
+- https://wisevoter.com/world/us/2026/12/09/automakers-meet-automatic-braking-deadline-2026
 
 ## research/01_can_driving_behavior_detection.md（32件）
 
@@ -1814,3 +1816,20 @@
 - https://oguchi-rd.com/Accomplishment/Automobile/07%20Toyota%20Prius/Parameter%20IDs/Toyota%20Gen%202%20Prius%20PIDs.pdf
 - https://pmc.ncbi.nlm.nih.gov/articles/PMC11314882/table/sensors-24-04889-t001
 - https://techtips.ie/Blue-Print/toyota-prius-hybrid-regenerative-braking-1.pdf
+
+## research/52_regen_torque_signals_in_public_dbc.md（14件）
+
+- https://attachments.priuschat.com/attachment-files/2017/04/122809_Communication_with_a_Toyota_Prius.pdf
+- https://csselectronics.com/pages/nissan-leaf-can-bus-obd2-soc-state-of-charge
+- https://docs.google.com/spreadsheets/d/1EHa4R85BttuY4JZ-EnssH4YZddpsDVu6rUFm0P7ouwg/export?format=pdf
+- https://engr.colostate.edu/~jdaily/tucrrc/ToyotaCAN.html
+- https://github.com/NJbubo/leaf_can_bus_messages
+- https://github.com/commaai/opendbc
+- https://github.com/commaai/opendbc/blob/3846073c45e548167ffb62d1a85b8f4932c5966a/opendbc/dbc
+- https://github.com/dalathegreat/leaf_can_bus_messages
+- https://mynissanleaf.com/threads/leaf-canbus-decoding-open-discussion.4131/page-20
+- https://mynissanleaf.com/threads/regen-reduced-when-friction-brakes-are-engaged.6702/page-2
+- https://mynissanleaf.com/viewtopic.php?p=580121
+- https://nissanleaf.carhackingwiki.com/index.php/EV-CAN
+- https://priuschat.com/goto/post?id=2963914
+- https://saemobilus.sae.org/papers/simple-complexity-reverse-engineering-a-vehicle-bus-2026-01-0070

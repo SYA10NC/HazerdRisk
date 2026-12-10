@@ -45,3 +45,4 @@
 - 2026-12-08 | 50_road_geometry_grade_curve_wrongway_from_can.md | ソース37件（0/37/0＝新規本文/新規抜粋/既出） | news 1件 | B-46。勾配代理・制動エネルギー積算・横加速度余裕は CAN のみで可、カーブ手前警告と逆走判定は地図等が必須（CAN のみの逆走検出は未発見）。全て抜粋のみ(I-01)。B-15/16/19/20/26/36/39/41/43 は I-01 のため見送り
 - 2026-12-09 | 51_brake_pressure_decel_request_tpms_in_public_dbc.md | ソース37件（23/13/1＝新規本文/新規抜粋/既出再掲） | news 0件 | B-47。opendbc を clone して DBC を直接確認。要求対実現の両方は Rivian のみ、TPMS 圧力値は Hyundai CAN・Ford のみ、周期属性は Ford のみ。回生分解の論文は未発見。B-15/16/19/20/26/36/39/41/43 は I-01 のため見送り
 
+- 2026-12-10 | 52_regen_torque_signals_in_public_dbc.md | ソース32件（21/10/1＝新規本文/新規抜粋/既出再掲） | news 2件 | B-51。Nm 付き回生トルクは Tesla・Ford・Rivian・Leaf(コミュニティDBC)。Toyota は差分推定、GM は生値、Hyundai/Honda/Subaru/Mazda は無し。ホンダ等は未検索。B-15/16/19/20/26/36/39/41/43 は I-01 のため見送り
