@@ -3,8 +3,8 @@
 `python3 scripts/sources_index.py` で再生成する。手で編集しない。
 新しい調査では、ここにあるURLを「新規ソース」として数えない（再確認目的の再掲は可、その旨を注記）。
 
-- ユニークURL数: 1597
-- 複数ファイルで重複: 63
+- ユニークURL数: 1619
+- 複数ファイルで重複: 65
 
 ## news/2026-11.md（70件）
 
@@ -79,7 +79,7 @@
 - https://trid.trb.org/View/2743033
 - https://tweedekamer.nl/downloads/document?id=2026D53459
 
-## news/2026-12.md（9件）
+## news/2026-12.md（10件）
 
 - https://arxiv.org/abs/2509.02871
 - https://arxiv.org/abs/2605.23471
@@ -88,6 +88,7 @@
 - https://mlit.go.jp/report/press/jidosha10_hh_000362.html
 - https://public-inspection.federalregister.gov/2026-24140.pdf
 - https://tflcar.com/2026/12/nhtsa-automatic-emergency-braking-rule-delay
+- https://thebrakereport.com/nhtsa-proposes-aeb-rule-delay-fmvss-127-2031
 - https://waymo.com/blog/2026/10/toyota-bz4x-partnership
 - https://wisevoter.com/world/us/2026/12/09/automakers-meet-automatic-braking-deadline-2026
 
@@ -1833,3 +1834,30 @@
 - https://nissanleaf.carhackingwiki.com/index.php/EV-CAN
 - https://priuschat.com/goto/post?id=2963914
 - https://saemobilus.sae.org/papers/simple-complexity-reverse-engineering-a-vehicle-bus-2026-01-0070
+
+## research/53_can_message_cycle_times_public_sources.md（24件）
+
+- https://arxiv.org/abs/2101.05781
+- https://arxiv.org/abs/2307.04561
+- https://cse.chalmers.se/edu/course.2014/EDA421/Documents/Literature/Davis07.pdf
+- https://csselectronics.com/pages/j1939-pgn-list
+- https://dipupo.github.io/pdf/olufowobi_work--progress_2018.pdf
+- https://engr.colostate.edu/~jdaily/tucrrc/ToyotaCAN.html
+- https://github.com/latonita/jeep-canbus
+- https://ipsj.ixsq.nii.ac.jp/record/195083/files/IPSJ-ARC19235003.pdf
+- https://jstage.jst.go.jp/article/jsaeijae/13/1/13_20224077/_article
+- https://jstage.jst.go.jp/article/jsaeijae/15/1/15_20244098/_article
+- https://manualslib.com/manual/1384517/Bosch-Abs-M4.html?page=40
+- https://patents.google.com/patent/JP7138083B2/ja
+- https://patents.google.com/patent/US9209942
+- https://raw.githubusercontent.com/ApolloAuto/apollo/master/modules/tools/gen_vehicle_protocol/apollo_demo.dbc
+- https://raw.githubusercontent.com/Dyotson/Jaecoo-J7-2026-1.6T-Openpilot/main/dbc/jaecoo_j7_2026.dbc
+- https://raw.githubusercontent.com/boschglobal/dse.network/main/dse/network/examples/brake-by-wire/network/brake/brake.dbc
+- https://raw.githubusercontent.com/dalathegreat/EV-CANlogs/main/Think%20City/ThinkCity_modified6.dbc
+- https://raw.githubusercontent.com/eclipse-kuksa/kuksa-can-provider/main/Model3CAN.dbc
+- https://raw.githubusercontent.com/latonita/jeep-canbus/master/jeep-wk-wh-crd.dbc
+- https://raw.githubusercontent.com/pixmoving-moveit/vehicle_ros_driver_generator/main/config/pixmoving.dbc
+- https://raw.githubusercontent.com/polymathrobotics/sygnal/main/sygnal_dbc/cb_niro_dcan/tpms.dbc
+- https://saemobilus.sae.org/content/11-01-01-0003
+- https://slideshare.net/slideshow/can-in-automotive-applications-a-look-forward/12151253
+- https://usenix.org/conference/usenixsecurity16/technical-sessions/presentation/cho

@@ -244,3 +244,7 @@
 ## 2026-12-10 実行分
 - I-01 継続: arxiv.org が WebFetch で名前解決失敗。Leaf 関連の mynissanleaf.com・priuschat.com・nissanleaf.carhackingwiki.com も同様に不可（抜粋のみ）。
 - 品質メモ: opendbc の clone を事前に行いサブエージェントへパスを渡す方式は、GitHub 系テーマで有効だった（本文確認が増える）。
+
+### I-11 [環境] 2026-12-11 も arxiv.org・jstage.jst.go.jp・usenix.org・csselectronics.com・docs.ros.org が WebFetch で名前解決不可
+- 事実: I-01 の継続。raw.githubusercontent.com は curl・WebFetch とも取得可（DBC の直接照合に有効）
+- 影響: 53 の文献系ソース12件は抜粋のみ。B-15/16/19/20/26/36/39/41/43 は引き続き見送り

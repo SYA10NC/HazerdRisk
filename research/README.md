@@ -147,3 +147,4 @@
 51. [51_brake_pressure_decel_request_tpms_in_public_dbc.md](51_brake_pressure_decel_request_tpms_in_public_dbc.md) — ブレーキ圧・要求減速度・TPMS の公開 DBC 実態（B-47、opendbc を直接読んだ本文確認23件＋抜粋13件）。要求と実現の両方が見えるのは Rivian のみ、TPMS 圧力値は Hyundai CAN・Ford のみ、周期属性は Ford のみ。
 
 52. [52_regen_torque_signals_in_public_dbc.md](52_regen_torque_signals_in_public_dbc.md) — 回生トルク指令・実績の公開 DBC 実態（B-51、本文確認21件＋抜粋10件）。Nm 付きで見えるのは Tesla・Ford・Rivian・Nissan Leaf（コミュニティ DBC）。Toyota は駆動力総量と摩擦ブレーキ力の差で推定、GM は単位なし生値。Hyundai/Kia・Honda・Subaru・Mazda は無し。ホンダ・三菱・マツダ・e-Power は未検索
+- 53_can_message_cycle_times_public_sources.md — 乗用車CANメッセージの送信周期の公開資料（B-52）。公開DBCの周期属性は車載コミュニティ/シャシ系のみ、量産車の公式値は未発見（2026-12-11）
