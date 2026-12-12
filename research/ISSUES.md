@@ -248,3 +248,9 @@
 ### I-11 [環境] 2026-12-11 も arxiv.org・jstage.jst.go.jp・usenix.org・csselectronics.com・docs.ros.org が WebFetch で名前解決不可
 - 事実: I-01 の継続。raw.githubusercontent.com は curl・WebFetch とも取得可（DBC の直接照合に有効）
 - 影響: 53 の文献系ソース12件は抜粋のみ。B-15/16/19/20/26/36/39/41/43 は引き続き見送り
+
+## 2026-12-12 実行分
+
+### I-12 [環境] zenodo.org・ieee-dataport.org・hcrl.csie.ncku.edu.tw・kaggle.com・drive.google.com がプロキシで HTTP 403、arxiv.org も名前解決不可 — 要オーナー対応
+- 事実: B-55 で公開 CAN ログ本体（ROAD・HCRL・CAN-MIRGU）を取得できず、ID 別周期の実測表が作れなかった。github.com の通常ページも 403、raw.githubusercontent.com は可
+- 対処: 上記ホストを許可ドメインに追加。B-55 を再実行（BACKLOG に再掲済み）

@@ -47,3 +47,4 @@
 
 - 2026-12-10 | 52_regen_torque_signals_in_public_dbc.md | ソース32件（21/10/1＝新規本文/新規抜粋/既出再掲） | news 2件 | B-51。Nm 付き回生トルクは Tesla・Ford・Rivian・Leaf(コミュニティDBC)。Toyota は差分推定、GM は生値、Hyundai/Honda/Subaru/Mazda は無し。ホンダ等は未検索。B-15/16/19/20/26/36/39/41/43 は I-01 のため見送り
 - 2026-12-11 | 53_can_message_cycle_times_public_sources.md | ソース23件（8/12/3＝新規本文/新規抜粋/既出再掲） | news 1件 | B-52。周期属性を持つ公開DBCは Think City・Jeep・Pix Moving・Apollo 等のコミュニティ/自動運転シャシのみで量産乗用車の公式値は未発見。ブレーキ圧・操舵角・ペダル10ms（Think City）、TPMS 1000ms（Pix Moving）。日本語資料なし。B-15/16/19/20/26/36/39/41/43 は I-01 のため見送り
+- 2026-12-12 | 54_can_log_cycle_time_measurement_attempt.md | ソース16件（3/11/2＝新規本文/新規抜粋/既出再掲） | news 0件 | B-55。zenodo/ieee-dataport/HCRL/kaggle/drive は 403 で生ログ不可、ID 別実測表は未達。BMW CSV の行間隔は中央値85.8ms・最大100ms。B-15/16/19/20/26/36/39/41/43 は I-01 のため見送り

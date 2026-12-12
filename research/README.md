@@ -148,3 +148,5 @@
 
 52. [52_regen_torque_signals_in_public_dbc.md](52_regen_torque_signals_in_public_dbc.md) — 回生トルク指令・実績の公開 DBC 実態（B-51、本文確認21件＋抜粋10件）。Nm 付きで見えるのは Tesla・Ford・Rivian・Nissan Leaf（コミュニティ DBC）。Toyota は駆動力総量と摩擦ブレーキ力の差で推定、GM は単位なし生値。Hyundai/Kia・Honda・Subaru・Mazda は無し。ホンダ・三菱・マツダ・e-Power は未検索
 - 53_can_message_cycle_times_public_sources.md — 乗用車CANメッセージの送信周期の公開資料（B-52）。公開DBCの周期属性は車載コミュニティ/シャシ系のみ、量産車の公式値は未発見（2026-12-11）
+
+54. [54_can_log_cycle_time_measurement_attempt.md](54_can_log_cycle_time_measurement_attempt.md) — 公開 CAN ログからの ID 別周期実測の試行（B-55）。ROAD/HCRL 等はホスト拒否で取得不可、取得できた BMW の CSV は束ね出力（行間隔は 100 ms で頭打ち）。ID 別実測表は未作成（2026-12-12）

@@ -3,8 +3,8 @@
 `python3 scripts/sources_index.py` で再生成する。手で編集しない。
 新しい調査では、ここにあるURLを「新規ソース」として数えない（再確認目的の再掲は可、その旨を注記）。
 
-- ユニークURL数: 1619
-- 複数ファイルで重複: 65
+- ユニークURL数: 1633
+- 複数ファイルで重複: 67
 
 ## news/2026-11.md（70件）
 
@@ -1861,3 +1861,22 @@
 - https://saemobilus.sae.org/content/11-01-01-0003
 - https://slideshare.net/slideshow/can-in-automotive-applications-a-look-forward/12151253
 - https://usenix.org/conference/usenixsecurity16/technical-sessions/presentation/cho
+
+## research/54_can_log_cycle_time_measurement_attempt.md（16件）
+
+- https://arxiv.org/abs/1905.11587
+- https://arxiv.org/abs/2005.13781
+- https://arxiv.org/abs/2308.04972
+- https://github.com/LucianPopaLP/ECUPrint
+- https://github.com/cloudpose/smartphone_driving_dataset
+- https://github.com/openxc/openxc-message-format
+- https://github.com/peplin/ecomcat_to_openxc
+- https://github.com/sampathrajapaksha/CAN-MIRGU
+- https://huggingface.co/datasets/HenryYHW/DriveDNA
+- https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/10846166
+- https://mdpi.com/2079-9292/15/9/1788
+- https://par.nsf.gov/servlets/purl/10173573
+- https://rcl.ece.iastate.edu/sites/default/files/papers/OluYou19A.pdf
+- https://research.fi/en/results/dataset/7586f24f-c91b-41df-92af-283524de8b3e
+- https://researchgate.net/publication/330246142_Work-in-Progress_Real-Time_Modeling_for_Intrusion_Detection_in_Automotive_Controller_Area_Network
+- https://sciencedirect.com/science/article/pii/S2352340920300433
