@@ -3,8 +3,8 @@
 `python3 scripts/sources_index.py` で再生成する。手で編集しない。
 新しい調査では、ここにあるURLを「新規ソース」として数えない（再確認目的の再掲は可、その旨を注記）。
 
-- ユニークURL数: 1633
-- 複数ファイルで重複: 67
+- ユニークURL数: 1663
+- 複数ファイルで重複: 69
 
 ## news/2026-11.md（70件）
 
@@ -79,11 +79,13 @@
 - https://trid.trb.org/View/2743033
 - https://tweedekamer.nl/downloads/document?id=2026D53459
 
-## news/2026-12.md（10件）
+## news/2026-12.md（12件）
 
 - https://arxiv.org/abs/2509.02871
 - https://arxiv.org/abs/2605.23471
+- https://arxiv.org/abs/2609.33000
 - https://bsrweb.jp/article/000598
+- https://govinfo.gov/content/pkg/FR-2026-05-26/html/2026-10363.htm
 - https://mlit.go.jp/report/press/jidosha10_hh_000360.html
 - https://mlit.go.jp/report/press/jidosha10_hh_000362.html
 - https://public-inspection.federalregister.gov/2026-24140.pdf
@@ -1880,3 +1882,36 @@
 - https://research.fi/en/results/dataset/7586f24f-c91b-41df-92af-283524de8b3e
 - https://researchgate.net/publication/330246142_Work-in-Progress_Real-Time_Modeling_for_Intrusion_Detection_in_Automotive_Controller_Area_Network
 - https://sciencedirect.com/science/article/pii/S2352340920300433
+
+## research/55_mass_brake_correction_stopping_distance_calc.md（30件）
+
+- https://archive.commercialmotor.com/article/12th-november-1954/56/effects-of-load-and-gradient-on-braking
+- https://arnolditkin.com/trucking-safety/mechanical-failures/brakes/brake-fade
+- https://bestcarweb.jp/feature/column/1300470
+- https://carview.yahoo.co.jp/news/detail/81905ae1b920b21b6aa6aa30a7c09ea0f4f524f5/?mode=top
+- https://consumerreports.org/tires/what-happens-to-performance-when-tires-are-worn-a8910439854
+- https://continental.com/en/press/press-releases/2019-09-30-aquaplaning
+- https://degruyterbrill.com/document/doi/10.1515/eng-2020-0024/pdf
+- https://dekra.com/en/weaknesses-of-worn-tires
+- https://dime.jp/genre/1469368
+- https://doaj.org/article/3829fbbe8f4e466d9d708f93484bdc80
+- https://drivingresearch.pages.dev/catalog/green-2000-how-long-does-it-take-to-stop
+- https://fleetnews.co.uk/news/van-news/2019/02/11/braking-distances-increase-by-a-third-with-a-500kg-payload
+- https://fmcsa.dot.gov/sites/fmcsa.dot.gov/files/docs/mission/advisory-committees/mcsac/426541/commercial-vehicle-lifecycle-brake-performance-how-it-impacts-roadway-safety.pdf
+- https://govinfo.gov/content/pkg/FR-2024-05-09/html/2024-09054.htm
+- https://journal.ump.edu.my/index.php/ijame/article/view/10120
+- https://kuruma-news.jp/post/306181
+- https://marklines.com/statics/unece/pdf_202006/R152e.pdf
+- https://mlit.go.jp/jidosha/kijyun/saimokubetten/saibet_012_00.pdf
+- https://mlit.go.jp/jidosha/kijyun/saimokukokuji/saikoku_093_00.pdf
+- https://mlit.go.jp/jidosha/un/UN_R013H.pdf
+- https://nhtsa.gov/sites/nhtsa.gov/files/braketst.pdf
+- https://ontario.ca/document/official-air-brake-handbook/demands-brakes-while-driving
+- https://parkers.co.uk/vans-pickups/advice/braking-distances
+- https://rosap.ntl.bts.gov/view/dot/3661/dot_3661_DS1.pdf
+- https://saemobilus.sae.org/papers/enhancing-urban-aeb-systems-simulation-based-analysis-error-tolerance-distance-estimation-road-tire-friction-coefficients-2024-01-2992
+- https://unece.org/fileadmin/DAM/trans/main/wp29/wp29regs/2015/R13hr3e_.pdf
+- https://vans.honestjohn.co.uk/van-news/miscellaneous/2019-02/majority-of-van-drivers-unaware-of-heavy-load-risks
+- https://visualexpert.com/Resources/prtgravity.html
+- https://webharvest.gov/peth04/20041017001951/http:/www.nhtsa.dot.gov/cars/testing/brakes
+- https://whatcar.com/news/new-vs-worn-tyres-how-they-compare/n25622

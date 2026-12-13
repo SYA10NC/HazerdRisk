@@ -254,3 +254,6 @@
 ### I-12 [環境] zenodo.org・ieee-dataport.org・hcrl.csie.ncku.edu.tw・kaggle.com・drive.google.com がプロキシで HTTP 403、arxiv.org も名前解決不可 — 要オーナー対応
 - 事実: B-55 で公開 CAN ログ本体（ROAD・HCRL・CAN-MIRGU）を取得できず、ID 別周期の実測表が作れなかった。github.com の通常ページも 403、raw.githubusercontent.com は可
 - 対処: 上記ホストを許可ドメインに追加。B-55 を再実行（BACKLOG に再掲済み）
+
+### I-11 追記（2026-12-13）
+- dime.jp・rosap.ntl.bts.gov・www.mlit.go.jp・www.fmcsa.dot.gov・webharvest.gov・arxiv.org が WebFetch で名前解決不可。B-48（55）は全ソース抜粋のみ。JAF 原典・Skrucany 2020 の本文確認が未了
