@@ -3,8 +3,8 @@
 `python3 scripts/sources_index.py` で再生成する。手で編集しない。
 新しい調査では、ここにあるURLを「新規ソース」として数えない（再確認目的の再掲は可、その旨を注記）。
 
-- ユニークURL数: 1663
-- 複数ファイルで重複: 69
+- ユニークURL数: 1694
+- 複数ファイルで重複: 73
 
 ## news/2026-11.md（70件）
 
@@ -79,12 +79,13 @@
 - https://trid.trb.org/View/2743033
 - https://tweedekamer.nl/downloads/document?id=2026D53459
 
-## news/2026-12.md（12件）
+## news/2026-12.md（13件）
 
 - https://arxiv.org/abs/2509.02871
 - https://arxiv.org/abs/2605.23471
 - https://arxiv.org/abs/2609.33000
 - https://bsrweb.jp/article/000598
+- https://carriermanagement.com/news/2026/11/30/294440.htm
 - https://govinfo.gov/content/pkg/FR-2026-05-26/html/2026-10363.htm
 - https://mlit.go.jp/report/press/jidosha10_hh_000360.html
 - https://mlit.go.jp/report/press/jidosha10_hh_000362.html
@@ -1915,3 +1916,40 @@
 - https://visualexpert.com/Resources/prtgravity.html
 - https://webharvest.gov/peth04/20041017001951/http:/www.nhtsa.dot.gov/cars/testing/brakes
 - https://whatcar.com/news/new-vs-worn-tyres-how-they-compare/n25622
+
+## research/56_japanese_mass_brake_estimation_and_aeb_threshold_literature.md（34件）
+
+- https://bestcarweb.jp/?p=1481154
+- https://bestcarweb.jp/fullload/1628465
+- https://car.watch.impress.co.jp/docs/news/654483.html
+- https://eureka.patsnap.com/patent/JP7512883B2
+- https://giho.mitsubishielectric.co.jp/giho/pdf/2010/1009112.pdf
+- https://iatss.or.jp/entry_img/33-4-06.pdf
+- https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/10618507
+- https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/12466371
+- https://jstage.jst.go.jp/article/jsaeronbun/41/6/41_6_1231/_article/-char/ja
+- https://jstage.jst.go.jp/article/jsmetld/2008.17/0/2008.17_107/_article/-char/ja
+- https://jstage.jst.go.jp/article/jsmetld/2011.20/0/2011.20_95/_article/-char/ja
+- https://jstage.jst.go.jp/article/jsmetld/2021.30/0/2021.30_PS2-16/_article/-char/ja
+- https://jstage.jst.go.jp/article/jsmetld/2022.31/0/2022.31_PS2-15/_article/-char/ja
+- https://lab.kochi-tech.ac.jp/oka-lab/society/ron_pdf/okalab20090803_119.pdf
+- https://logi-today.com/28600
+- https://mdpi.com/2076-3417/16/3/1547
+- https://mlit.go.jp/jidosha/anzen/02assessment/data/h27_sankou3_10.pdf
+- https://mlit.go.jp/jidosha/anzen/02assessment/data/r5_2_2_2.pdf
+- https://mlit.go.jp/jidosha/content/001875070.pdf
+- https://mlit.go.jp/jidosha/content/001875240.pdf
+- https://mlit.go.jp/jidosha/content/001875311.pdf
+- https://mlit.go.jp/jidosha/content/B113.pdf
+- https://mlit.go.jp/jidosha/un/UN_R013_07.pdf
+- https://mlit.go.jp/report/press/content/001487786.pdf
+- https://nilim.go.jp/lab/bcg/siryou/tnn/tnn0873pdf/ks087306.pdf
+- https://patents.google.com/patent/EP2860076A4/en
+- https://patents.google.com/patent/JP2021092431A/ja
+- https://patents.google.com/patent/JP6156364B2/en
+- https://patents.google.com/patent/US20140244120
+- https://patents.google.com/patent/US20150158471
+- https://patents.google.com/patent/US7983828B2/en
+- https://patents.google.com/patent/WO2013150600A1/en
+- https://patents.google.com/patent/WO2017076436A1/en
+- https://scienceportal.jst.go.jp/newsflash/20241029_n01

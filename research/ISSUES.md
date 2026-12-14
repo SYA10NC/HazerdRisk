@@ -257,3 +257,9 @@
 
 ### I-11 追記（2026-12-13）
 - dime.jp・rosap.ntl.bts.gov・www.mlit.go.jp・www.fmcsa.dot.gov・webharvest.gov・arxiv.org が WebFetch で名前解決不可。B-48（55）は全ソース抜粋のみ。JAF 原典・Skrucany 2020 の本文確認が未了
+
+## 2026-12-14 実行分
+
+### I-13 [環境] patents.google.com・patents.justia.com・image-ppubs.uspto.gov・www.jstage.jst.go.jp・www.nilim.go.jp・www.mlit.go.jp が WebFetch で名前解決不可 — 要オーナー対応
+- 事実: B-49（56）は全ソース抜粋のみ。arxiv.org も継続して不可（I-01）
+- 対処: 上記ホストと cir.nii.ac.jp を許可ドメインに追加し、B-49 の本文確認を再実行

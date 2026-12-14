@@ -28,13 +28,6 @@
 - テーマ固有の完了条件: 取得元・件数・算出法を明記
 - 効く層: L0
 
-### B-49 日本語文献による質量・ブレーキ劣化推定と衝突被害軽減ブレーキ閾値補正の再検索
-- ゴール: 自動車技術会・J-STAGE・国内メーカー技報で、積載量推定・制動力推定と AEB 閾値補正を扱う日本語文献の有無を確定する（49 は日本語学術文献ゼロ）
-- サブ論点: (1) 日野・いすゞ・ふそう・UD 技報、(2) 自動車技術会予稿、(3) 特許公報（J-PlatPat 相当の検索結果）
-- 扱い済み（調べない）: 49 の全ソース、39、42
-- テーマ固有の完了条件: 探したクエリと DB を記録
-- 効く層: L1、L5
-
 ### B-53 ホンダ・三菱・マツダ・トヨタ アクア/ヤリス・e-Power の回生信号の公開資料探索
 - ゴール: 52 で未検索だった日本向け HEV/EV（Honda e:HEV・N-VAN e:、三菱、マツダ MX-30、トヨタ アクア・ヤリス、日産 e-Power）について、回生トルク・モータトルクを載せた公開 DBC・解析・技報の有無を確定する
 - サブ論点: (1) GitHub・CSS Electronics・コミュニティ DBC、(2) 日本語の技報・J-STAGE・自動車技術会予稿、(3) 特許公報
@@ -218,3 +211,4 @@
 - B-51 回生協調車の回生トルク指令・実績信号の公開 DBC 調査（2026-12-10、research/52_regen_torque_signals_in_public_dbc.md）
 - B-52 乗用車 CAN 送信周期の公開資料探索（2026-12-11、research/53_can_message_cycle_times_public_sources.md）
 - B-55 公開 CAN ログ ID 別周期の自前実測（2026-12-12、research/54_can_log_cycle_time_measurement_attempt.md）。ホスト拒否で生ログ不可のため部分達成。再実行は ISSUES I-12 解消後
+- B-49 完了 2026-12-14: 56_japanese_mass_brake_estimation_and_aeb_threshold_literature.md（全て抜粋のみ。本文確認は I-13 解消後）

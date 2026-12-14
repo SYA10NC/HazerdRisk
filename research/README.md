@@ -151,3 +151,5 @@
 
 54. [54_can_log_cycle_time_measurement_attempt.md](54_can_log_cycle_time_measurement_attempt.md) — 公開 CAN ログからの ID 別周期実測の試行（B-55）。ROAD/HCRL 等はホスト拒否で取得不可、取得できた BMW の CSV は束ね出力（行間隔は 100 ms で頭打ち）。ID 別実測表は未作成（2026-12-12）
 55. [55_mass_brake_correction_stopping_distance_calc.md](55_mass_brake_correction_stopping_distance_calc.md) — 質量・ブレーキ劣化補正が制動距離・警報タイミングに与える大きさの自前試算（B-48）。減速度−10/−20/−30%で制動距離+11/+25/+43%（式）。実測幅は報道抜粋のみ（2026-12-13）
+
+56. [56_japanese_mass_brake_estimation_and_aeb_threshold_literature.md](56_japanese_mass_brake_estimation_and_aeb_threshold_literature.md) — 日本語文献・特許による質量/制動力推定と AEB 閾値補正の再検索（B-49、新規抜粋29件）。日本語学術文献・技報は今回も未発見。特許に構造が合う例（質量→警報距離、制動力→AEB 戦略）が抜粋であるが日本の出願人は Hino 系のみ確認（2026-12-14）
