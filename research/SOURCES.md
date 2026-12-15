@@ -3,7 +3,7 @@
 `python3 scripts/sources_index.py` で再生成する。手で編集しない。
 新しい調査では、ここにあるURLを「新規ソース」として数えない（再確認目的の再掲は可、その旨を注記）。
 
-- ユニークURL数: 1694
+- ユニークURL数: 1720
 - 複数ファイルで重複: 73
 
 ## news/2026-11.md（70件）
@@ -1953,3 +1953,32 @@
 - https://patents.google.com/patent/WO2013150600A1/en
 - https://patents.google.com/patent/WO2017076436A1/en
 - https://scienceportal.jst.go.jp/newsflash/20241029_n01
+
+## research/57_japan_hev_ev_regen_signals_public_sources.md（26件）
+
+- https://abrp.upvoty.com/b/obd-requests/mazda-mx30
+- https://aisin.com/jp/technology/technicalreview/26/pdf/05.pdf
+- https://car.watch.impress.co.jp/docs/special/20140919_666541.html
+- https://github.com/cydia2020/toyota-can-bus-multitool
+- https://github.com/evbuilder/ToyotaSniffer
+- https://github.com/gerdbremer/Prius-gen2-torque-PIDs
+- https://github.com/howroyd/ELEVATE
+- https://github.com/iDoka/awesome-automotive-can-id
+- https://github.com/majbthrd/MazdaCANbus
+- https://github.com/plaes/i-miev-obd2
+- https://global.honda/jp/technical-review/PDF/025-1/025-1_47.pdf
+- https://global.honda/jp/technical-review/papers/10002513
+- https://leaf-obd.readthedocs.io/en/latest/pid/index.html
+- https://mazda.com/globalassets/ja/assets/innovation/technology/gihou/2021/files/2021_no004.pdf
+- https://motor-fan.jp/article/782453
+- https://myimiev.com/threads/decyphering-imiev-and-ion-car-can-message-data.763/page-6
+- https://myoutlanderphev.com/threads/identifying-canbus-parameters.3281
+- https://origin.wwwmazdacom.mazda.com/globalassets/en/assets/innovation/technology/gihou/2022/files/2022_no012.pdf
+- https://patents.google.com/patent/US6813553
+- https://patents.google.com/patent/US7136737
+- https://priuschat.com/posts/3582276
+- https://raw.githubusercontent.com/openvehicles/Open-Vehicle-Monitoring-System-3/master/vehicle/OVMS.V3/components/vehicle_mitsubishi/src/vehicle_mitsubishi.cpp
+- https://raw.githubusercontent.com/openvehicles/Open-Vehicle-Monitoring-System-3/master/vehicle/OVMS.V3/components/vehicle_nissanleaf/src/vehicle_nissanleaf.cpp
+- https://static.nhtsa.gov/odi/inv/2022/INRD-PE22008-14158P1.pdf
+- https://trafficnews.jp/post/80183
+- https://uspto.report/patent/app/20160325738

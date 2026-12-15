@@ -263,3 +263,9 @@
 ### I-13 [環境] patents.google.com・patents.justia.com・image-ppubs.uspto.gov・www.jstage.jst.go.jp・www.nilim.go.jp・www.mlit.go.jp が WebFetch で名前解決不可 — 要オーナー対応
 - 事実: B-49（56）は全ソース抜粋のみ。arxiv.org も継続して不可（I-01）
 - 対処: 上記ホストと cir.nii.ac.jp を許可ドメインに追加し、B-49 の本文確認を再実行
+
+## 2026-12-15 実行分
+
+### I-14 [環境] I-01 継続。image-ppubs.uspto.gov・global.honda・aisin.com・mazda.com・oguchi-rd.com・myoutlanderphev.com・csselectronics.com・docs.google.com が WebFetch/curl で到達不可
+- 事実: B-53（57）は GitHub raw のみ本文確認。他は抜粋のみ。arxiv.org も名前解決不可
+- 対処: 上記ホストを許可ドメインに追加。B-15/16/19/20/26/36/39/41/43/56 も引き続き見送り
