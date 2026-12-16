@@ -28,12 +28,12 @@
 - テーマ固有の完了条件: 取得元・件数・算出法を明記
 - 効く層: L0
 
-### B-54 Leaf コミュニティ DBC の年式別 OBD 可視性と回生信号の実ログ検証
-- ゴール: 52 の Leaf 信号（TargetRegenBraking_TorqueRequest・AppliedRegenBraking_RegenTorque 等）が OBD 端子から年式別に見えるか、公開ログで単位・符号を検証できるかを確定する
-- サブ論点: (1) CSS Electronics・Leaf CAN wiki の年式別 OBD 記載、(2) 公開ログの有無、(3) DBC のコミット固定
-- 扱い済み（調べない）: 52 §3.3、40
-- テーマ固有の完了条件: GitHub は本文確認が可能（I-01 でも可）
-- 効く層: L0
+### B-58 EV-CANlogs の Leaf AZE0・ZE1 走行ログで回生信号（0x1CB・0x1D5・0x1CA・0x1DA）の符号・スケールを復号検証
+- ゴール: 58 で未検証の AZE0・ZE1 の符号を、公開生ログの電力収支（トルク×回転数 vs 電圧×電流）で確認する
+- サブ論点: (1) ログ形式の判別と復号、(2) 電力収支、(3) 0x1CB/0x1D5 と 0x1DA の対応
+- 扱い済み（調べない）: 58 §3.3 の LeafLogs 解析（ZE0）
+- テーマ固有の完了条件: GitHub のみで可。復号手順と結果を明記
+- 効く層: L0、L1
 
 ### B-20 R175（ACPE）原文と国交省改正の数値条件の確認
 - 前提: ISSUES I-01 解消後
@@ -144,6 +144,8 @@
 - 効く層: L0
 
 ## 完了
+
+- 2026-12-16 B-54 完了 → research/58_leaf_obd_visibility_and_regen_log_verification.md（ZE1 は OBD 隔離、回生信号は CAR-can_AZE0 のみ、LeafLogs で負=回生を自前確認。コミット固定 6eca0f8）。元のB-54定義は 58 の構成と同じ
 
 - 2026-12-15 B-53 完了 → research/57_japan_hev_ev_regen_signals_public_sources.md（日本向け HEV/EV の回生・モータトルク DBC は未発見。三菱 PHEV の ID 287 は未検証の式のみ、トヨタは診断 PID、アクア/Prius c は HV-ECU 内部がシリアル混成。本文9／抜粋約30。B-56 は I-12、B-15/16/19/20/26/36/39/41/43 は I-01 のため見送り。B-58 を追加）
 

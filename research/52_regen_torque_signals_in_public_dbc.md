@@ -127,3 +127,5 @@
 
 ### 7.4 既出の再掲
 - https://github.com/commaai/opendbc（03・40 に既出）
+
+【追記 2026-12-16】Leaf の固定コミット上の定義行、年式別 OBD 可視性、公開ログ（LeafLogs）での符号検証は 58 を参照。ZE0 の DBC は 0x1DA・0x1D4 が unsigned 定義で、AZE0/ZE1 の signed 定義と異なる。

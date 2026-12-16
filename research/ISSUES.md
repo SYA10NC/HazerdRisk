@@ -269,3 +269,13 @@
 ### I-14 [環境] I-01 継続。image-ppubs.uspto.gov・global.honda・aisin.com・mazda.com・oguchi-rd.com・myoutlanderphev.com・csselectronics.com・docs.google.com が WebFetch/curl で到達不可
 - 事実: B-53（57）は GitHub raw のみ本文確認。他は抜粋のみ。arxiv.org も名前解決不可
 - 対処: 上記ホストを許可ドメインに追加。B-15/16/19/20/26/36/39/41/43/56 も引き続き見送り
+
+## 2026-12-16 実行分
+
+### I-15 [環境] I-01 継続: arxiv.org に加え mynissanleaf.com・carhackingwiki・leaf-obd.readthedocs.io・docs.openvehicles.com・csselectronics・um.edu.mt・saemobilus が WebFetch 不可
+- 事実: B-54（58）は GitHub clone のみ本文確認。gh api（commits・issues）は 403
+- 対処: 上記ホストを許可ドメインに追加
+
+### I-16 [品質] ZE0 の公開 DBC（EV-can_ZE0）が 0x1DA・0x1D4 を unsigned で定義（範囲は負を含む）
+- 事実: AZE0/ZE1 は signed。ZE0 のまま復号すると回生が巨大値になる（58 §3.2）
+- 対処: 本プロジェクトで使う際は signed に補正する。B-58 で AZE0/ZE1 の符号を検証

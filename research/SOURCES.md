@@ -3,8 +3,8 @@
 `python3 scripts/sources_index.py` で再生成する。手で編集しない。
 新しい調査では、ここにあるURLを「新規ソース」として数えない（再確認目的の再掲は可、その旨を注記）。
 
-- ユニークURL数: 1720
-- 複数ファイルで重複: 73
+- ユニークURL数: 1739
+- 複数ファイルで重複: 76
 
 ## news/2026-11.md（70件）
 
@@ -79,17 +79,19 @@
 - https://trid.trb.org/View/2743033
 - https://tweedekamer.nl/downloads/document?id=2026D53459
 
-## news/2026-12.md（13件）
+## news/2026-12.md（15件）
 
 - https://arxiv.org/abs/2509.02871
 - https://arxiv.org/abs/2605.23471
 - https://arxiv.org/abs/2609.33000
 - https://bsrweb.jp/article/000598
 - https://carriermanagement.com/news/2026/11/30/294440.htm
+- https://federalregister.gov/documents/2026/10/29/2026-22067/nhtsa-workshop-on-aftermarket-modifications-and-adas-performance
 - https://govinfo.gov/content/pkg/FR-2026-05-26/html/2026-10363.htm
 - https://mlit.go.jp/report/press/jidosha10_hh_000360.html
 - https://mlit.go.jp/report/press/jidosha10_hh_000362.html
 - https://public-inspection.federalregister.gov/2026-24140.pdf
+- https://techno-edge.net/article/2026/12/04/5903.html
 - https://tflcar.com/2026/12/nhtsa-automatic-emergency-braking-rule-delay
 - https://thebrakereport.com/nhtsa-proposes-aeb-rule-delay-fmvss-127-2031
 - https://waymo.com/blog/2026/10/toyota-bz4x-partnership
@@ -1982,3 +1984,27 @@
 - https://static.nhtsa.gov/odi/inv/2022/INRD-PE22008-14158P1.pdf
 - https://trafficnews.jp/post/80183
 - https://uspto.report/patent/app/20160325738
+
+## research/58_leaf_obd_visibility_and_regen_log_verification.md（21件）
+
+- https://community.openenergymonitor.org/t/ovms-ze1-40kwh-64kwh-2018-nissan-leaf-can-tap-cable-available/29798
+- https://cris.unibo.it/retrieve/d638f26b-7214-4d8e-8e4c-8a1ffb426078/Aguiari-Monitoring_Electric_Vehicles_on_The_Go.pdf
+- https://csselectronics.com/pages/electric-vehicle-charging-data-ev-soc
+- https://csselectronics.com/pages/ev-data-pack-electric-vehicles
+- https://csselectronics.com/pages/nissan-leaf-can-bus-obd2-soc-state-of-charge
+- https://docs.openvehicles.com/en/latest/components/vehicle_nissanleaf/docs/index.html
+- https://github.com/commaai/opendbc
+- https://github.com/dalathegreat/EV-CANlogs
+- https://github.com/dalathegreat/leaf_can_bus_messages
+- https://github.com/damienmaguire/LeafLogs
+- https://github.com/openvehicles/Open-Vehicle-Monitoring-System-3
+- https://leaf-obd.readthedocs.io/en/latest/diagnostic-connector.html
+- https://leaf-obd.readthedocs.io/en/latest/tutorial/elm327.html
+- https://mynissanleaf.com/threads/1da-torque-reading.34558
+- https://mynissanleaf.com/threads/leaf-spy-and-leaf-spy-pro.14285/page-83
+- https://mynissanleaf.com/threads/ze1-and-ovms.33701
+- https://nissanleaf.carhackingwiki.com/index.php/CAN_Gateway
+- https://nissanleaf.carhackingwiki.com/index.php/EV-CAN
+- https://openvehicles.com/node/2492
+- https://saemobilus.sae.org/papers/reverse-engineering-controller-area-network-electric-vehicle-2026-26-0150
+- https://um.edu.mt/library/oar/handle/123456789/132939
