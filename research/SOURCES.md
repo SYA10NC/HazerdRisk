@@ -4,7 +4,7 @@
 新しい調査では、ここにあるURLを「新規ソース」として数えない（再確認目的の再掲は可、その旨を注記）。
 
 - ユニークURL数: 1739
-- 複数ファイルで重複: 76
+- 複数ファイルで重複: 77
 
 ## news/2026-11.md（70件）
 
@@ -2008,3 +2008,8 @@
 - https://openvehicles.com/node/2492
 - https://saemobilus.sae.org/papers/reverse-engineering-controller-area-network-electric-vehicle-2026-26-0150
 - https://um.edu.mt/library/oar/handle/123456789/132939
+
+## research/59_leaf_ev_canlogs_regen_power_balance_verification.md（2件）
+
+- https://github.com/dalathegreat/EV-CANlogs
+- https://github.com/dalathegreat/leaf_can_bus_messages
