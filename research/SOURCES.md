@@ -3,8 +3,8 @@
 `python3 scripts/sources_index.py` で再生成する。手で編集しない。
 新しい調査では、ここにあるURLを「新規ソース」として数えない（再確認目的の再掲は可、その旨を注記）。
 
-- ユニークURL数: 1739
-- 複数ファイルで重複: 77
+- ユニークURL数: 1777
+- 複数ファイルで重複: 78
 
 ## news/2026-11.md（70件）
 
@@ -79,7 +79,7 @@
 - https://trid.trb.org/View/2743033
 - https://tweedekamer.nl/downloads/document?id=2026D53459
 
-## news/2026-12.md（15件）
+## news/2026-12.md（17件）
 
 - https://arxiv.org/abs/2509.02871
 - https://arxiv.org/abs/2605.23471
@@ -88,6 +88,8 @@
 - https://carriermanagement.com/news/2026/11/30/294440.htm
 - https://federalregister.gov/documents/2026/10/29/2026-22067/nhtsa-workshop-on-aftermarket-modifications-and-adas-performance
 - https://govinfo.gov/content/pkg/FR-2026-05-26/html/2026-10363.htm
+- https://logishift.net/gov/mlit-vehicle-safety-committee-20261203
+- https://logishift.net/gov/mlit-year-end-safety-inspection-2026
 - https://mlit.go.jp/report/press/jidosha10_hh_000360.html
 - https://mlit.go.jp/report/press/jidosha10_hh_000362.html
 - https://public-inspection.federalregister.gov/2026-24140.pdf
@@ -2013,3 +2015,43 @@
 
 - https://github.com/dalathegreat/EV-CANlogs
 - https://github.com/dalathegreat/leaf_can_bus_messages
+
+## research/60_downhill_brake_heat_and_curve_limit_params.md（37件）
+
+- https://ascelibrary.com/doi/10.1061/%28ASCE%290733-947X%281999%29125%3A6%28473%29
+- https://bestcarweb.jp/feature/column/426995?prd=2
+- https://brakeandfrontend.com/brake-fade
+- https://city.kobe.lg.jp/documents/6714/info20230720.pdf
+- https://comt.ca/english/programs/trucking/Stability/UMTRI%20Rollover%20of%20Heavy%20Commercial%20Vehicles%201999.pdf
+- https://crashstats.nhtsa.dot.gov/Api/Public/ViewPublication/812444
+- https://dot.state.wy.us/files/live/sites/wydot/files/shared/Planning/Research/RS08220%20GSRS%20Phase%202.pdf
+- https://elsevier.es/en-revista-journal-applied-research-technology-jart-81-articulo-temperature-thermal-stresses-vehicles-gray-S166564231371575X
+- https://fleetmaintenance.com/equipment/brakes-tire-and-wheel/article/20859016/heat-transfer-in-braking
+- https://govinfo.gov/content/pkg/FR-2000-06-01/html/00-13443.htm
+- https://iieta.org/download/file/fid/78861
+- https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/10328921
+- https://iso.org/standard/57252.html
+- https://jsheld.com/uploads/PDFs/Lateral-and-Tangential-Accelerations-of-Left-Turning-Vehicles-from-Naturalistic-Observations.pdf
+- https://jstage.jst.go.jp/article/jjsem/13/1/13_27/_article/-char/ja
+- https://jstage.jst.go.jp/article/jsmecmd/2013.26/0/2013.26__2521-1_/_article/-char/ja
+- https://magazine.cycleworld.com/article/1978/1/1/may-the-force-work-with-you
+- https://mlit.go.jp/common/001002140.pdf
+- https://mlit.go.jp/common/001155172.pdf
+- https://mlit.go.jp/kisha/kisha03/09/090131_.html
+- https://mlit.go.jp/report/press/content/001842252.pdf
+- https://nationalacademies.org/read/10308/chapter/7
+- https://ncbi.nlm.nih.gov/pmc/articles/PMC10779514
+- https://police.pref.hyogo.lg.jp/ps/30kakogawa/data/koutsunews202311.pdf
+- https://saemobilus.sae.org/content/09-11-01-0005
+- https://saemobilus.sae.org/content/2015-01-1422
+- https://saemobilus.sae.org/content/2017-01-2535
+- https://saemobilus.sae.org/content/2021-01-0889
+- https://saemobilus.sae.org/content/750873
+- https://saemobilus.sae.org/content/751014
+- https://saemobilus.sae.org/content/J2180_201105
+- https://saemobilus.sae.org/papers/truck-brake-failure-differences-failure-modes-drum-disc-brakes-2018-01-0528
+- https://shinshu-u.ac.jp/faculty/engineering/department/civil/essay/28D_46yanagisawa.pdf
+- https://wiredspace.wits.ac.za/bitstreams/70742a90-f8e2-4ee4-8962-490d528b9ce2/download
+- https://www8.cao.go.jp/koutu/taisaku/max-speed/chukan/pdf/s4-10.pdf
+- https://wwwtb.mlit.go.jp/hokushin/ishikawa/press/2024/R6.11.26zikotyousa.pdf
+- https://wwwtb.mlit.go.jp/kanto/content/000288062.pdf
