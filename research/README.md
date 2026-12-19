@@ -157,3 +157,4 @@
 58. [58_leaf_obd_visibility_and_regen_log_verification.md](58_leaf_obd_visibility_and_regen_log_verification.md) — Leaf の年式別 OBD 可視性と回生信号の実ログ検証（B-54、本文3件＋抜粋14件）。ZE1 は OBD 隔離、ZE0 DBC の符号定義差、LeafLogs で負=回生を自前確認。
 59. [59_leaf_ev_canlogs_regen_power_balance_verification.md](59_leaf_ev_canlogs_regen_power_balance_verification.md) — EV-CANlogs の Leaf ZE1・AZE0 走行ログによる回生信号の符号検証（B-58、本文確認2件）。0x1DA 負=回生、機械/電気の収支約0.91、10ms 周期を確認。CAR-CAN の 0x1CB/0x1D5 は公開ログ無しで未検証（2026-12-17）
 60. [60_downhill_brake_heat_and_curve_limit_params.md](60_downhill_brake_heat_and_curve_limit_params.md) — 降坂ブレーキ過熱の試算式・和文降坂事故資料・車種別カーブ限界横加速度（B-50、新規抜粋32件）。小山町事故は平均約11%下りで高変速段＋フットブレーキ反復→フェード。自前試算（【推察】）で補助ブレーキ無し5kmで約260℃。乾燥路限界・ESC介入横加速度は未取得
+61. [61_lateral_accel_percentiles_and_esc_limits.md](61_lateral_accel_percentiles_and_esc_limits.md) — 選択横加速度の百分位・ESC 規格条件・乾燥路限界の公表値（B-61、新規抜粋31件）。95/99%は未確定、SHRP2 左折ピーク約0.315 g、FMVSS 126 はヨーレート減衰基準、ESC 介入閾値は公開出典なし

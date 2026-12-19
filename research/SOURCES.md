@@ -3,8 +3,8 @@
 `python3 scripts/sources_index.py` で再生成する。手で編集しない。
 新しい調査では、ここにあるURLを「新規ソース」として数えない（再確認目的の再掲は可、その旨を注記）。
 
-- ユニークURL数: 1777
-- 複数ファイルで重複: 78
+- ユニークURL数: 1807
+- 複数ファイルで重複: 80
 
 ## news/2026-11.md（70件）
 
@@ -79,13 +79,14 @@
 - https://trid.trb.org/View/2743033
 - https://tweedekamer.nl/downloads/document?id=2026D53459
 
-## news/2026-12.md（17件）
+## news/2026-12.md（18件）
 
 - https://arxiv.org/abs/2509.02871
 - https://arxiv.org/abs/2605.23471
 - https://arxiv.org/abs/2609.33000
 - https://bsrweb.jp/article/000598
 - https://carriermanagement.com/news/2026/11/30/294440.htm
+- https://euroncap.com/press-media/euro-ncap-announces-2026-protocol-changes-to-tackle-modern-driving-risks
 - https://federalregister.gov/documents/2026/10/29/2026-22067/nhtsa-workshop-on-aftermarket-modifications-and-adas-performance
 - https://govinfo.gov/content/pkg/FR-2026-05-26/html/2026-10363.htm
 - https://logishift.net/gov/mlit-vehicle-safety-committee-20261203
@@ -2055,3 +2056,38 @@
 - https://www8.cao.go.jp/koutu/taisaku/max-speed/chukan/pdf/s4-10.pdf
 - https://wwwtb.mlit.go.jp/hokushin/ishikawa/press/2024/R6.11.26zikotyousa.pdf
 - https://wwwtb.mlit.go.jp/kanto/content/000288062.pdf
+
+## research/61_lateral_accel_percentiles_and_esc_limits.md（32件）
+
+- https://arxiv.org/abs/2402.13104
+- https://arxiv.org/abs/2507.16839
+- https://arxiv.org/abs/2608.17779
+- https://carscoops.com/2337661/corvette-skidpad-grip-c7-vs-c8
+- https://carsim.com/downloads/pdf/fmvss_126.pdf
+- https://cdn.euroncap.com/media/1572/euro-ncap-assessment-protocol-sa-v60.pdf
+- https://cir.nii.ac.jp/crid/1520853832932453760?lang=en
+- https://crashstats.nhtsa.dot.gov/Api/Public/ViewPublication/810794
+- https://cwims.intrans.iastate.edu/wp-content/uploads/2018/03/SHRP2_S2-S08D-RW-1.pdf
+- https://doaj.org/article/f29bb483ae04463790aaaa6ed8a49853
+- https://eur-lex.europa.eu/eli/reg/2018/1592/oj/eng
+- https://govinfo.gov/content/pkg/FR-2007-04-06/pdf/07-1649.pdf
+- https://ieee-dataport.org/documents/surface-accelerations-reference
+- https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/12384244
+- https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/9014921
+- https://ipsj.ixsq.nii.ac.jp/record/189169/files/IPSJ-Z80-6ZE-06.pdf
+- https://ipsj.ixsq.nii.ac.jp/record/205423/files/IPSJ-Z82-5E-02.pdf
+- https://ipsj.ixsq.nii.ac.jp/record/215159/files/IPSJ-Z83-6T-07.pdf
+- https://isdacenter.org/understanding-vehicle-capability-and-its-role-in-protective-driving
+- https://jstage.jst.go.jp/article/easts/11/0/11_1857/_article/-char/ja
+- https://law.cornell.edu/cfr/text/49/571.126
+- https://mlit.go.jp/jidosha/anzen/03driverec/resourse/data/dora-houkoku2.pdf
+- https://mlit.go.jp/report/press/jidosha07_hh_000070.html
+- https://mlit.go.jp/road/sign/pdf/kouzourei_3-4.pdf
+- https://nap.edu/read/22848/chapter/11
+- https://nhtsa.gov/sites/nhtsa.gov/files/811633.pdf
+- https://nilim.go.jp/lab/bcg/siryou/tnn/tnn0667pdf/ks066706.pdf
+- https://nilim.go.jp/lab/bcg/siryou/tnn/tnn0873pdf/ks087308.pdf
+- https://saemobilus.sae.org/content/2024-01-2472
+- https://tc.canada.ca/sites/default/files/2025-08/126_TSD_%20rev%20_3_CCV.pdf
+- https://vtti.vt.edu/PDFs/ndrs-2012-abstracts/NDRS2012_Takahashi.pdf
+- https://xnjdxb.swjtu.edu.cn/en/article/doi/10.3969/j.issn.0258-2724.2014.03.026
