@@ -123,13 +123,6 @@
 - テーマ固有の完了条件: 60 へ追記で完了（新ファイルは作らない）
 - 効く層: L1、L3
 
-### B-57 乗用車の質量比（空車〜満載）と乾燥路の最大減速度の公表値
-- ゴール: 55 で未取得の、乗用車の車両重量・総重量比（車検証・カタログ値）と乾燥路最大減速度の公表値を出典付きで確定する
-- サブ論点: (1) 国内主要車種の車両重量・車両総重量、(2) NHTSA/JAF/JNCAP の制動試験値、(3) 55 §3.4 試算への適用
-- 扱い済み（調べない）: 55 の全ソース、49
-- テーマ固有の完了条件: 表に車種・数値・出典URLを載せる
-- 効く層: L5
-
 ### B-58 日本向け HEV/EV の整備診断データモニタ項目（Honda HDS・三菱 MUT-III・日産 Consult・Techstream）の回生・モータトルク項目
 - ゴール: 57 で未検索だった整備書・診断機のデータモニタ項目名から、回生/モータトルクの外部可視性を確定する
 - サブ論点: (1) 整備書解説・診断機マニュアル、(2) Qiita/Zenn/note・J-STAGE・JSAE 予稿の個別検索、(3) iternio/ev-obd-pids・CSS Electronics DBC 一覧
@@ -230,3 +223,4 @@
 - B-52 乗用車 CAN 送信周期の公開資料探索（2026-12-11、research/53_can_message_cycle_times_public_sources.md）
 - B-55 公開 CAN ログ ID 別周期の自前実測（2026-12-12、research/54_can_log_cycle_time_measurement_attempt.md）。ホスト拒否で生ログ不可のため部分達成。再実行は ISSUES I-12 解消後
 - B-49 完了 2026-12-14: 56_japanese_mass_brake_estimation_and_aeb_threshold_literature.md（全て抜粋のみ。本文確認は I-13 解消後）
+- 2026-12-21 B-57 完了 → research/62_passenger_car_mass_ratio_and_dry_decel_values.md（定員乗車の質量比は軽いほど大きい。乾燥路の換算減速度は約8.7〜10 m/s²。全て抜粋のみ）

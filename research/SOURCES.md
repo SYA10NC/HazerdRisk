@@ -3,8 +3,8 @@
 `python3 scripts/sources_index.py` で再生成する。手で編集しない。
 新しい調査では、ここにあるURLを「新規ソース」として数えない（再確認目的の再掲は可、その旨を注記）。
 
-- ユニークURL数: 1807
-- 複数ファイルで重複: 80
+- ユニークURL数: 1835
+- 複数ファイルで重複: 81
 
 ## news/2026-11.md（70件）
 
@@ -79,7 +79,7 @@
 - https://trid.trb.org/View/2743033
 - https://tweedekamer.nl/downloads/document?id=2026D53459
 
-## news/2026-12.md（18件）
+## news/2026-12.md（20件）
 
 - https://arxiv.org/abs/2509.02871
 - https://arxiv.org/abs/2605.23471
@@ -91,6 +91,8 @@
 - https://govinfo.gov/content/pkg/FR-2026-05-26/html/2026-10363.htm
 - https://logishift.net/gov/mlit-vehicle-safety-committee-20261203
 - https://logishift.net/gov/mlit-year-end-safety-inspection-2026
+- https://mitre.org/sites/default/files/2026-08/26-1738-ADAS-Insights-into-Performance-Across-Driver-Roadway-and-Environmental-Conditions.pdf
+- https://mlit.go.jp/report/press/jidosha02_hh_000784.html
 - https://mlit.go.jp/report/press/jidosha10_hh_000360.html
 - https://mlit.go.jp/report/press/jidosha10_hh_000362.html
 - https://public-inspection.federalregister.gov/2026-24140.pdf
@@ -2091,3 +2093,33 @@
 - https://tc.canada.ca/sites/default/files/2025-08/126_TSD_%20rev%20_3_CCV.pdf
 - https://vtti.vt.edu/PDFs/ndrs-2012-abstracts/NDRS2012_Takahashi.pdf
 - https://xnjdxb.swjtu.edu.cn/en/article/doi/10.3969/j.issn.0258-2724.2014.03.026
+
+## research/62_passenger_car_mass_ratio_and_dry_decel_values.md（27件）
+
+- https://autobild.de/artikel/15-autos-im-bremsentest-56709.html
+- https://autos.yahoo.com/short-stop-weve-added-brake-170000639.html
+- https://consumerreports.org/car-safety/best-and-worst-braking-distances
+- https://degruyterbrill.com/document/doi/10.1515/eng-2020-0024/html
+- https://en.wikipedia.org/wiki/Tire_load_sensitivity
+- https://fleetnews.co.uk/news/van-news/2019/02/11/braking-distances-increase-by-a-third-with-a-500kg-payload
+- https://honda.co.jp/Nbox/common/pdf/nbox_spec_list.pdf
+- https://hondanews.com/en-US/honda-automobiles/releases/release-038289ba6cfd8bd9199f65004c34c06f-2007-honda-fit-specifications
+- https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/8493196
+- https://iseecars.com/car/2025-toyota-corolla-specs
+- https://kurumaerabi.com/catalog/suzuki/9-11044
+- https://mlit.go.jp/jidosha/anzen/02assessment/car_h19/list_brake.html
+- https://mlit.go.jp/jidosha/anzen/02assessment/car_h22/result_brake.html
+- https://motor-fan.jp/?p=1628869
+- https://nature.com/articles/s41598-023-48083-8
+- https://nhtsa.gov/sites/nhtsa.gov/files/absperformancefinalreport.pdf
+- https://presse.adac.de/meldungen/adac-ev/tests/top---der-mini-steht-nach-33-metern.html
+- https://saemobilus.sae.org/content/2023-01-0616
+- https://saemobilus.sae.org/content/741137
+- https://saemobilus.sae.org/papers/theoretical-influence-load-distribution-adas-performance-commercial-vehicles-2026-36-0339
+- https://skoge.folk.ntnu.no/prost/proceedings/acc08/data/papers/1307.pdf
+- https://tac.uniza.sk/pdfs/tac/2013/01/07.pdf
+- https://toyota.jp/pages/contents/alphard/003_p_009/4.0/pdf/spec/alphard_special_spec_202104.pdf
+- https://toyota.jp/pages/contents/noah/004_p_001/pdf/welcab/liftup/spec_202605.pdf
+- https://toyota.jp/pages/contents/rav4/002_p_001/pdf/rav4_spec_202411.pdf
+- https://toyota.jp/pages/contents/yaris/001_p_001/pdf/yaris_spec_202611.pdf
+- https://trid.trb.org/View/2742678
