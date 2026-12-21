@@ -159,3 +159,4 @@
 60. [60_downhill_brake_heat_and_curve_limit_params.md](60_downhill_brake_heat_and_curve_limit_params.md) — 降坂ブレーキ過熱の試算式・和文降坂事故資料・車種別カーブ限界横加速度（B-50、新規抜粋32件）。小山町事故は平均約11%下りで高変速段＋フットブレーキ反復→フェード。自前試算（【推察】）で補助ブレーキ無し5kmで約260℃。乾燥路限界・ESC介入横加速度は未取得
 61. [61_lateral_accel_percentiles_and_esc_limits.md](61_lateral_accel_percentiles_and_esc_limits.md) — 選択横加速度の百分位・ESC 規格条件・乾燥路限界の公表値（B-61、新規抜粋31件）。95/99%は未確定、SHRP2 左折ピーク約0.315 g、FMVSS 126 はヨーレート減衰基準、ESC 介入閾値は公開出典なし
 62. [62_passenger_car_mass_ratio_and_dry_decel_values.md](62_passenger_car_mass_ratio_and_dry_decel_values.md) — 乗用車の定員乗車質量比（約1.16〜1.29）と乾燥路制動の換算減速度（約8.7〜12 m/s²）の公表値（B-57、新規抜粋27件）
+- 63 日本向け HEV/EV の診断データモニタ・公開 PID の回生/トルク項目（B-58, 2026-12-22）: research/63_japan_hev_ev_diag_data_monitor_regen_items.md

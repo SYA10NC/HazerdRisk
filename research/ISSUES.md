@@ -296,3 +296,5 @@
 ### I-01 追記（2026-12-20）
 - doaj.org・arxiv.org・nap.edu・vtti.vt.edu・cornell.edu・gpo.gov・nhtsa.gov・nilim.go.jp・jstage・mlit.go.jp が名前解決不可。B-61（61）は全ソース抜粋のみ
 - 対処: 上記ホストを許可ドメインに追加
+
+### I-30 [環境] 2026-12-22 も I-01 継続（arxiv.org・mmc-manuals.ru・blitz.co.jp・priuschat.com・scribd.com 等が WebFetch 不可）— 要オーナー対応。B-58 は GitHub のみ本文確認

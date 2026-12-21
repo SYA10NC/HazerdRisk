@@ -3,7 +3,7 @@
 `python3 scripts/sources_index.py` で再生成する。手で編集しない。
 新しい調査では、ここにあるURLを「新規ソース」として数えない（再確認目的の再掲は可、その旨を注記）。
 
-- ユニークURL数: 1835
+- ユニークURL数: 1861
 - 複数ファイルで重複: 81
 
 ## news/2026-11.md（70件）
@@ -79,20 +79,23 @@
 - https://trid.trb.org/View/2743033
 - https://tweedekamer.nl/downloads/document?id=2026D53459
 
-## news/2026-12.md（20件）
+## news/2026-12.md（23件）
 
 - https://arxiv.org/abs/2509.02871
 - https://arxiv.org/abs/2605.23471
 - https://arxiv.org/abs/2609.33000
 - https://bsrweb.jp/article/000598
 - https://carriermanagement.com/news/2026/11/30/294440.htm
+- https://dempa-times.co.jp/administration/63600
 - https://euroncap.com/press-media/euro-ncap-announces-2026-protocol-changes-to-tackle-modern-driving-risks
 - https://federalregister.gov/documents/2026/10/29/2026-22067/nhtsa-workshop-on-aftermarket-modifications-and-adas-performance
+- https://federalregister.gov/documents/2026/12/07/2026-24741/nhtsa-workshop-on-aftermarket-modifications-and-adas-performance-change-of-meeting-location
 - https://govinfo.gov/content/pkg/FR-2026-05-26/html/2026-10363.htm
 - https://logishift.net/gov/mlit-vehicle-safety-committee-20261203
 - https://logishift.net/gov/mlit-year-end-safety-inspection-2026
 - https://mitre.org/sites/default/files/2026-08/26-1738-ADAS-Insights-into-Performance-Across-Driver-Roadway-and-Environmental-Conditions.pdf
 - https://mlit.go.jp/report/press/jidosha02_hh_000784.html
+- https://mlit.go.jp/report/press/jidosha07_hh_000581.html
 - https://mlit.go.jp/report/press/jidosha10_hh_000360.html
 - https://mlit.go.jp/report/press/jidosha10_hh_000362.html
 - https://public-inspection.federalregister.gov/2026-24140.pdf
@@ -2123,3 +2126,29 @@
 - https://toyota.jp/pages/contents/rav4/002_p_001/pdf/rav4_spec_202411.pdf
 - https://toyota.jp/pages/contents/yaris/001_p_001/pdf/yaris_spec_202611.pdf
 - https://trid.trb.org/View/2742678
+
+## research/63_japan_hev_ev_diag_data_monitor_regen_items.md（23件）
+
+- https://attachments.priuschat.com/attachment-files/2017/04/122812_USBSeawolf2000_Gen2_Prius_10-28-15_US.pdf
+- https://blitz.co.jp/new-product/tl_obdadapter_hybrid.pdf
+- https://ecutek.atlassian.net/wiki/x/AQAnYw
+- https://github.com/HbirdJ/CAN-Translator
+- https://github.com/damienmaguire/Outlander-PHEV
+- https://github.com/ilduganov/priidash
+- https://github.com/iternio/ev-obd-pids
+- https://github.com/jamiejones85/honda-ima-reference
+- https://github.com/meatpiHQ/wican-fw
+- https://global.honda/jp/tech/Deceleration_Selector
+- https://honda.co.jp/factbook/auto/fit/201309/p37.pdf
+- https://mdpi.com/1996-1073/17/22/5808
+- https://mitsubishi-motors.ca/content/dam/mitsubishi-motors-ca/images/pages/vehicle-brochures/2026/26-Outlander-PHEV-Brochure-EN.pdf
+- https://mmc-manuals.ru/manuals/i-miev/online/Service_Manual/2011/54/html/M154930080001600ENG.HTM
+- https://nissan-global.com/JP/TECHNICALREVIEW/pdf/topic/NISSAN_TECHINICAL_REVIEW_87_Ja_SP2.pdf
+- https://nissanleaf.carhackingwiki.com
+- https://priuschat.com/goto/post?id=1522394
+- https://priuschat.com/goto/post?id=2966524
+- https://priuschat.com/goto/post?id=3322091
+- https://priuschat.com/goto/post?id=3573000
+- https://raw.githubusercontent.com/dalathegreat/leaf_can_bus_messages/master/CAR-can_AZE0.dbc
+- https://scithings.id.au/HSD_HSI.pdf
+- https://share.qclt.com/%E4%B8%B0%E7%94%B0%E6%99%AE%E7%91%9E%E6%96%AF%E5%8E%9F%E5%8E%82%E8%8B%B1%E6%96%87%E6%89%8B%E5%86%8CPDF%E6%A0%BC%E5%BC%8F/Repair%20Manual/04pruisr/05/21bpm/cidlitac.pdf
