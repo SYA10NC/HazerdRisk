@@ -3,7 +3,7 @@
 `python3 scripts/sources_index.py` で再生成する。手で編集しない。
 新しい調査では、ここにあるURLを「新規ソース」として数えない（再確認目的の再掲は可、その旨を注記）。
 
-- ユニークURL数: 1861
+- ユニークURL数: 1889
 - 複数ファイルで重複: 81
 
 ## news/2026-11.md（70件）
@@ -79,18 +79,21 @@
 - https://trid.trb.org/View/2743033
 - https://tweedekamer.nl/downloads/document?id=2026D53459
 
-## news/2026-12.md（23件）
+## news/2026-12.md（26件）
 
+- https://aiweekly.co/alerts/waymo-posts-339m-autonomous-miles-95-fewer-serious-crashes
 - https://arxiv.org/abs/2509.02871
 - https://arxiv.org/abs/2605.23471
 - https://arxiv.org/abs/2609.33000
 - https://bsrweb.jp/article/000598
 - https://carriermanagement.com/news/2026/11/30/294440.htm
 - https://dempa-times.co.jp/administration/63600
+- https://electrek.co/2026/12/17/tesla-robotaxi-zero-injuries-waymo-safety-data
 - https://euroncap.com/press-media/euro-ncap-announces-2026-protocol-changes-to-tackle-modern-driving-risks
 - https://federalregister.gov/documents/2026/10/29/2026-22067/nhtsa-workshop-on-aftermarket-modifications-and-adas-performance
 - https://federalregister.gov/documents/2026/12/07/2026-24741/nhtsa-workshop-on-aftermarket-modifications-and-adas-performance-change-of-meeting-location
 - https://govinfo.gov/content/pkg/FR-2026-05-26/html/2026-10363.htm
+- https://iihs.org/news/detail/automakers-meet-final-goal-of-automatic-braking-commitment
 - https://logishift.net/gov/mlit-vehicle-safety-committee-20261203
 - https://logishift.net/gov/mlit-year-end-safety-inspection-2026
 - https://mitre.org/sites/default/files/2026-08/26-1738-ADAS-Insights-into-Performance-Across-Driver-Roadway-and-Environmental-Conditions.pdf
@@ -2152,3 +2155,32 @@
 - https://raw.githubusercontent.com/dalathegreat/leaf_can_bus_messages/master/CAR-can_AZE0.dbc
 - https://scithings.id.au/HSD_HSI.pdf
 - https://share.qclt.com/%E4%B8%B0%E7%94%B0%E6%99%AE%E7%91%9E%E6%96%AF%E5%8E%9F%E5%8E%82%E8%8B%B1%E6%96%87%E6%89%8B%E5%86%8CPDF%E6%A0%BC%E5%BC%8F/Repair%20Manual/04pruisr/05/21bpm/cidlitac.pdf
+
+## research/64_e_power_mx30_e_boxer_honda_e_regen_signals.md（26件）
+
+- https://abrp.featurebase.app/p/obd-support-for-mazda-mx30-2
+- https://aftermarket.astemo.com/japan/ja/automotive/assets/docs/GUIDE_10000_NISSAN_MAINTENANCEMODE_25-09-12.pdf
+- https://automotivetechinfo.com/wp-content/uploads/2012/08/New-Growth-The-Nissan-LEAF.pdf
+- https://bbs.kakaku.com/bbs/K0000920632/SortID=20687070
+- https://blitz.co.jp/new-product/tl_obdadapter_nissan.pdf
+- https://carview.yahoo.co.jp/news/detail/9131f2b50c2c97cc1183a2ed1d600ac136100993/?mode=top
+- https://clarity-phev.github.io/Battery-Capacity-Read/ELM_CarScanner_Instructions.pdf
+- https://github.com/commaai/opendbc
+- https://insideevsforum.com/community/threads/car-scanner-data-recording.12011
+- https://jstage.jst.go.jp/article/ieejjia/10/4/10_20013024/_article
+- https://macheforum.com/site/threads/how-to-see-capture-actual-hv-voltage-current-datastream-to-calculate-power-in-kw.5806
+- https://mailserver.romraider.com/forum/viewtopic.php?p=170835
+- https://mazdas247.com/forum/goto/post?id=6743725
+- https://nissan-global.com/EN/INNOVATION/TECHNOLOGY/ARCHIVE/E_PEDAL_STEP
+- https://nissan-global.com/EN/TECHNICALREVIEW/pdf/topic/NISSAN_TECHINICAL_REVIEW_87_En_SP2.pdf
+- https://nissan-global.com/JP/INNOVATION/TECHNOLOGY/ARCHIVE/E_POWER_CONTROL
+- https://nissan-global.com/JP/TECHNICALREVIEW/PDF/NISSAN_TECHINICAL_REVIEW_80.pdf
+- https://priuschat.com/goto/post?id=1364239
+- https://priuschat.com/goto/post?id=1492690
+- https://priuschat.com/goto/post?id=2160072
+- https://priuschat.com/posts/3173380
+- https://racelogic.co.uk/_downloads/vbox/Vehicles/Other/Docs/Nissan-Note%20(E12
+- https://static.nhtsa.gov/odi/inv/2022/INRD-PE22008-13937P1.pdf
+- https://static.nhtsa.gov/odi/tsbs/2025/MC-11025792-0001.pdf
+- https://vehicleservicepros.com/tsbs/article/55409815/mitchell-1-subaru-solterra-2023-reprogramming-files-enhance-regenerative-braking
+- https://www2.mazda.com/ja/technology/gihou/2021/wbbook/pageindices/index39.html

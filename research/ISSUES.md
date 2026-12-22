@@ -298,3 +298,7 @@
 - 対処: 上記ホストを許可ドメインに追加
 
 ### I-30 [環境] 2026-12-22 も I-01 継続（arxiv.org・mmc-manuals.ru・blitz.co.jp・priuschat.com・scribd.com 等が WebFetch 不可）— 要オーナー対応。B-58 は GitHub のみ本文確認
+
+### I-30 追記（2026-12-22 第2回）
+- blitz.co.jp・racelogic.co.uk・priuschat.com・carview.yahoo.co.jp・nissan-global.com・www2.mazda.com・subaru.co.jp が WebFetch 不可。B-63（64）は新規25件が全て抜粋のみ。raw.githubusercontent.com は 404、git clone のみ成功
+- 対処: 上記ホストを許可ドメインに追加

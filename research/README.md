@@ -43,6 +43,7 @@
 - [ISSUES.md](ISSUES.md) — 調査の問題点とタスク
 - [BACKLOG.md](BACKLOG.md) — 未着手テーマ（テーマごとのゴールプロンプト付き）
 - 注記（2026-11-01）: 各ファイルの件数表記は基準が統一されていない（ISSUES I-10）。今後は「新規（本文確認）／新規（抜粋のみ）／既出の再掲」の3区分で書く
+- [64_e_power_mx30_e_boxer_honda_e_regen_signals.md](64_e_power_mx30_e_boxer_honda_e_regen_signals.md) — e-POWER・MX-30・e-BOXER・ホンダ e・Toyota HV の回生/モータトルク公開情報（B-63、全て抜粋のみ・PID 確定なし）
 
 ## テーマ横断の要点
 
