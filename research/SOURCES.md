@@ -3,7 +3,7 @@
 `python3 scripts/sources_index.py` で再生成する。手で編集しない。
 新しい調査では、ここにあるURLを「新規ソース」として数えない（再確認目的の再掲は可、その旨を注記）。
 
-- ユニークURL数: 1889
+- ユニークURL数: 1914
 - 複数ファイルで重複: 81
 
 ## news/2026-11.md（70件）
@@ -79,7 +79,7 @@
 - https://trid.trb.org/View/2743033
 - https://tweedekamer.nl/downloads/document?id=2026D53459
 
-## news/2026-12.md（26件）
+## news/2026-12.md（29件）
 
 - https://aiweekly.co/alerts/waymo-posts-339m-autonomous-miles-95-fewer-serious-crashes
 - https://arxiv.org/abs/2509.02871
@@ -88,6 +88,8 @@
 - https://bsrweb.jp/article/000598
 - https://carriermanagement.com/news/2026/11/30/294440.htm
 - https://dempa-times.co.jp/administration/63600
+- https://digitaltoday.co.kr/en/view/141934/waymo-earns-top-fia-road-safety-index-rating-first-for-autonomous-driving-firm
+- https://driveteslacanada.ca/news/waymo-safety-study-insurance-claims
 - https://electrek.co/2026/12/17/tesla-robotaxi-zero-injuries-waymo-safety-data
 - https://euroncap.com/press-media/euro-ncap-announces-2026-protocol-changes-to-tackle-modern-driving-risks
 - https://federalregister.gov/documents/2026/10/29/2026-22067/nhtsa-workshop-on-aftermarket-modifications-and-adas-performance
@@ -102,6 +104,7 @@
 - https://mlit.go.jp/report/press/jidosha10_hh_000360.html
 - https://mlit.go.jp/report/press/jidosha10_hh_000362.html
 - https://public-inspection.federalregister.gov/2026-24140.pdf
+- https://robotaxireport.com/report/issue-23-cybercab-hits-a-barrier-as-tesla-seeks-california-testing
 - https://techno-edge.net/article/2026/12/04/5903.html
 - https://tflcar.com/2026/12/nhtsa-automatic-emergency-braking-rule-delay
 - https://thebrakereport.com/nhtsa-proposes-aeb-rule-delay-fmvss-127-2031
@@ -2184,3 +2187,28 @@
 - https://static.nhtsa.gov/odi/tsbs/2025/MC-11025792-0001.pdf
 - https://vehicleservicepros.com/tsbs/article/55409815/mitchell-1-subaru-solterra-2023-reprogramming-files-enhance-regenerative-braking
 - https://www2.mazda.com/ja/technology/gihou/2021/wbbook/pageindices/index39.html
+
+## research/65_leaf_car_can_azae0_brake_regen_ids_verification.md（22件）
+
+- https://bbs.kakaku.com/bbs/K0000287092/SortID=24016846
+- https://docs.google.com/spreadsheets/d/1EHa4R85BttuY4JZ-EnssH4YZddpsDVu6rUFm0P7ouwg/edit
+- https://docs.google.com/spreadsheets/d/1ijvNE4lU9Xoruvcg5AhUNLKr7xYyHcxa8YSkTxAERUw/edit
+- https://github.com/Guillaumeds/S3ATOM_NissanLeaf
+- https://github.com/Zektopic/Esp32LeafInverterBridge
+- https://github.com/busymanbusyman/Ha-Kake-leafspy
+- https://github.com/johnmacmillan96/CAN
+- https://github.com/luca-mifsud/Nissan-LEAF-AZE-0-30-kWh-and-Hyundai-KONA-Electric-2019-CAN-Bus-Messages
+- https://github.com/mjankela/buslogs
+- https://github.com/openvehicles/Open-Vehicle-Monitoring-System-3/blob/master/vehicle/OVMS.V3/components/vehicle_nissanleaf/src/vehicle_nissanleaf.cpp
+- https://github.com/sethfischer/nissan-leaf-obd-manual/blob/main/source/diagnostic-connector.rst
+- https://github.com/ukoda/NissanLeafCANData
+- https://github.com/uzef1x/canlogger
+- https://mynissanleaf.com/threads/anybody-mess-with-the-can-commanded-torque-message-id-0x1d4.8270
+- https://mynissanleaf.com/threads/leaf-canbus-decoding-open-discussion.4131/page-35
+- https://mynissanleaf.com/threads/stand-alone-obc-pdmodule-ev-system-can-2015-solved.30915/page-4
+- https://mynissanleaf.com/viewtopic.php?p=558236
+- https://mynissanleaf.com/viewtopic.php?p=97602
+- https://nissan.co.jp/OPTIONAL-PARTS/NAVIOM/LEAF/OM/1112_CONTENTS/ze0-j01-59b6eeb9-40f6-48ee-8fee-5f72de59a2fc.html
+- https://nissanleaf.carhackingwiki.com/index.php/CAR-CAN
+- https://raw.githubusercontent.com/dalathegreat/leaf_can_bus_messages/main/CAR-can_AZE0.dbc
+- https://ubilab.mpu.edu.mo/data.html

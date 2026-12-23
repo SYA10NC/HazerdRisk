@@ -302,3 +302,9 @@
 ### I-30 追記（2026-12-22 第2回）
 - blitz.co.jp・racelogic.co.uk・priuschat.com・carview.yahoo.co.jp・nissan-global.com・www2.mazda.com・subaru.co.jp が WebFetch 不可。B-63（64）は新規25件が全て抜粋のみ。raw.githubusercontent.com は 404、git clone のみ成功
 - 対処: 上記ホストを許可ドメインに追加
+
+## 2026-12-23 実行分
+
+### I-30 追記（2026-12-23）
+- mynissanleaf.com・nissanleaf.carhackingwiki.com・ovms.readthedocs.io・minkara.carview.co.jp・docs.google.com・ubilab.mpu.edu.mo が WebFetch 不可（arxiv.org も継続）。B-59（65）のフォーラム・シート系13件は抜粋のみ。github.com の clone と raw は可、`gh api` はサブエージェントで拒否された
+- 対処: 上記ホストを許可ドメインに追加

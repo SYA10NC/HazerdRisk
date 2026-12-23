@@ -145,6 +145,14 @@
 - テーマ固有の完了条件: 新しいファイルは作らず 64 への追記で完了
 - 効く層: L0
 
+### B-66 danjulio 2015 AZE0 全ログでの 0x1D5・0x1CB・0x292 の減速度回帰とモード別比較
+- 前提: なし（GitHub の ukoda/NissanLeafCANData を clone 可能）
+- ゴール: 105本の AZE0 CAR-CAN ログで、速度微分の減速度に対する 0x1D5・0x1CB 目標・0x292 byte 6 の回帰（傾き・決定係数）と、D/B/Eco モード別の差を出す。ZE0 car_drive.csv から 0x1CA も抽出する
+- サブ論点: (1) 全ログの復号と減速度算出、(2) モード別比較、(3) 0x1CA の抽出
+- 扱い済み（調べない）: 65 の全ソースと結論、58・59・52
+- テーマ固有の完了条件: ファイル数・フレーム数・算出法・回帰の n を明記。未検索と未発見を区別
+- 効く層: L0、L1
+
 ## 完了
 
 - 2026-12-22 B-63 完了 → research/64_e_power_mx30_e_boxer_honda_e_regen_signals.md（日系 HEV/EV の回生トルク PID/ID は確定できず。opendbc 最新で Honda e は回生段選択のみ。新規25件は全て抜粋のみ。B-56 は I-12、B-15/16/19/20/26/36/39/41/43/60/62 は I-01 のため見送り）
@@ -228,3 +236,4 @@
 - B-55 公開 CAN ログ ID 別周期の自前実測（2026-12-12、research/54_can_log_cycle_time_measurement_attempt.md）。ホスト拒否で生ログ不可のため部分達成。再実行は ISSUES I-12 解消後
 - B-49 完了 2026-12-14: 56_japanese_mass_brake_estimation_and_aeb_threshold_literature.md（全て抜粋のみ。本文確認は I-13 解消後）
 - 2026-12-21 B-57 完了 → research/62_passenger_car_mass_ratio_and_dry_decel_values.md（定員乗車の質量比は軽いほど大きい。乾燥路の換算減速度は約8.7〜10 m/s²。全て抜粋のみ）
+- 2026-12-23 B-59 完了 → research/65_leaf_car_can_azae0_brake_regen_ids_verification.md（AZE0 実ログの自前復号で 0x1D5/0x1CB/0x292 は非負と確認、0x1CA は AZE0 に無し。単位は未確認）。B-66 を追加
