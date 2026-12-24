@@ -3,7 +3,7 @@
 `python3 scripts/sources_index.py` で再生成する。手で編集しない。
 新しい調査では、ここにあるURLを「新規ソース」として数えない（再確認目的の再掲は可、その旨を注記）。
 
-- ユニークURL数: 1914
+- ユニークURL数: 1943
 - 複数ファイルで重複: 81
 
 ## news/2026-11.md（70件）
@@ -2212,3 +2212,35 @@
 - https://nissanleaf.carhackingwiki.com/index.php/CAR-CAN
 - https://raw.githubusercontent.com/dalathegreat/leaf_can_bus_messages/main/CAR-can_AZE0.dbc
 - https://ubilab.mpu.edu.mo/data.html
+
+## research/66_battery_power_regen_estimation_and_engine_charge_separation.md（29件）
+
+- https://alphaxiv.org/ja/abs/2508.08034
+- https://archive.researchdata.leeds.ac.uk/57/2/Testing_Method.pdf
+- https://db-event.jpn.org/deim2016/papers/294.pdf
+- https://ieice.org/publications/conference-FIT-DVDs/FIT2024/data/html/program/pdf/M-011.pdf
+- https://insideevsforum.com/community/index.php?threads/regen-braking-questions-for-the-knowledgeable-clarity-drivers.3311
+- https://jstage.jst.go.jp/article/ieejeiss/142/11/142_1180/_article/-char/ja
+- https://jstage.jst.go.jp/article/jsmemecj/2024/0/2024_J112-02/_article/-char/ja
+- https://jstage.jst.go.jp/article/jsmetld/2016.25/0/2016.25_1125/_article/-char/ja
+- https://kuruma-news.jp/post/93788
+- https://mazdausa.com/resource-center/what-is-regenerative-braking
+- https://mdpi.com/2032-6653/17/2/64
+- https://mdpi.com/2624-8921/7/4/165
+- https://mdpi.com/2624-8921/8/11/271
+- https://minkara.carview.co.jp/summary/368/3058
+- https://ncbi.nlm.nih.gov/pmc/articles/PMC12507741
+- https://nissan-global.com/JP/TECHNICALREVIEW/PDF/TOPIC/NISSAN_TECHINICAL_REVIEW_92_Ja_SP2.pdf
+- https://priuschat.com/goto/post?id=1650629
+- https://proceedings-of-deim.github.io/DEIM2022/papers/A41-3.pdf
+- https://proceedings-of-deim.github.io/DEIM2023/5c-9-2.pdf
+- https://publications.anl.gov/anlpubs/2010/06/67317.pdf
+- https://publications.jrc.ec.europa.eu/repository/handle/JRC142907
+- https://researchgate.net/publication/348744010_Regenerative_Braking_Experimental_Tests_and_Results_for_Formula_Student_Car
+- https://researchgate.net/publication/416643887_Machine_Learning_Prediction_of_Regenerative_Braking_Energy_Recovery_from_Battery_Measurement_Data
+- https://saemobilus.sae.org/content/2000-01-3096
+- https://saemobilus.sae.org/papers/characterizing-regenerative-braking-tesla-model-3-using-chassis-dynamometer-testing-2026-01-0453
+- https://tokyokankyo.jp/kankyoken/wp-content/uploads/sites/5/2022/12/2-1.pdf
+- https://tokyokankyo.jp/kankyoken/wp-content/uploads/sites/5/2026/02/5_R7_hama_posuta-.pdf
+- https://tsukuba.repo.nii.ac.jp/record/2013841/files/DA11444.pdf
+- https://webthesis.biblio.polito.it/24354/1/tesi.pdf

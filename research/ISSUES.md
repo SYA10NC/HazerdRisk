@@ -308,3 +308,8 @@
 ### I-30 追記（2026-12-23）
 - mynissanleaf.com・nissanleaf.carhackingwiki.com・ovms.readthedocs.io・minkara.carview.co.jp・docs.google.com・ubilab.mpu.edu.mo が WebFetch 不可（arxiv.org も継続）。B-59（65）のフォーラム・シート系13件は抜粋のみ。github.com の clone と raw は可、`gh api` はサブエージェントで拒否された
 - 対処: 上記ホストを許可ドメインに追加
+
+## 2026-12-25 実行分
+
+### I-01 追記（2026-12-25）
+- arxiv.org ほか多数のホスト（mdpi.com・tokyokankyo.jp・tsukuba.repo.nii.ac.jp・saemobilus.sae.org 等）が WebFetch で名前解決不可（I-01 継続）。B-64 の 28 件は全て抜粋のみ。

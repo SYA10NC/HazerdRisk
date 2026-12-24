@@ -162,3 +162,4 @@
 62. [62_passenger_car_mass_ratio_and_dry_decel_values.md](62_passenger_car_mass_ratio_and_dry_decel_values.md) — 乗用車の定員乗車質量比（約1.16〜1.29）と乾燥路制動の換算減速度（約8.7〜12 m/s²）の公表値（B-57、新規抜粋27件）
 - 63 日本向け HEV/EV の診断データモニタ・公開 PID の回生/トルク項目（B-58, 2026-12-22）: research/63_japan_hev_ev_diag_data_monitor_regen_items.md
 65. [65_leaf_car_can_azae0_brake_regen_ids_verification.md](65_leaf_car_can_azae0_brake_regen_ids_verification.md) — Leaf AZE0 の CAR-CAN 0x1D5/0x1CB/0x292 を公開ログ（danjulio 2015）で自前復号（B-59、新規本文8件・抜粋13件）。回生関連は非負、0x1CA は AZE0 に無し、単位は未確認
+66. [66_battery_power_regen_estimation_and_engine_charge_separation.md](66_battery_power_regen_estimation_and_engine_charge_separation.md) — 回生信号が無い車の電池電力積分・エンジン発電分離・日本語実測（B-64、新規抜粋28件）。誤差付き精度報告は未発見、Clarity 約22%は DOE の EV 値の混同の可能性、全て抜粋のみ

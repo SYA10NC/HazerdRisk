@@ -129,14 +129,6 @@
 - テーマ固有の完了条件: 表に設計速度・f・換算横加速度・出典URL
 - 効く層: L3、L5
 
-### B-64 日系 HEV/EV の回生トルク信号が無い場合の間接推定（電池電圧×電流・ペダル信号）の精度
-- 前提: なし（公開ログ・文献の探索）
-- ゴール: 回生トルクを CAN で取れない車で、電池電圧×電流の符号付き積分やペダル・制動力信号から減速度を推定した精度報告（Honda Clarity PHEV の約22%回収報告など）を探し、エンジン発電との分離誤差を整理する
-- サブ論点: (1) 電池電力積分による回生量推定の文献・実測、(2) HEV でのエンジン発電分離手法、(3) 日本語圏の電費・回生量実測報告
-- 扱い済み（調べない）: 64・63・57・52・58・59 の全ソース
-- テーマ固有の完了条件: 探したクエリと DB を記録。未検索と未発見を区別
-- 効く層: L1、L2
-
 ### B-65 ブリッツ・Racelogic 等の車種別 CAN/OBD 項目表の本文確認
 - 前提: ISSUES I-01 解消後（blitz.co.jp・racelogic.co.uk の本文が要る）
 - ゴール: ブリッツ適合表（日産・マツダ・スバル）と Racelogic Note E12 の信号表で、e-POWER 等の表示項目・ID を確定する
@@ -237,3 +229,5 @@
 - B-49 完了 2026-12-14: 56_japanese_mass_brake_estimation_and_aeb_threshold_literature.md（全て抜粋のみ。本文確認は I-13 解消後）
 - 2026-12-21 B-57 完了 → research/62_passenger_car_mass_ratio_and_dry_decel_values.md（定員乗車の質量比は軽いほど大きい。乾燥路の換算減速度は約8.7〜10 m/s²。全て抜粋のみ）
 - 2026-12-23 B-59 完了 → research/65_leaf_car_can_azae0_brake_regen_ids_verification.md（AZE0 実ログの自前復号で 0x1D5/0x1CB/0x292 は非負と確認、0x1CA は AZE0 に無し。単位は未確認）。B-66 を追加
+
+- 2026-12-25 B-64 完了 → research/66_battery_power_regen_estimation_and_engine_charge_separation.md（電池電力積分の回生推定の誤差付き報告は未発見。Clarity 約22%は出典未確認。全28件抜粋のみ）
