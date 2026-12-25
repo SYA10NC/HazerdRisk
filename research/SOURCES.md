@@ -4,7 +4,7 @@
 新しい調査では、ここにあるURLを「新規ソース」として数えない（再確認目的の再掲は可、その旨を注記）。
 
 - ユニークURL数: 1943
-- 複数ファイルで重複: 81
+- 複数ファイルで重複: 83
 
 ## news/2026-11.md（70件）
 
@@ -2244,3 +2244,8 @@
 - https://tokyokankyo.jp/kankyoken/wp-content/uploads/sites/5/2026/02/5_R7_hama_posuta-.pdf
 - https://tsukuba.repo.nii.ac.jp/record/2013841/files/DA11444.pdf
 - https://webthesis.biblio.polito.it/24354/1/tesi.pdf
+
+## research/67_leaf_azae0_full_log_decel_regression_by_mode.md（2件）
+
+- https://github.com/ukoda/NissanLeafCANData
+- https://raw.githubusercontent.com/dalathegreat/leaf_can_bus_messages/main/CAR-can_AZE0.dbc
