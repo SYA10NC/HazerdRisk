@@ -313,3 +313,9 @@
 
 ### I-01 追記（2026-12-25）
 - arxiv.org ほか多数のホスト（mdpi.com・tokyokankyo.jp・tsukuba.repo.nii.ac.jp・saemobilus.sae.org 等）が WebFetch で名前解決不可（I-01 継続）。B-64 の 28 件は全て抜粋のみ。
+
+## 2026-12-26 実行分（2回目）
+### I-01 追記（2026-12-26）
+- arxiv.org・www.mlit.go.jp・car.watch.impress.co.jp が WebFetch で名前解決不可（I-01 継続）。B-59 は完了済みで、残り未着手は全て I-01/I-12 前提だった。68 は全て抜粋のみ。
+### I-13 [手順] BACKLOG の完了済みテーマ（B-59）が未着手欄に残っていた — 2026-12-26 整理済み
+- 完了処理時に未着手欄から削除する運用を徹底する。

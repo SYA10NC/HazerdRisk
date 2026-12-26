@@ -61,3 +61,4 @@
 - 2026-12-23 | 65_leaf_car_can_azae0_brake_regen_ids_verification.md | ソース22件（8/13/1＝新規本文/新規抜粋/既出再掲） | news 4件 | B-59。danjulio 2015 AZE0 ログの自前復号で 0x1D5・0x1CB・0x292 は非負（回生は符号でなく大きさ）、0x1CA は AZE0 に無し。単位未確認。B-56 は I-12、B-15/16/19/20/26/36/39/41/43/60/62 は I-01 のため見送り。B-66 を追加
 - 2026-12-25 | 66_battery_power_regen_estimation_and_engine_charge_separation.md | ソース28件（0/28/0＝新規本文/新規抜粋/既出再掲） | news 0件 | B-64。電池電力積分の回生推定の誤差付き報告は未発見、Clarity 約22%は出典未確認（DOE の EV 値と混同の可能性）。全て抜粋のみ(I-01)。B-56 は I-12、B-15/16/19/20/26/36/39/41/43/60/62/65 は I-01 のため見送り
 - 2026-12-25 | 67_leaf_azae0_full_log_decel_regression_by_mode.md | ソース1件（0/0/1＝新規本文/新規抜粋/既出） | news 0件 | B-66。走行ログ9本のみ。D モード制動で 0x1D5 R² 0.47〜0.67、傾きは2〜4倍ずれ、B モードはほぼ 0
+- 2026-12-26 | 68_japan_support_car_2_0_l4_reporting_and_aeb_deadline_can_implications.md | ソース16件（0/11/5＝新規本文/新規抜粋/既出再掲） | news 3件 | B-59 は完了済みで見送り。I-01 前提で全テーマ飛ばしのため新テーマを実施。サポカー2.0・L4 報告のヒヤリハット定義・FR 2026-24140。全て抜粋のみ

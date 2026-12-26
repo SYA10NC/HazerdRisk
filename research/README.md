@@ -164,3 +164,4 @@
 65. [65_leaf_car_can_azae0_brake_regen_ids_verification.md](65_leaf_car_can_azae0_brake_regen_ids_verification.md) — Leaf AZE0 の CAR-CAN 0x1D5/0x1CB/0x292 を公開ログ（danjulio 2015）で自前復号（B-59、新規本文8件・抜粋13件）。回生関連は非負、0x1CA は AZE0 に無し、単位は未確認
 66. [66_battery_power_regen_estimation_and_engine_charge_separation.md](66_battery_power_regen_estimation_and_engine_charge_separation.md) — 回生信号が無い車の電池電力積分・エンジン発電分離・日本語実測（B-64、新規抜粋28件）。誤差付き精度報告は未発見、Clarity 約22%は DOE の EV 値の混同の可能性、全て抜粋のみ
 67. [67_leaf_azae0_full_log_decel_regression_by_mode.md](67_leaf_azae0_full_log_decel_regression_by_mode.md) — AZE0 全105ログの再解析（B-66）。走行ログは9本のみ。D モード制動で 0x1D5 と減速度の R² 0.47〜0.67 だが傾きは2〜4倍ずれ、B モードは 0x1D5 ほぼ 0。
+68. [68_japan_support_car_2_0_l4_reporting_and_aeb_deadline_can_implications.md](68_japan_support_car_2_0_l4_reporting_and_aeb_deadline_can_implications.md) — サポカー2.0・レベル4事故報告・FMVSS 127 期限延長案と CAN 信号・ヒヤリハット定義（16件、全て抜粋のみ）

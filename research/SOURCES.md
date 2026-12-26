@@ -3,8 +3,8 @@
 `python3 scripts/sources_index.py` で再生成する。手で編集しない。
 新しい調査では、ここにあるURLを「新規ソース」として数えない（再確認目的の再掲は可、その旨を注記）。
 
-- ユニークURL数: 1943
-- 複数ファイルで重複: 83
+- ユニークURL数: 1954
+- 複数ファイルで重複: 90
 
 ## news/2026-11.md（70件）
 
@@ -79,13 +79,14 @@
 - https://trid.trb.org/View/2743033
 - https://tweedekamer.nl/downloads/document?id=2026D53459
 
-## news/2026-12.md（29件）
+## news/2026-12.md（32件）
 
 - https://aiweekly.co/alerts/waymo-posts-339m-autonomous-miles-95-fewer-serious-crashes
 - https://arxiv.org/abs/2509.02871
 - https://arxiv.org/abs/2605.23471
 - https://arxiv.org/abs/2609.33000
 - https://bsrweb.jp/article/000598
+- https://car.watch.impress.co.jp/docs/news/2166953.html
 - https://carriermanagement.com/news/2026/11/30/294440.htm
 - https://dempa-times.co.jp/administration/63600
 - https://digitaltoday.co.kr/en/view/141934/waymo-earns-top-fia-road-safety-index-rating-first-for-autonomous-driving-firm
@@ -96,6 +97,7 @@
 - https://federalregister.gov/documents/2026/12/07/2026-24741/nhtsa-workshop-on-aftermarket-modifications-and-adas-performance-change-of-meeting-location
 - https://govinfo.gov/content/pkg/FR-2026-05-26/html/2026-10363.htm
 - https://iihs.org/news/detail/automakers-meet-final-goal-of-automatic-braking-commitment
+- https://logi-today.com/1029093
 - https://logishift.net/gov/mlit-vehicle-safety-committee-20261203
 - https://logishift.net/gov/mlit-year-end-safety-inspection-2026
 - https://mitre.org/sites/default/files/2026-08/26-1738-ADAS-Insights-into-Performance-Across-Driver-Roadway-and-Environmental-Conditions.pdf
@@ -108,6 +110,7 @@
 - https://techno-edge.net/article/2026/12/04/5903.html
 - https://tflcar.com/2026/12/nhtsa-automatic-emergency-braking-rule-delay
 - https://thebrakereport.com/nhtsa-proposes-aeb-rule-delay-fmvss-127-2031
+- https://transportation.gov/regulations/federal-register-documents/2026-24140
 - https://waymo.com/blog/2026/10/toyota-bz4x-partnership
 - https://wisevoter.com/world/us/2026/12/09/automakers-meet-automatic-braking-deadline-2026
 
@@ -2249,3 +2252,22 @@
 
 - https://github.com/ukoda/NissanLeafCANData
 - https://raw.githubusercontent.com/dalathegreat/leaf_can_bus_messages/main/CAR-can_AZE0.dbc
+
+## research/68_japan_support_car_2_0_l4_reporting_and_aeb_deadline_can_implications.md（16件）
+
+- https://autobodynews.com/regional/midwest-regional-news/nhtsa-proposes-two-year-delay-to-automatic-emergency-braking-deadline
+- https://bsrweb.jp/article/960859
+- https://car.watch.impress.co.jp/docs/news/2166953.html
+- https://euroncap.com/en/press-media/press-releases/euro-ncap-announces-2026-protocol-changes-to-tackle-modern-driving-risks
+- https://jafmate.jp/car/traffic_topics_20260812_1199568.html
+- https://logi-today.com/1029093
+- https://logi-today.com/967544
+- https://mlit.go.jp/jidosha/anzen/01asv/report06
+- https://mlit.go.jp/report/press/content/002049102.pdf
+- https://mlit.go.jp/report/press/content/002049114.pdf
+- https://mlit.go.jp/report/press/jidosha07_hh_000566.html
+- https://mlit.go.jp/report/press/jidosha10_hh_000362.html
+- https://public-inspection.federalregister.gov/2026-24140.pdf
+- https://repairerdrivennews.com/2026/12/01/nhtsa-pushes-back-new-car-aeb-requirement-by-2-years
+- https://toyota.jp/safety/support-car
+- https://transportation.gov/regulations/federal-register-documents/2026-24140
