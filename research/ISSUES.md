@@ -319,3 +319,6 @@
 - arxiv.org・www.mlit.go.jp・car.watch.impress.co.jp が WebFetch で名前解決不可（I-01 継続）。B-59 は完了済みで、残り未着手は全て I-01/I-12 前提だった。68 は全て抜粋のみ。
 ### I-13 [手順] BACKLOG の完了済みテーマ（B-59）が未着手欄に残っていた — 2026-12-26 整理済み
 - 完了処理時に未着手欄から削除する運用を徹底する。
+
+### I-26 [環境] 2026-12-27: c-nexco.co.jp・e-nexco.co.jp・mlit.go.jp・express-highway.or.jp・trid.trb.org・repository.tudelft.nl・doaj.org・honda.co.jp・newsroom.aaa.com 等も WebFetch 不可 — 要オーナー対応
+- 事実: arxiv.org を含め getaddrinfo ENOTFOUND。69 は全23件が抜粋のみ。I-01 と同根。ネットワーク許可ドメインの追加が必要

@@ -20,6 +20,14 @@
 
 ## 未着手
 
+### B-71 渋滞末尾追突の一次統計と減速開始の実測値（B-70 の残り）
+- 前提: ISSUES I-01 解消後（c-nexco・e-nexco・mlit・express-highway・itarda の本文が要る）
+- ゴール: 69 の S1・S3・S4・S5・S6・S7 を本文で確認し、渋滞末尾死亡事故の割合・定義、接近時の減速開始TTC・減速度・反応時間を確定する
+- サブ論点: (1) NEXCO 資料と ITARDA 統計、(2) 国交省事故調査報告書、(3) 高速道路調査会 H28 報告
+- 扱い済み（調べない）: 69 の全ソース以外の論点
+- テーマ固有の完了条件: 新ファイルは作らず 69 へ追記・【訂正】で完了
+- 効く層: L3、L6
+
 ### B-56 B-55 の再実行（ホスト許可後）
 - 前提: ISSUES I-12 解消後（ROAD・HCRL のホストが許可されていること）
 - ゴール: 54 §5 の未達分。公開生ログから ID 別の周期・ジッタ・欠損を実測し、DBC 公称値と比較する
@@ -139,6 +147,8 @@
 - 効く層: L0、L1、L6
 
 ## 完了
+
+- 2026-12-27 B-70（バックログ外・I-01 前提のテーマが全て飛ばしのため追加実施）完了 → research/69_queue_tail_and_stationary_vehicle_approach_can_only.md（渋滞末尾・停止車両接近。CANのみの検出研究は未発見。全23件抜粋のみ）
 
 - 2026-12-22 B-63 完了 → research/64_e_power_mx30_e_boxer_honda_e_regen_signals.md（日系 HEV/EV の回生トルク PID/ID は確定できず。opendbc 最新で Honda e は回生段選択のみ。新規25件は全て抜粋のみ。B-56 は I-12、B-15/16/19/20/26/36/39/41/43/60/62 は I-01 のため見送り）
 - 2026-12-22 B-58 完了 → research/63_japan_hev_ev_diag_data_monitor_regen_items.md（診断機項目名は三菱 MUT-III の Motor torque/Regeneration limitation のみ抜粋で確認。Honda IMA 0x115 は負＝回生（逆解析資料）、Leaf AZE0 0x1CB/0x1D5/0x260 の DBC 定義。ev-obd-pids・WiCAN の日系に回生 PID なし。本文7／抜粋16。B-56 は I-12、B-15/16/19/20/26/36/39/41/43/60/62 は I-01 のため見送り）

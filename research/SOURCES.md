@@ -3,7 +3,7 @@
 `python3 scripts/sources_index.py` で再生成する。手で編集しない。
 新しい調査では、ここにあるURLを「新規ソース」として数えない（再確認目的の再掲は可、その旨を注記）。
 
-- ユニークURL数: 1954
+- ユニークURL数: 1978
 - 複数ファイルで重複: 90
 
 ## news/2026-11.md（70件）
@@ -79,12 +79,13 @@
 - https://trid.trb.org/View/2743033
 - https://tweedekamer.nl/downloads/document?id=2026D53459
 
-## news/2026-12.md（32件）
+## news/2026-12.md（33件）
 
 - https://aiweekly.co/alerts/waymo-posts-339m-autonomous-miles-95-fewer-serious-crashes
 - https://arxiv.org/abs/2509.02871
 - https://arxiv.org/abs/2605.23471
 - https://arxiv.org/abs/2609.33000
+- https://autonews.com/regulation-safety/an-nhtsa-aeb-rule-delay-pedestrians-1222
 - https://bsrweb.jp/article/000598
 - https://car.watch.impress.co.jp/docs/news/2166953.html
 - https://carriermanagement.com/news/2026/11/30/294440.htm
@@ -2271,3 +2272,30 @@
 - https://repairerdrivennews.com/2026/12/01/nhtsa-pushes-back-new-car-aeb-requirement-by-2-years
 - https://toyota.jp/safety/support-car
 - https://transportation.gov/regulations/federal-register-documents/2026-24140
+
+## research/69_queue_tail_and_stationary_vehicle_approach_can_only.md（24件）
+
+- https://bast.opus.hbz-nrw.de/opus45-bast/files/347/BASt_F_84_barrierefrei_und_Internet.pdf
+- https://c-nexco.co.jp/images/news/6633/e3effb3f5206ec684dd065cba688ca27.pdf
+- https://c-nexco.co.jp/safety/safety_drive/traffic_accident
+- https://doaj.org/article/205682d69ac94fa897d4e5d7d511bc5e
+- https://e-nexco.co.jp/assets/pdf/pressroom/data_room/regular_mtg/h25/0124/01.pdf
+- https://e-nexco.co.jp/assets/pdf/pressroom/data_room/regular_mtg/h27/0128/02.pdf
+- https://express-highway.or.jp/Portals/0/images/company/document/study/rpt_interval_h28.pdf
+- https://global.honda/jp/technical-review/papers/10003229
+- https://honda.co.jp/ownersmanual/webom/jpn/fitehev/2023/details/136232090-71279.html
+- https://iihs.org/media/59f40278-9db9-4e93-a23e-4e42ffceee9f/uEf_jA/Ratings/Protocols/current/FCP_2.0_test_protocol.pdf
+- https://its.berkeley.edu/node/4061
+- https://jstage.jst.go.jp/article/sicetr1965/44/2/44_199/_article/-char/en
+- https://mazda.com/contentassets/871b8796d7d242a69bc4a224ff4cad59/files/2012_no031.pdf
+- https://mlit.go.jp/common/001118953.pdf
+- https://mlit.go.jp/report/press/content/001876640.pdf
+- https://newsroom.aaa.com/wp-content/uploads/2022/09/Research-Report-2022-AEB-Evaluation-FINAL-9-26-22.pdf
+- https://repository.tudelft.nl/file/File_9a47738b-5e7b-4082-bced-5d89dd389b88
+- https://sae.org/publications/technical-papers/content/2011-01-0576
+- https://saemobilus.sae.org/papers/recognizing-driver-braking-intention-vehicle-data-using-unsupervised-learning-methods-2017-01-0433
+- https://tc.canada.ca/en/road-transportation/driver-assistance-technologies/adaptive-cruise-control
+- https://trafficnews.jp/post/132195
+- https://trid.trb.org/View/1496022
+- https://volvocars.com/hk/support/car/ex30/article/54f1934e3fd57300c0a8b0c1194a56be-720254745a0328cbc0a8b09745a5b04d-8664b2fa77a7e089c0a8296870d1a409
+- https://wwwtb.mlit.go.jp/chubu/gian/2026kouensiryou3.pdf

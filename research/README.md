@@ -165,3 +165,4 @@
 66. [66_battery_power_regen_estimation_and_engine_charge_separation.md](66_battery_power_regen_estimation_and_engine_charge_separation.md) — 回生信号が無い車の電池電力積分・エンジン発電分離・日本語実測（B-64、新規抜粋28件）。誤差付き精度報告は未発見、Clarity 約22%は DOE の EV 値の混同の可能性、全て抜粋のみ
 67. [67_leaf_azae0_full_log_decel_regression_by_mode.md](67_leaf_azae0_full_log_decel_regression_by_mode.md) — AZE0 全105ログの再解析（B-66）。走行ログは9本のみ。D モード制動で 0x1D5 と減速度の R² 0.47〜0.67 だが傾きは2〜4倍ずれ、B モードは 0x1D5 ほぼ 0。
 68. [68_japan_support_car_2_0_l4_reporting_and_aeb_deadline_can_implications.md](68_japan_support_car_2_0_l4_reporting_and_aeb_deadline_can_implications.md) — サポカー2.0・レベル4事故報告・FMVSS 127 期限延長案と CAN 信号・ヒヤリハット定義（16件、全て抜粋のみ）
+69. [69_queue_tail_and_stationary_vehicle_approach_can_only.md](69_queue_tail_and_stationary_vehicle_approach_can_only.md) — 渋滞末尾・停止車両への接近追突と自車CANのみの予兆、静止車両へのADAS限界（23件、全て抜粋のみ）

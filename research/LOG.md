@@ -62,3 +62,4 @@
 - 2026-12-25 | 66_battery_power_regen_estimation_and_engine_charge_separation.md | ソース28件（0/28/0＝新規本文/新規抜粋/既出再掲） | news 0件 | B-64。電池電力積分の回生推定の誤差付き報告は未発見、Clarity 約22%は出典未確認（DOE の EV 値と混同の可能性）。全て抜粋のみ(I-01)。B-56 は I-12、B-15/16/19/20/26/36/39/41/43/60/62/65 は I-01 のため見送り
 - 2026-12-25 | 67_leaf_azae0_full_log_decel_regression_by_mode.md | ソース1件（0/0/1＝新規本文/新規抜粋/既出） | news 0件 | B-66。走行ログ9本のみ。D モード制動で 0x1D5 R² 0.47〜0.67、傾きは2〜4倍ずれ、B モードはほぼ 0
 - 2026-12-26 | 68_japan_support_car_2_0_l4_reporting_and_aeb_deadline_can_implications.md | ソース16件（0/11/5＝新規本文/新規抜粋/既出再掲） | news 3件 | B-59 は完了済みで見送り。I-01 前提で全テーマ飛ばしのため新テーマを実施。サポカー2.0・L4 報告のヒヤリハット定義・FR 2026-24140。全て抜粋のみ
+- 2026-12-27 | 69_queue_tail_and_stationary_vehicle_approach_can_only.md | ソース23件（0/23/0＝新規本文/新規抜粋/既出） | news 1件 | B-70（新規）。渋滞末尾のCANのみ予兆研究は未発見。NEXCO 死亡事故約5割（抜粋）、停止車両無制動20%・制動開始TTC約1.1〜1.4 s（SAE抄録）。全て抜粋のみ(I-01)。B-71 を追加
