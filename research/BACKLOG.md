@@ -237,3 +237,5 @@
 - 2026-12-25 B-66 完了 → research/67_leaf_azae0_full_log_decel_regression_by_mode.md（走行ログは105本中9本。D モード制動で 0x1D5 の R² 0.47〜0.67、傾きは走行ごとに2〜4倍ずれ、B モードは 0x1D5 ほぼ 0）。元の B-66 定義は 65 の構成と同じ
 - 2026-12-26 B-59 重複のため見送り（参照: 65・67。12-23 に完了済みで未着手欄に残っていたため削除）
 - 2026-12-26 B-68（バックログ外・I-01 前提のテーマが全て飛ばしになったため追加実施）完了 → research/68_japan_support_car_2_0_l4_reporting_and_aeb_deadline_can_implications.md（サポカー2.0 区分・L4 報告のヒヤリハット定義・FR 2026-24140 の故障検知手順。全て抜粋のみ）
+
+- 2026-12-29 B-72（バックログ外・I-01 前提のテーマが全て飛ばしのため追加実施）完了 → research/70_cut_in_and_lead_target_switch_can_only.md（割込み。全26件抜粋のみ）

@@ -3,8 +3,8 @@
 `python3 scripts/sources_index.py` で再生成する。手で編集しない。
 新しい調査では、ここにあるURLを「新規ソース」として数えない（再確認目的の再掲は可、その旨を注記）。
 
-- ユニークURL数: 1978
-- 複数ファイルで重複: 90
+- ユニークURL数: 2004
+- 複数ファイルで重複: 92
 
 ## news/2026-11.md（70件）
 
@@ -2299,3 +2299,34 @@
 - https://trid.trb.org/View/1496022
 - https://volvocars.com/hk/support/car/ex30/article/54f1934e3fd57300c0a8b0c1194a56be-720254745a0328cbc0a8b09745a5b04d-8664b2fa77a7e089c0a8296870d1a409
 - https://wwwtb.mlit.go.jp/chubu/gian/2026kouensiryou3.pdf
+
+## research/70_cut_in_and_lead_target_switch_can_only.md（28件）
+
+- https://arxiv.org/abs/1810.05642
+- https://arxiv.org/abs/2103.09772
+- https://arxiv.org/abs/2402.08289
+- https://arxiv.org/abs/2406.09493
+- https://arxiv.org/abs/2409.01117
+- https://arxiv.org/abs/2409.16942
+- https://arxiv.org/abs/2411.13456
+- https://arxiv.org/abs/2503.12637
+- https://bestcarweb.jp/feature/column/758037?prd=2
+- https://cdn.euroncap.com/cars/assets/CA_004_Data_Acquisition_and_Assessment_Criteria_Calculation_v1_5_a549f25071.pdf
+- https://eur-lex.europa.eu/eli/reg/2021/389/oj/eng
+- https://euroncap.com/33613
+- https://euroncap.com/media/85818/euro-ncap-protocol-safe-driving-vehicle-assistance-v10.pdf
+- https://euroncap.com/media/85831/euro-ncap-protocol-assisted-driving-v10.pdf
+- https://euroncap.com/media/91705/euro-ncap-protocol-safe-driving-vehicle-assistance-v11.pdf
+- https://honda.co.jp/ownersmanual/webom/jpn/freed/2025/details/323456789003674.html
+- https://humaneticsgroup.com/sites/default/files/2020-10/euro-ncap-scenario-overview.pdf
+- https://iatss.or.jp/entry_img/33-4-06.pdf
+- https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/11769413
+- https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/12703356
+- https://jafmate.jp/safety/kantei_20261205.html
+- https://kuruma-news.jp/post/883932/2
+- https://marklines.com/statics/unece/pdf_202311/R157am4e.pdf
+- https://nhtsa.gov/sites/nhtsa.gov/files/documents/dot_hs_809_447.pdf
+- https://nilim.go.jp/lab/geg/ronbunzenbun/R6/2024_4.pdf
+- https://robot.t.u-tokyo.ac.jp/~yamashita/paper/E/E384Final.pdf
+- https://www-esv.nhtsa.dot.gov/Proceedings/26/26ESV-000078.pdf
+- https://www-nrd.nhtsa.dot.gov/pdf/ESV/Proceedings/27/27ESV-000329.pdf

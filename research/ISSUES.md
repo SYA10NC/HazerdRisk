@@ -322,3 +322,6 @@
 
 ### I-26 [環境] 2026-12-27: c-nexco.co.jp・e-nexco.co.jp・mlit.go.jp・express-highway.or.jp・trid.trb.org・repository.tudelft.nl・doaj.org・honda.co.jp・newsroom.aaa.com 等も WebFetch 不可 — 要オーナー対応
 - 事実: arxiv.org を含め getaddrinfo ENOTFOUND。69 は全23件が抜粋のみ。I-01 と同根。ネットワーク許可ドメインの追加が必要
+
+### I-27 [環境] 2026-12-29: arxiv.org・research.chalmers.se・marklines.com・jstage 等も WebFetch 不可（I-01 継続）— 要オーナー対応
+- 事実: 起動時の arxiv.org/abs/1708.06374 取得が ENOTFOUND。B-71 を含む I-01 前提の全テーマを見送り。
