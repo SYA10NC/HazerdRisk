@@ -325,3 +325,6 @@
 
 ### I-27 [環境] 2026-12-29: arxiv.org・research.chalmers.se・marklines.com・jstage 等も WebFetch 不可（I-01 継続）— 要オーナー対応
 - 事実: 起動時の arxiv.org/abs/1708.06374 取得が ENOTFOUND。B-71 を含む I-01 前提の全テーマを見送り。
+
+### I-28 [環境] 2026-12-30: I-01 継続。raw.githubusercontent.com のみ WebFetch 可
+- 事実: arxiv.org は ENOTFOUND。サブエージェントの調査でも autosar.org・sae.org・marklines.com・jstage 等が不可。raw.githubusercontent.com は到達でき、DBC/コードの本文確認は可能（B-74 の前提）。

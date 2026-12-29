@@ -146,7 +146,17 @@
 - テーマ固有の完了条件: 新ファイルは作らず 68 へ追記・【訂正】で完了
 - 効く層: L0、L1、L6
 
+### B-74 公開 DBC の無効値（Invalid/SNA/Unavail）定義の機械抽出
+- 前提: raw.githubusercontent.com が到達可能であること
+- ゴール: opendbc の DBC から VAL_ の Invalid/SNA/Unavail 系の値と付随の故障ビットを車種別に抽出し、L1 の無効値表を作る
+- サブ論点: (1) 抽出スクリプトと対象DBC、(2) 先行車距離・PCS/AEB 警報の無効値、(3) カウンタ/チェックサム有無の一覧
+- 扱い済み（調べない）: 71 の実装知見、51〜53
+- テーマ固有の完了条件: コミット固定、抽出件数を明記
+- 効く層: L0、L1
+
 ## 完了
+
+- 2026-12-30 B-73（バックログ外・I-01 前提のテーマが全て飛ばしのため追加実施）完了 → research/71_can_signal_integrity_e2e_freshness_and_invalid_values.md（E2E・欠落・無効値。opendbc 実装4件は本文要約、他は抜粋のみ）
 
 - 2026-12-27 B-70（バックログ外・I-01 前提のテーマが全て飛ばしのため追加実施）完了 → research/69_queue_tail_and_stationary_vehicle_approach_can_only.md（渋滞末尾・停止車両接近。CANのみの検出研究は未発見。全23件抜粋のみ）
 

@@ -64,3 +64,4 @@
 - 2026-12-26 | 68_japan_support_car_2_0_l4_reporting_and_aeb_deadline_can_implications.md | ソース16件（0/11/5＝新規本文/新規抜粋/既出再掲） | news 3件 | B-59 は完了済みで見送り。I-01 前提で全テーマ飛ばしのため新テーマを実施。サポカー2.0・L4 報告のヒヤリハット定義・FR 2026-24140。全て抜粋のみ
 - 2026-12-27 | 69_queue_tail_and_stationary_vehicle_approach_can_only.md | ソース23件（0/23/0＝新規本文/新規抜粋/既出） | news 1件 | B-70（新規）。渋滞末尾のCANのみ予兆研究は未発見。NEXCO 死亡事故約5割（抜粋）、停止車両無制動20%・制動開始TTC約1.1〜1.4 s（SAE抄録）。全て抜粋のみ(I-01)。B-71 を追加
 - 2026-12-29 | 70_cut_in_and_lead_target_switch_can_only.md | ソース27件（0/26/1＝新規本文/新規抜粋/既出再掲） | news 1件 | B-72（新規）。割込み試験条件は得たが反応時間・頻度の数値は未発見。全て抜粋のみ(I-01)。B-71・B-15 等は I-01 のため見送り
+- 2026-12-30 | 71_can_signal_integrity_e2e_freshness_and_invalid_values.md | ソース29件（4/22/3＝新規本文/新規抜粋/既出） | news 1件 | B-73（新規）。opendbc の can_valid は10周期stale・連続5回、panda は1秒。E2E判定結果はバスに出ない。ドングルのタイムスタンプ実測は未発見。B-71・B-15 等は I-01 のため見送り。B-74 を追加

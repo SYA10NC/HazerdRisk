@@ -3,7 +3,7 @@
 `python3 scripts/sources_index.py` で再生成する。手で編集しない。
 新しい調査では、ここにあるURLを「新規ソース」として数えない（再確認目的の再掲は可、その旨を注記）。
 
-- ユニークURL数: 2004
+- ユニークURL数: 2031
 - 複数ファイルで重複: 92
 
 ## news/2026-11.md（70件）
@@ -79,7 +79,7 @@
 - https://trid.trb.org/View/2743033
 - https://tweedekamer.nl/downloads/document?id=2026D53459
 
-## news/2026-12.md（33件）
+## news/2026-12.md（34件）
 
 - https://aiweekly.co/alerts/waymo-posts-339m-autonomous-miles-95-fewer-serious-crashes
 - https://arxiv.org/abs/2509.02871
@@ -92,6 +92,7 @@
 - https://dempa-times.co.jp/administration/63600
 - https://digitaltoday.co.kr/en/view/141934/waymo-earns-top-fia-road-safety-index-rating-first-for-autonomous-driving-firm
 - https://driveteslacanada.ca/news/waymo-safety-study-insurance-claims
+- https://electrek.co/2026/09/24/comma-ai-openpilot-nhtsa-investigation-crashes
 - https://electrek.co/2026/12/17/tesla-robotaxi-zero-injuries-waymo-safety-data
 - https://euroncap.com/press-media/euro-ncap-announces-2026-protocol-changes-to-tackle-modern-driving-risks
 - https://federalregister.gov/documents/2026/10/29/2026-22067/nhtsa-workshop-on-aftermarket-modifications-and-adas-performance
@@ -2330,3 +2331,33 @@
 - https://robot.t.u-tokyo.ac.jp/~yamashita/paper/E/E384Final.pdf
 - https://www-esv.nhtsa.dot.gov/Proceedings/26/26ESV-000078.pdf
 - https://www-nrd.nhtsa.dot.gov/pdf/ESV/Proceedings/27/27ESV-000329.pdf
+
+## research/71_can_signal_integrity_e2e_freshness_and_invalid_values.md（27件）
+
+- https://ar5iv.arxiv.org/abs/1804.05544
+- https://arxiv.org/abs/1606.01865
+- https://arxiv.org/abs/2509.12375
+- https://autosar.org/fileadmin/standards/R22-11/FO/AUTOSAR_PRS_E2EProtocol.pdf
+- https://autosar.org/fileadmin/standards/R24-11/FO/AUTOSAR_FO_PRS_E2EProtocol.pdf
+- https://autosar.org/fileadmin/standards/R4.2.2/CP/AUTOSAR_SWS_E2ELibrary.pdf
+- https://csselectronics.com/pages/can-fd-data-logger
+- https://csselectronics.com/pages/j1939-explained-simple-intro-tutorial
+- https://developer.nvidia.com/docs/drive/drive-os/7.2.5/public/drive-os-linux-sdk-api-ref-ea/E2EP04_8h_source.html
+- https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/11526458
+- https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/12108254
+- https://iris.cnr.it/retrieve/35bb1128-c5e4-4912-9a97-f7c1722f78ac/prod_474038-doc_193294.pdf
+- https://legislation.gov.uk/eur/2012/347/data.html
+- https://lexma1412.github.io/2024/06/06/CANMessage_E2E.html
+- https://marklines.com/statics/unece/pdf_201901/R079r3am2e.pdf
+- https://marklines.com/statics/unece/pdf_202207/R152r1am2e.pdf
+- https://monoist.itmedia.co.jp/mn/spv/0808/07/news129_2.html
+- https://mountainscholar.org/items/8e4caa89-a412-47e8-ac6e-cc4539906a6d/full
+- https://peak-system.com/know-how/case-studies/multi-channel-logging-for-eol-test
+- https://raw.githubusercontent.com/commaai/opendbc/master/README.md
+- https://raw.githubusercontent.com/commaai/opendbc/master/opendbc/can/parser.py
+- https://raw.githubusercontent.com/commaai/opendbc/master/opendbc/car/hyundai/carstate.py
+- https://raw.githubusercontent.com/commaai/opendbc/master/opendbc/car/toyota/carstate.py
+- https://raw.githubusercontent.com/commaai/opendbc/master/opendbc/safety/safety.h
+- https://repositum.tuwien.at/handle/20.500.12708/144285
+- https://saemobilus.sae.org/downloads/papers/2011-01-0999/Full%20Text%20PDF
+- https://webstore.ansi.org/preview-pages/ISO/preview_ISO+21448-2022.pdf
