@@ -328,3 +328,7 @@
 
 ### I-28 [環境] 2026-12-30: I-01 継続。raw.githubusercontent.com のみ WebFetch 可
 - 事実: arxiv.org は ENOTFOUND。サブエージェントの調査でも autosar.org・sae.org・marklines.com・jstage 等が不可。raw.githubusercontent.com は到達でき、DBC/コードの本文確認は可能（B-74 の前提）。
+
+### I-29 [環境] 2026-12-30（2回目）: I-01 継続。git clone（github.com）は可能で opendbc を取得できた
+- 事実: arxiv.org は ENOTFOUND。B-74 は clone で実施。今後 DBC・コード系のテーマは clone で本文確認できる
+- 注: B-74 の機械抽出は正規表現の取りこぼしあり（72 §5）。

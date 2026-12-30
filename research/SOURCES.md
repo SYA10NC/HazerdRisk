@@ -3,7 +3,7 @@
 `python3 scripts/sources_index.py` で再生成する。手で編集しない。
 新しい調査では、ここにあるURLを「新規ソース」として数えない（再確認目的の再掲は可、その旨を注記）。
 
-- ユニークURL数: 2031
+- ユニークURL数: 2045
 - 複数ファイルで重複: 92
 
 ## news/2026-11.md（70件）
@@ -2361,3 +2361,21 @@
 - https://repositum.tuwien.at/handle/20.500.12708/144285
 - https://saemobilus.sae.org/downloads/papers/2011-01-0999/Full%20Text%20PDF
 - https://webstore.ansi.org/preview-pages/ISO/preview_ISO+21448-2022.pdf
+
+## research/72_public_dbc_invalid_value_definitions.md（15件）
+
+- https://github.com/commaai/opendbc
+- https://github.com/commaai/opendbc/blob/992f4c6c641f5d0ccb9e2de442d2e2436fbd59ac/opendbc/dbc/acura_ilx_2016_nidec.dbc
+- https://github.com/commaai/opendbc/blob/992f4c6c641f5d0ccb9e2de442d2e2436fbd59ac/opendbc/dbc/chrysler_cusw.dbc
+- https://github.com/commaai/opendbc/blob/992f4c6c641f5d0ccb9e2de442d2e2436fbd59ac/opendbc/dbc/ford_lincoln_base_pt.dbc
+- https://github.com/commaai/opendbc/blob/992f4c6c641f5d0ccb9e2de442d2e2436fbd59ac/opendbc/dbc/hyundai_2015_ccan.dbc
+- https://github.com/commaai/opendbc/blob/992f4c6c641f5d0ccb9e2de442d2e2436fbd59ac/opendbc/dbc/mazda_2017.dbc
+- https://github.com/commaai/opendbc/blob/992f4c6c641f5d0ccb9e2de442d2e2436fbd59ac/opendbc/dbc/mg.dbc
+- https://github.com/commaai/opendbc/blob/992f4c6c641f5d0ccb9e2de442d2e2436fbd59ac/opendbc/dbc/rivian_primary_actuator.dbc
+- https://github.com/commaai/opendbc/blob/992f4c6c641f5d0ccb9e2de442d2e2436fbd59ac/opendbc/dbc/tesla_can.dbc
+- https://github.com/commaai/opendbc/blob/992f4c6c641f5d0ccb9e2de442d2e2436fbd59ac/opendbc/dbc/tesla_model3_party.dbc
+- https://github.com/commaai/opendbc/blob/992f4c6c641f5d0ccb9e2de442d2e2436fbd59ac/opendbc/dbc/tesla_model3_vehicle.dbc
+- https://github.com/commaai/opendbc/blob/992f4c6c641f5d0ccb9e2de442d2e2436fbd59ac/opendbc/dbc/tesla_powertrain.dbc
+- https://github.com/commaai/opendbc/blob/992f4c6c641f5d0ccb9e2de442d2e2436fbd59ac/opendbc/dbc/toyota_2017_ref_pt.dbc
+- https://github.com/commaai/opendbc/blob/992f4c6c641f5d0ccb9e2de442d2e2436fbd59ac/opendbc/dbc/toyota_tss2_adas.dbc
+- https://github.com/commaai/opendbc/blob/992f4c6c641f5d0ccb9e2de442d2e2436fbd59ac/opendbc/dbc/vw_mqb.dbc

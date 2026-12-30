@@ -168,3 +168,4 @@
 69. [69_queue_tail_and_stationary_vehicle_approach_can_only.md](69_queue_tail_and_stationary_vehicle_approach_can_only.md) — 渋滞末尾・停止車両への接近追突と自車CANのみの予兆、静止車両へのADAS限界（23件、全て抜粋のみ）
 70. [70_cut_in_and_lead_target_switch_can_only.md](70_cut_in_and_lead_target_switch_can_only.md) — 割込み（cut-in）・先行車ターゲット切替とCANのみの予兆（B-72、新規抜粋26件、全て抜粋のみ）。反応時間・頻度の実測値は未取得
 71. [71_can_signal_integrity_e2e_freshness_and_invalid_values.md](71_can_signal_integrity_e2e_freshness_and_invalid_values.md) — CAN信号の完全性（E2E・欠落・遅延・無効値、B-73）。opendbc の stale/counter 判定を本文確認、他は抜粋
+72. [72_public_dbc_invalid_value_definitions.md](72_public_dbc_invalid_value_definitions.md) — 公開DBC（opendbc 58ファイル）の無効値定義の機械抽出（B-74）。無効値系の値定義を持つのは13ファイルのみ。Tesla は不可用・故障・SNA を値で分ける。Toyota・Honda・Hyundai・VW 等は定義なし
