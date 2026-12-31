@@ -157,3 +157,5 @@
 | vw_mqb.dbc | 113 | 25 | 44 | 0/0 |
 | vw_mqbevo.dbc | 136 | 22 | 44 | 0/0 |
 | vw_pq.dbc | 86 | 14 | 27 | 2/2 |
+
+【訂正 2027-01-01】§3.1 の「Toyota・Honda 等に無効値定義が無い」は invalid/sna/unavail 系の語についてのみ正しい。拡張抽出（73）で、toyota_tss2_adas / toyota_adas の RADAR_STATUS（3 fault）・acura_ilx_2016_nidec の RADAR_STATE（110 faulted）などレーダ故障の状態値が見つかった。詳細は 73。

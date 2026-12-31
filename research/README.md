@@ -169,3 +169,4 @@
 70. [70_cut_in_and_lead_target_switch_can_only.md](70_cut_in_and_lead_target_switch_can_only.md) — 割込み（cut-in）・先行車ターゲット切替とCANのみの予兆（B-72、新規抜粋26件、全て抜粋のみ）。反応時間・頻度の実測値は未取得
 71. [71_can_signal_integrity_e2e_freshness_and_invalid_values.md](71_can_signal_integrity_e2e_freshness_and_invalid_values.md) — CAN信号の完全性（E2E・欠落・遅延・無効値、B-73）。opendbc の stale/counter 判定を本文確認、他は抜粋
 72. [72_public_dbc_invalid_value_definitions.md](72_public_dbc_invalid_value_definitions.md) — 公開DBC（opendbc 58ファイル）の無効値定義の機械抽出（B-74）。無効値系の値定義を持つのは13ファイルのみ。Tesla は不可用・故障・SNA を値で分ける。Toyota・Honda・Hyundai・VW 等は定義なし
+73. [73_dbc_fault_reserved_extended_extraction.md](73_dbc_fault_reserved_extended_extraction.md) — 公開DBCの故障・予約・初期化系の値定義への拡張抽出（B-75）。値定義を持つDBCは13→24/58。Toyota・Hondaにもレーダ故障状態あり（72を訂正）。新規本文7/抜粋0

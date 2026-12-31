@@ -66,3 +66,4 @@
 - 2026-12-29 | 70_cut_in_and_lead_target_switch_can_only.md | ソース27件（0/26/1＝新規本文/新規抜粋/既出再掲） | news 1件 | B-72（新規）。割込み試験条件は得たが反応時間・頻度の数値は未発見。全て抜粋のみ(I-01)。B-71・B-15 等は I-01 のため見送り
 - 2026-12-30 | 71_can_signal_integrity_e2e_freshness_and_invalid_values.md | ソース29件（4/22/3＝新規本文/新規抜粋/既出） | news 1件 | B-73（新規）。opendbc の can_valid は10周期stale・連続5回、panda は1秒。E2E判定結果はバスに出ない。ドングルのタイムスタンプ実測は未発見。B-71・B-15 等は I-01 のため見送り。B-74 を追加
 - 2026-12-30 | 72_public_dbc_invalid_value_definitions.md | ソース15件（14/0/1＝新規本文/新規抜粋/既出） | news 0件 | B-74。opendbc 58 DBC 中 13 が無効値定義あり（467行）。Toyota・Honda・Hyundai・VW MQB は定義なし。VW の 255=範囲外/無効の畳み込みなど。B-71・B-15 等は I-01 のため見送り
+- 2027-01-01 | 73_dbc_fault_reserved_extended_extraction.md | ソース8件（7/0/1＝新規本文/新規抜粋/既出） | news 0件 | B-75（サブ論点1のみ）。拡張抽出で24/58 DBC に値定義。Toyota・Honda にレーダ故障状態あり（72を訂正）。ログ実測は HF 等 403 で未達。I-01 のため他は見送り
