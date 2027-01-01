@@ -332,3 +332,6 @@
 ### I-29 [環境] 2026-12-30（2回目）: I-01 継続。git clone（github.com）は可能で opendbc を取得できた
 - 事実: arxiv.org は ENOTFOUND。B-74 は clone で実施。今後 DBC・コード系のテーマは clone で本文確認できる
 - 注: B-74 の機械抽出は正規表現の取りこぼしあり（72 §5）。
+
+### I-30 [環境] 2027-01-02: I-01 継続。arxiv・iihs・nhtsa・mlit・pubmed・iowa 等も WebFetch 不可
+- 事実: 74 の全43件が検索抜粋のみ。サブエージェントは既出URL照合ができず、親が sources_index --check で実施した（手順上、照合は親で行う旨をプロンプトに明記すると良い）

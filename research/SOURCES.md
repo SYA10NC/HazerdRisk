@@ -3,8 +3,8 @@
 `python3 scripts/sources_index.py` で再生成する。手で編集しない。
 新しい調査では、ここにあるURLを「新規ソース」として数えない（再確認目的の再掲は可、その旨を注記）。
 
-- ユニークURL数: 2047
-- 複数ファイルで重複: 97
+- ユニークURL数: 2089
+- 複数ファイルで重複: 100
 
 ## news/2026-11.md（70件）
 
@@ -115,6 +115,11 @@
 - https://transportation.gov/regulations/federal-register-documents/2026-24140
 - https://waymo.com/blog/2026/10/toyota-bz4x-partnership
 - https://wisevoter.com/world/us/2026/12/09/automakers-meet-automatic-braking-deadline-2026
+
+## news/2027-01.md（2件）
+
+- https://mlit.go.jp/report/press/content/002049102.pdf
+- https://recordinglaw.com/news/nhtsa-aeb-fmvss-127-compliance-delay-proposed
 
 ## research/01_can_driving_behavior_detection.md（32件）
 
@@ -2390,3 +2395,51 @@
 - https://github.com/commaai/opendbc/blob/992f4c6c641f5d0ccb9e2de442d2e2436fbd59ac/opendbc/dbc/toyota_tss2_adas.dbc
 - https://github.com/commaai/opendbc/blob/992f4c6c641f5d0ccb9e2de442d2e2436fbd59ac/opendbc/dbc/vw_mlb.dbc
 - https://github.com/commaai/opendbc/blob/992f4c6c641f5d0ccb9e2de442d2e2436fbd59ac/opendbc/dbc/vw_mqb.dbc
+
+## research/74_single_vehicle_road_departure_can_precursors.md（45件）
+
+- https://aichi-pu.repo.nii.ac.jp/record/3653/files/29_13kaneko.pdf
+- https://aichi-pu.repo.nii.ac.jp/record/4454/files/r1_m14motoi.pdf
+- https://aichi-pu.repo.nii.ac.jp/record/4871/files/k93_oishi_honbun.pdf
+- https://arxiv.org/abs/2303.05665
+- https://bitre.gov.au/sites/default/files/documents/is_112_run-off-road-crashes-australia-2016-2020.pdf
+- https://bts.gov/archive/publications/bts_technical_report/september_2010/entire
+- https://cdn.euroncap.com/media/53194/25esv-000289.pdf
+- https://crashstats.nhtsa.dot.gov/Api/Public/ViewPublication/811232
+- https://crashstats.nhtsa.dot.gov/Api/Public/ViewPublication/812020
+- https://cwims.intrans.iastate.edu/wp-content/uploads/2018/03/SHRP2_S2-S08D-RW-1.pdf
+- https://doaj.org/article/e827c1b082244b95bec7b388d73f4f2a
+- https://dspace.lib.cranfield.ac.uk/handle/1826/20957
+- https://etsc.eu/wp-content/uploads/PIN_FLASH32-FINAL.pdf
+- https://github.com/commaai/opendbc
+- https://highways.dot.gov/safety/other/roadway-departure-crashes
+- https://iihs.org/news/detail/drivers-who-drift-from-lane-and-crash-often-dozing-or-ill
+- https://iihs.org/topics/bibliography/ref/2142
+- https://iihs.org/topics/fatality-statistics/detail/collisions-with-fixed-objects-and-animals
+- https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/8812192
+- https://innovationcenter.msu.edu/wp-content/uploads/2022/03/SafetyInsights_w4.pdf
+- https://iris.unina.it/retrieve/c67acf22-4351-47dc-93ff-475506f7dd8a/applsci-14-01036-v3.pdf
+- https://iss.uni-stuttgart.de/forschung/publikationen/friedrichs-ddi2011-published.pdf
+- https://itskrs.its.dot.gov/2008-b00578
+- https://manualslib.com/manual/1384517/Bosch-Abs-M4.html?page=40
+- https://mlit.go.jp/jidosha/anzen/02assessment/data/h25_3_4_2.pdf
+- https://mlit.go.jp/policy/shingikai/content/001378577.pdf
+- https://nap.edu/read/22317
+- https://ncbi.nlm.nih.gov/pmc/articles/PMC5375781
+- https://nhtsa.gov/node/10196
+- https://nhtsa.gov/node/9006
+- https://nhtsa.gov/sites/nhtsa.gov/files/documents/12980-rn-est_lives_saved_esc_2011-2015_032917_v2_tag_0.pdf
+- https://nhtsa.gov/sites/nhtsa.gov/files/documents/dot_hs_811_382.pdf
+- https://nvlpubs.nist.gov/nistpubs/Legacy/IR/nistir7288.pdf
+- https://odr.chalmers.se/bitstreams/f8a0850c-e10d-40da-9ce2-0dec9cfa17f0/download
+- https://panasonic.co.jp/pisj/useful/car/data/tasuke2602.pdf
+- https://pmc.ncbi.nlm.nih.gov/articles/PMC8914892
+- https://police.pref.miyagi.jp/kikaku/pdf/sibo_jusyorisk2.pdf
+- https://pubmed.ncbi.nlm.nih.gov/16484031
+- https://pubmed.ncbi.nlm.nih.gov/17994485
+- https://pubmed.ncbi.nlm.nih.gov/25133455
+- https://repository.tudelft.nl/file/File_2b35df7f-e5e1-4d73-8310-eec4053728a5
+- https://road-safety.transport.ec.europa.eu/system/files/2023-03/ff_single_vehicle_crashes_20230221.pdf
+- https://safety.fhwa.dot.gov/roadway_dept/horicurves/fhwasa15084rev011720_508_FINAL.pdf
+- https://swov.nl/publicatie/reducing-deaths-single-vehicle-collisions
+- https://trid.trb.org/view/1500085
